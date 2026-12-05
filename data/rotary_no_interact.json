@@ -2542,6 +2542,16 @@
   {
     "RI Zone": "Zone 5",
     "District": "3000",
+    "Club Name": "Pudukkottai Young Gen",
+    "Club Status": "Active",
+    "Current Member Count": 228471,
+    "Club ID": "228471",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 5",
+    "District": "3000",
     "Club Name": "Sendurai",
     "Club Status": "Active",
     "Current Member Count": 227291,
@@ -3626,7 +3636,7 @@
     "Club Status": "Active",
     "Current Member Count": 227325,
     "Club ID": "227325",
-    "Total Rotaract Sponsored": 0,
+    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -9416,7 +9426,7 @@
     "Club Status": "Active",
     "Current Member Count": 15258,
     "Club ID": "15258",
-    "Total Rotaract Sponsored": 0,
+    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -10152,16 +10162,6 @@
   {
     "RI Zone": "Zone 4",
     "District": "3080",
-    "Club Name": "Kankhal",
-    "Club Status": "Active",
-    "Current Member Count": 30729,
-    "Club ID": "30729",
-    "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 4",
-    "District": "3080",
     "Club Name": "Kasauli",
     "Club Status": "Active",
     "Current Member Count": 15350,
@@ -10336,6 +10336,16 @@
     "Club Status": "Active",
     "Current Member Count": 50571,
     "Club ID": "50571",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 4",
+    "District": "3080",
+    "Club Name": "Panipat Collective",
+    "Club Status": "Active",
+    "Current Member Count": 228473,
+    "Club ID": "228473",
     "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
@@ -11156,6 +11166,16 @@
     "Club Status": "Active",
     "Current Member Count": 227727,
     "Club ID": "227727",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 4",
+    "District": "3090",
+    "Club Name": "Hisar Titans",
+    "Club Status": "Active",
+    "Current Member Count": 228481,
+    "Club ID": "228481",
     "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
@@ -12422,6 +12442,16 @@
   {
     "RI Zone": "Zone 6",
     "District": "3100",
+    "Club Name": "Meerut Legacy",
+    "Club Status": "Active",
+    "Current Member Count": 228465,
+    "Club ID": "228465",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 6",
+    "District": "3100",
     "Club Name": "Meerut Milestone",
     "Club Status": "Active",
     "Current Member Count": 74141,
@@ -12906,6 +12936,16 @@
     "Club Status": "Active",
     "Current Member Count": 15403,
     "Club ID": "15403",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 6",
+    "District": "3110",
+    "Club Name": "Agra Prime",
+    "Club Status": "Active",
+    "Current Member Count": 228453,
+    "Club ID": "228453",
     "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
@@ -17402,6 +17442,16 @@
   {
     "RI Zone": "Zone 7",
     "District": "3170",
+    "Club Name": "Bhatagram",
+    "Club Status": "Active",
+    "Current Member Count": 228477,
+    "Club ID": "228477",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 7",
+    "District": "3170",
     "Club Name": "Bhatkal",
     "Club Status": "Active",
     "Current Member Count": 26498,
@@ -17622,6 +17672,16 @@
   {
     "RI Zone": "Zone 7",
     "District": "3170",
+    "Club Name": "Kolhapur Elegance",
+    "Club Status": "Active",
+    "Current Member Count": 228472,
+    "Club ID": "228472",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 7",
+    "District": "3170",
     "Club Name": "Kolhapur Evolve",
     "Club Status": "Active",
     "Current Member Count": 90174,
@@ -17767,16 +17827,6 @@
     "Current Member Count": 225284,
     "Club ID": "225284",
     "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 7",
-    "District": "3170",
-    "Club Name": "Ponda",
-    "Club Status": "Active",
-    "Current Member Count": 15674,
-    "Club ID": "15674",
-    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -18312,16 +18362,6 @@
   {
     "RI Zone": "Zone 7",
     "District": "3182",
-    "Club Name": "Byndoor",
-    "Club Status": "Active",
-    "Current Member Count": 21639,
-    "Club ID": "21639",
-    "Total Rotaract Sponsored": 1,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 7",
-    "District": "3182",
     "Club Name": "Central Hassan",
     "Club Status": "Active",
     "Current Member Count": 226618,
@@ -18337,16 +18377,6 @@
     "Current Member Count": 227542,
     "Club ID": "227542",
     "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 7",
-    "District": "3182",
-    "Club Name": "Ganguli",
-    "Club Status": "Active",
-    "Current Member Count": 23275,
-    "Club ID": "23275",
-    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -18462,26 +18492,6 @@
   {
     "RI Zone": "Zone 7",
     "District": "3182",
-    "Club Name": "Kundapura",
-    "Club Status": "Active",
-    "Current Member Count": 15730,
-    "Club ID": "15730",
-    "Total Rotaract Sponsored": 1,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 7",
-    "District": "3182",
-    "Club Name": "Kundapura Mid Town",
-    "Club Status": "Active",
-    "Current Member Count": 50260,
-    "Club ID": "50260",
-    "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 7",
-    "District": "3182",
     "Club Name": "Kundapura Riverside",
     "Club Status": "Active",
     "Current Member Count": 89571,
@@ -18542,16 +18552,6 @@
   {
     "RI Zone": "Zone 7",
     "District": "3182",
-    "Club Name": "Narasimharajapura",
-    "Club Status": "Active",
-    "Current Member Count": 15746,
-    "Club ID": "15746",
-    "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 7",
-    "District": "3182",
     "Club Name": "Ripponpet",
     "Club Status": "Active",
     "Current Member Count": 83949,
@@ -18596,7 +18596,7 @@
     "Club Status": "Active",
     "Current Member Count": 15753,
     "Club ID": "15753",
-    "Total Rotaract Sponsored": 0,
+    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -20982,11 +20982,21 @@
   {
     "RI Zone": "Zone 5",
     "District": "3205",
+    "Club Name": "Chettukuzhy",
+    "Club Status": "Active",
+    "Current Member Count": 228483,
+    "Club ID": "228483",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 5",
+    "District": "3205",
     "Club Name": "Cochin Airport",
     "Club Status": "Active",
     "Current Member Count": 74584,
     "Club ID": "74584",
-    "Total Rotaract Sponsored": 1,
+    "Total Rotaract Sponsored": 2,
     "Total Interact Sponsored": 0
   },
   {
@@ -21026,7 +21036,7 @@
     "Club Status": "Active",
     "Current Member Count": 60974,
     "Club ID": "60974",
-    "Total Rotaract Sponsored": 0,
+    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -21236,7 +21246,7 @@
     "Club Status": "Active",
     "Current Member Count": 83195,
     "Club ID": "83195",
-    "Total Rotaract Sponsored": 0,
+    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -21496,7 +21506,7 @@
     "Club Status": "Active",
     "Current Member Count": 26504,
     "Club ID": "26504",
-    "Total Rotaract Sponsored": 0,
+    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {
@@ -21561,6 +21571,16 @@
   },
   {
     "RI Zone": "Zone 5",
+    "District": "3205",
+    "Club Name": "Udumbanchola",
+    "Club Status": "Active",
+    "Current Member Count": 228484,
+    "Club ID": "228484",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 5",
     "District": "3206",
     "Club Name": "Alathur Central",
     "Club Status": "Active",
@@ -21586,7 +21606,7 @@
     "Club Status": "Active",
     "Current Member Count": 15840,
     "Club ID": "15840",
-    "Total Rotaract Sponsored": 6,
+    "Total Rotaract Sponsored": 7,
     "Total Interact Sponsored": 0
   },
   {
@@ -21746,16 +21766,6 @@
     "Club Status": "Active",
     "Current Member Count": 227209,
     "Club ID": "227209",
-    "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 5",
-    "District": "3206",
-    "Club Name": "Coimbatore Swasthik",
-    "Club Status": "Active",
-    "Current Member Count": 228023,
-    "Club ID": "228023",
     "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
@@ -24972,16 +24982,6 @@
   {
     "RI Zone": "Zone 5",
     "District": "3233",
-    "Club Name": "Chennai Posh",
-    "Club Status": "Active",
-    "Current Member Count": 88629,
-    "Club ID": "88629",
-    "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 5",
-    "District": "3233",
     "Club Name": "Chennai Presidency",
     "Club Status": "Active",
     "Current Member Count": 50380,
@@ -25106,16 +25106,6 @@
     "Club Status": "Active",
     "Current Member Count": 30485,
     "Club ID": "30485",
-    "Total Rotaract Sponsored": 1,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 5",
-    "District": "3233",
-    "Club Name": "Madras Temple City",
-    "Club Status": "Active",
-    "Current Member Count": 26692,
-    "Club ID": "26692",
     "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
@@ -25436,7 +25426,7 @@
     "Club Status": "Active",
     "Current Member Count": 76044,
     "Club ID": "76044",
-    "Total Rotaract Sponsored": 1,
+    "Total Rotaract Sponsored": 2,
     "Total Interact Sponsored": 0
   },
   {
@@ -26082,6 +26072,16 @@
   {
     "RI Zone": "Zone 6",
     "District": "3250",
+    "Club Name": "Bihar Sharif Vibrant",
+    "Club Status": "Active",
+    "Current Member Count": 228463,
+    "Club ID": "228463",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 6",
+    "District": "3250",
     "Club Name": "Bodh Gaya",
     "Club Status": "Active",
     "Current Member Count": 53740,
@@ -26197,16 +26197,6 @@
     "Current Member Count": 87455,
     "Club ID": "87455",
     "Total Rotaract Sponsored": 1,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 6",
-    "District": "3250",
-    "Club Name": "Darbhanga Vidyapati",
-    "Club Status": "Active",
-    "Current Member Count": 89528,
-    "Club ID": "89528",
-    "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
   {
@@ -26776,6 +26766,16 @@
     "Club Status": "Active",
     "Current Member Count": 225523,
     "Club ID": "225523",
+    "Total Rotaract Sponsored": 0,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 6",
+    "District": "3250",
+    "Club Name": "Vidyapati Darbhanga",
+    "Club Status": "Active",
+    "Current Member Count": 89528,
+    "Club ID": "89528",
     "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
@@ -27422,16 +27422,6 @@
   {
     "RI Zone": "Zone 6",
     "District": "3261",
-    "Club Name": "Sundargarh Town",
-    "Club Status": "Active",
-    "Current Member Count": 50379,
-    "Club ID": "50379",
-    "Total Rotaract Sponsored": 0,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 6",
-    "District": "3261",
     "Club Name": "Titilagarh",
     "Club Status": "Active",
     "Current Member Count": 16072,
@@ -27587,16 +27577,6 @@
     "Current Member Count": 57868,
     "Club ID": "57868",
     "Total Rotaract Sponsored": 1,
-    "Total Interact Sponsored": 0
-  },
-  {
-    "RI Zone": "Zone 6",
-    "District": "3262",
-    "Club Name": "Berhampur Silk City",
-    "Club Status": "Active",
-    "Current Member Count": 52971,
-    "Club ID": "52971",
-    "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
   {
@@ -27837,6 +27817,16 @@
     "Current Member Count": 222237,
     "Club ID": "222237",
     "Total Rotaract Sponsored": 1,
+    "Total Interact Sponsored": 0
+  },
+  {
+    "RI Zone": "Zone 6",
+    "District": "3262",
+    "Club Name": "Brahmapur Silk City",
+    "Club Status": "Active",
+    "Current Member Count": 52971,
+    "Club ID": "52971",
+    "Total Rotaract Sponsored": 0,
     "Total Interact Sponsored": 0
   },
   {
@@ -28366,7 +28356,7 @@
     "Club Status": "Active",
     "Current Member Count": 223422,
     "Club ID": "223422",
-    "Total Rotaract Sponsored": 0,
+    "Total Rotaract Sponsored": 1,
     "Total Interact Sponsored": 0
   },
   {

@@ -163,7 +163,7 @@ When information sources conflict, agents must follow this strict precedence:
    - Worldwide queries cover all 599 global districts across 34 RI zones.
    - Every district record carries dual rankings: `rank` (position within the requested scope/region) and `worldwideRank` (immutable position across all 599 global districts).
 4. **Currency Calculation & Rounding:**
-   - Dues converted from USD to INR at `CURRENT_EXCHANGE_RATE` (default: 96 INR/USD) and rounded to the nearest integer at the club level (`Math.round(amtUSD * RATE)`).
+   - Dues converted from USD to INR at `CURRENT_EXCHANGE_RATE` (default: 95 INR/USD) and rounded to the nearest integer at the club level (`Math.round(amtUSD * RATE)`).
    - TRF Foundation contributions are tracked globally in USD ($).
    - Dues metric cards must carry an asterisk (`Outstanding Dues*`) with the footnote disclaimer in `Footer.js`.
 5. **Styling & CSS Invariants:** Pure Vanilla CSS in `app/globals.css`. Never introduce Tailwind CSS. Glassmorphism cards, CSS variables, mobile-first responsive styles (`@media (max-width: 768px)`).

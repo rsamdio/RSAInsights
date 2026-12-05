@@ -28,7 +28,7 @@ if (!newDate) {
     console.log('\n📅 Current Single Source of Truth Configuration (data/metadata.json):');
     console.log(`   dataAsOf:    "${metadata.dataAsOf || 'Not set'}"`);
     console.log(`   lastUpdated: "${metadata.lastUpdated || 'Not set'}"`);
-    console.log(`   exchangeRate: ₹${metadata.currentExchangeRateINR || 96}/USD\n`);
+    console.log(`   exchangeRate: ₹${metadata.currentExchangeRateINR || 95}/USD\n`);
     console.log('To update the date everywhere in the project, run:');
     console.log('   npm run set-date "30 Sep 2026"\n');
     process.exit(0);

@@ -31,7 +31,7 @@ This skill guides the data ingestion, aggregation, and export pipeline for the R
 - **Raw Club-Level Aggregation:** Never rely on summary sheets for critical compliance metrics (arrears, dues, missing officers). The pipeline aggregates raw club-level sheets (`All Rotaract Clubs`, `Rotaract clubs in arrears`, `No Rotaract club officers`, `ClubsTRFContribution`, `New Rotaract Clubs`) to guarantee data purity.
 - **Baseline Compliance Cohort (Active-Only):** July baseline arrears and missing-officer counts used for deltas must intersect the July issue roster with today's active Rotaract clubs (`All Rotaract Clubs` / `Rotaract Club ID`). Terminated clubs are excluded from the baseline denominator; termination is not treated as resolving dues or officer reporting.
 - **Currency Conversion & Integer Rounding:**
-  - Exchange rates are configured in `scripts/generate_dashboard_data.js` via `CURRENT_EXCHANGE_RATE` (e.g. `96` INR/USD for current data) and `BASELINE_EXCHANGE_RATE` (`95` INR/USD for July 1st baseline).
+  - Exchange rates are configured in `scripts/generate_dashboard_data.js` via `CURRENT_EXCHANGE_RATE` (e.g. `95` INR/USD for current data) and `BASELINE_EXCHANGE_RATE` (`95` INR/USD for July 1st baseline).
   - All club dues and rollups (district, zone, overall) must be converted to whole-number INR using `Math.round(amtUSD * RATE)`. No decimals are stored for INR dues.
   - TRF Foundation contributions remain tracked globally in USD (`$`).
 - **Currency & String Formatting:** Clean currency strings with regex `parseFloat(val.toString().replace(/[^0-9.-]+/g, "")) || 0` to handle whitespace/newlines (e.g. `' USD Outstanding '`, `'Annual Fund\nYTD'`).
@@ -45,7 +45,7 @@ This skill guides the data ingestion, aggregation, and export pipeline for the R
    {
      "dataAsOf": "30 Sep 2026",
      "lastUpdated": "30 Sep 2026",
-     "currentExchangeRateINR": 96,
+     "currentExchangeRateINR": 95,
      "baselineExchangeRateINR": 95
    }
    ```

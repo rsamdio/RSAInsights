@@ -110,7 +110,7 @@ export default function TermsOfServicePage() {
                         5. Currency Conversions and Numerical Calculations
                     </h2>
                     <p style={{ margin: '0 0 12px 0', fontSize: '14px', lineHeight: '1.7', color: 'var(--text-main)' }}>
-                        Dues figures are converted from US Dollars (USD) to Indian Rupees (INR) at prevailing monthly exchange rates (for example, ₹96/USD for current periods and ₹95/USD for 1 July baselines) and rounded to the nearest whole integer at the individual club level.
+                        Dues figures are converted from US Dollars (USD) to Indian Rupees (INR) at prevailing monthly exchange rates (for example, ₹95/USD for current periods and ₹95/USD for 1 July baselines) and rounded to the nearest whole integer at the individual club level.
                     </p>
                     <p style={{ margin: 0, fontSize: '14px', lineHeight: '1.7', color: 'var(--text-muted)' }}>
                         Aggregate district, zone, and global sums are subject to minor variations due to club-level whole-integer rounding and exchange rate fluctuation cycles. District 3291 is excluded from operational South Asia statistics because its Rotaract operations are currently suspended.

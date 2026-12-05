@@ -289,11 +289,11 @@ Zone 5,3000,Pudukkottai Metro,Active,227596,227596
 Zone 5,3000,Pudukkottai Palace City,Active,50212,50212
 Zone 5,3000,Pudukkottai Perarasu,Active,227959,227959
 Zone 5,3000,Pudukkottai Stars,Active,228350,228350
+Zone 5,3000,Pudukkottai Young Gen,Active,228471,228471
 Zone 5,3000,Sendurai,Active,227291,227291
 Zone 5,3000,Somarasampettai,Active,228154,228154
 Zone 5,3000,Srirangam Thayar,Active,228307,228307
 Zone 5,3000,Tharagampatty,Active,228167,228167
-Zone 5,3000,Theni,Active,15947,15947
 Zone 5,3000,Theni Sangamam,Active,83519,83519
 Zone 5,3000,Theni Thozha,Active,228250,228250
 Zone 5,3000,Theni Vaigai Siragugal,Active,227207,227207
@@ -453,7 +453,6 @@ Zone 4,3011,Gurgaon Premier,Active,227193,227193
 Zone 4,3011,Gurgaon Spundan,Active,228226,228226
 Zone 4,3011,Narnaul Bellas,Active,91225,91225
 Zone 4,3011,Narnaul City,Active,79706,79706
-Zone 4,3011,Narnaul Royals,Active,227325,227325
 Zone 4,3011,Narnaul Unity,Active,225802,225802
 Zone 4,3011,National Capital Region Golfers,Active,222646,222646
 Zone 4,3011,New Gurgaon,Active,91216,91216
@@ -1043,7 +1042,6 @@ Zone 4,3056,Udaipur Vasudha,Active,89494,89494
 Zone 4,3056,Udaipur Yuva,Active,224776,224776
 Zone 4,3060,Anand,Active,15146,15146
 Zone 4,3060,Anand Milkcity,Active,88991,88991
-Zone 4,3060,Baroda Cosmopolitan,Active,51327,51327
 Zone 4,3060,Baroda Greens,Active,91053,91053
 Zone 4,3060,Baroda Jawaharnagar,Active,15175,15175
 Zone 4,3060,Baroda Kalanagari,Active,86080,86080
@@ -1158,7 +1156,6 @@ Zone 4,3070,Jammu Baahu,Active,224673,224673
 Zone 4,3070,Jammu Helping Hands,Active,225283,225283
 Zone 4,3070,Jammu Mid Town,Active,65864,65864
 Zone 4,3070,Jammu Stars,Active,223509,223509
-Zone 4,3070,Jammu Tawi,Active,15258,15258
 Zone 4,3070,Jammu Trikuta,Active,90201,90201
 Zone 4,3070,Jogindernagar,Active,86866,86866
 Zone 4,3070,Kangra,Active,15262,15262
@@ -1265,6 +1262,7 @@ Zone 4,3080,New Chandigarh,Active,223055,223055
 Zone 4,3080,Panchkula,Active,22921,22921
 Zone 4,3080,Panipat,Active,15378,15378
 Zone 4,3080,Panipat Central,Active,50571,50571
+Zone 4,3080,Panipat Collective,Active,228473,228473
 Zone 4,3080,Panipat Crown,Active,226907,226907
 Zone 4,3080,Panipat Mid Town,Active,25125,25125
 Zone 4,3080,Panipat Premier,Active,223099,223099
@@ -1373,6 +1371,7 @@ Zone 4,3090,Hanumangarh Vision,Active,226600,226600
 Zone 4,3090,Hisar Central Dynamic,Active,226170,226170
 Zone 4,3090,Hisar Elite,Active,227729,227729
 Zone 4,3090,Hisar Super Champion,Active,227727,227727
+Zone 4,3090,Hisar Titans,Active,228481,228481
 Zone 4,3090,Hissar,Active,15253,15253
 Zone 4,3090,Jaitu,Active,30999,30999
 Zone 4,3090,Jalalabad (West),Active,224828,224828
@@ -1527,6 +1526,7 @@ Zone 6,3100,Meerut Friends,Active,81157,81157
 Zone 6,3100,Meerut Galaxy,Active,225561,225561
 Zone 6,3100,Meerut Icon,Active,227100,227100
 Zone 6,3100,Meerut Kings,Active,227903,227903
+Zone 6,3100,Meerut Legacy,Active,228465,228465
 Zone 6,3100,Meerut Mahan,Active,26332,26332
 Zone 6,3100,Meerut Milestone,Active,74141,74141
 Zone 6,3100,Meerut Monarch's,Active,223538,223538
@@ -1604,6 +1604,7 @@ Zone 6,3110,Agra Mid Town,Active,15401,15401
 Zone 6,3110,Agra Neo,Active,222676,222676
 Zone 6,3110,Agra North,Active,15402,15402
 Zone 6,3110,Agra Northeast,Active,15403,15403
+Zone 6,3110,Agra Prime,Active,228453,228453
 Zone 6,3110,Agra Royal,Active,224713,224713
 Zone 6,3110,Agra Sapphire,Active,90418,90418
 Zone 6,3110,Agra Tajcity,Active,31391,31391
@@ -1969,7 +1970,6 @@ Zone 4,3141,Mumbai Divas,Active,87951,87951
 Zone 4,3141,Mumbai Elegant Plus,Active,226411,226411
 Zone 4,3141,Mumbai Elite,Active,221907,221907
 Zone 4,3141,Mumbai GenX,Active,88412,88412
-Zone 4,3141,Mumbai Ghatkopar West,Active,89747,89747
 Zone 4,3141,Mumbai Goregaon West,Active,30863,30863
 Zone 4,3141,Mumbai Green City,Active,57527,57527
 Zone 4,3141,Mumbai Inspire,Active,222081,222081
@@ -2214,6 +2214,7 @@ Zone 7,3170,Belgaum North,Active,57531,57531
 Zone 7,3170,Belgaum Royals,Active,227543,227543
 Zone 7,3170,Belgaum Sunrise,Active,226651,226651
 Zone 7,3170,Belur-Dharwad,Active,55833,55833
+Zone 7,3170,Bhatagram,Active,228477,228477
 Zone 7,3170,Bijapur,Active,15630,15630
 Zone 7,3170,Byadgi,Active,81017,81017
 Zone 7,3170,Cuncolim,Active,15633,15633
@@ -2241,6 +2242,7 @@ Zone 7,3170,Jaysingpur Trade City,Active,224200,224200
 Zone 7,3170,Kadamba,Active,226352,226352
 Zone 7,3170,Karveer-Kolhapur,Active,27377,27377
 Zone 7,3170,Kolhapur City,Active,27331,27331
+Zone 7,3170,Kolhapur Elegance,Active,228472,228472
 Zone 7,3170,Kolhapur Evolve,Active,90174,90174
 Zone 7,3170,Kolhapur Heritage,Active,58510,58510
 Zone 7,3170,Kolhapur Spectrum,Active,82515,82515
@@ -2381,7 +2383,6 @@ Zone 7,3182,Saklaspur,Active,15750,15750
 Zone 7,3182,Shankernarayana,Active,59129,59129
 Zone 7,3182,Shikaripura Kadamba,Active,223510,223510
 Zone 7,3182,Shimoga Central,Active,27880,27880
-Zone 7,3182,Shimoga East,Active,15753,15753
 Zone 7,3182,Shimoga Jubilee,Active,78952,78952
 Zone 7,3182,Shimoga Riverside,Active,58454,58454
 Zone 7,3182,Shirva,Active,15754,15754
@@ -2434,7 +2435,6 @@ Zone 7,3191,Harohalli,Active,87414,87414
 Zone 7,3191,Hoskote Central,Active,69893,69893
 Zone 7,3191,Kanakapura,Active,15791,15791
 Zone 7,3191,Kanakapura Milk City,Active,225520,225520
-Zone 7,3191,KGF Prime,Active,91227,91227
 Zone 7,3191,Kolar,Active,15794,15794
 Zone 7,3191,Kolar Central,Active,52370,52370
 Zone 7,3191,Kolar Collective Actions,Active,226341,226341
@@ -2689,6 +2689,7 @@ Zone 5,3205,Angamally Heritage,Active,77627,77627
 Zone 5,3205,Angamaly Greater,Active,86041,86041
 Zone 5,3205,Chalakudy South,Active,80892,80892
 Zone 5,3205,Chalakudy Town,Active,225854,225854
+Zone 5,3205,Chettukuzhy,Active,228483,228483
 Zone 5,3205,Cochin Central,Active,26839,26839
 Zone 5,3205,Cochin City,Active,74143,74143
 Zone 5,3205,Cochin Cosmos,Active,88291,88291
@@ -2697,7 +2698,6 @@ Zone 5,3205,Cochin Global,Active,65758,65758
 Zone 5,3205,Cochin Harbour,Active,22452,22452
 Zone 5,3205,Cochin Heritage,Active,88211,88211
 Zone 5,3205,Cochin International,Active,57526,57526
-Zone 5,3205,Cochin Knights,Active,60974,60974
 Zone 5,3205,Cochin Lakeside,Active,90322,90322
 Zone 5,3205,Cochin Muziris City,Active,86602,86602
 Zone 5,3205,Cochin Periyar,Active,84803,84803
@@ -2705,7 +2705,6 @@ Zone 5,3205,Cochin Pioneers,Active,227267,227267
 Zone 5,3205,Cochin Queen City,Active,79181,79181
 Zone 5,3205,Cochin Royals,Active,225368,225368
 Zone 5,3205,Cochin Smartcity,Active,79292,79292
-Zone 5,3205,Cochin Titans,Active,222592,222592
 Zone 5,3205,Cochin Tricity,Active,86807,86807
 Zone 5,3205,Cochin Uptown,Active,83205,83205
 Zone 5,3205,Cochin West,Active,15839,15839
@@ -2717,7 +2716,6 @@ Zone 5,3205,Guruvayur Heritage,Active,89950,89950
 Zone 5,3205,Irinjalakuda Royals,Active,227650,227650
 Zone 5,3205,Kalady,Active,57099,57099
 Zone 5,3205,Kalamassery,Active,22541,22541
-Zone 5,3205,Kaloor,Active,83195,83195
 Zone 5,3205,Kattappana,Active,89413,89413
 Zone 5,3205,Kattappana Heritage,Active,76530,76530
 Zone 5,3205,Kattappana Uptown,Active,58086,58086
@@ -2743,9 +2741,9 @@ Zone 5,3205,Rajakumary,Active,228284,228284
 Zone 5,3205,Royal Heritage Paravur,Active,224948,224948
 Zone 5,3205,Spice Valley Ezhukumvayil,Active,224371,224371
 Zone 5,3205,Thekkady,Active,58250,58250
-Zone 5,3205,Thodupuzha,Active,26504,26504
 Zone 5,3205,Trichur Metro,Active,82909,82909
 Zone 5,3205,Tripunithura,Active,53971,53971
+Zone 5,3205,Udumbanchola,Active,228484,228484
 Zone 5,3205,Vazhakulam,Active,64455,64455
 Zone 5,3205,Wadakanchery,Active,50490,50490
 Zone 5,3206,Alathur Central,Active,86363,86363
@@ -3146,7 +3144,6 @@ Zone 5,3233,Chennai Maithri,Active,225042,225042
 Zone 5,3233,Chennai Medical Fraternity,Active,225162,225162
 Zone 5,3233,Chennai Noble Hearts,Active,90043,90043
 Zone 5,3233,Chennai Orchid,Active,226321,226321
-Zone 5,3233,Chennai Posh,Active,88629,88629
 Zone 5,3233,Chennai Prince City,Active,227743,227743
 Zone 5,3233,Chennai Rainbow,Active,88983,88983
 Zone 5,3233,Chennai Rising Stars,Active,226342,226342
@@ -3173,7 +3170,6 @@ Zone 5,3233,Tharamani,Active,222588,222588
 Zone 5,3233,United Chennai,Active,86463,86463
 Zone 5,3234,Centennial Madras,Active,226370,226370
 Zone 5,3234,Chennai Amigos,Active,226911,226911
-Zone 5,3234,Chennai Anchorage,Active,226581,226581
 Zone 5,3234,Chennai Ashok Pillar,Active,225707,225707
 Zone 5,3234,Chennai Classic,Active,224322,224322
 Zone 5,3234,Chennai Evergreen,Active,89911,89911
@@ -3286,25 +3282,22 @@ Zone 6,3240,Unakoti,Active,222416,222416
 Zone 6,3250,Arrah,Active,15987,15987
 Zone 6,3250,Aurangabad,Active,71755,71755
 Zone 6,3250,Begusarai,Active,23304,23304
-Zone 6,3250,Bettiah Central,Active,84681,84681
 Zone 6,3250,Bettiah Town,Active,224697,224697
 Zone 6,3250,Bhagalpur,Active,16000,16000
 Zone 6,3250,Bhurkunda,Active,58456,58456
 Zone 6,3250,Biharsharif,Active,16004,16004
+Zone 6,3250,Bihar Sharif Vibrant,Active,228463,228463
 Zone 6,3250,Bodh Gaya,Active,53740,53740
 Zone 6,3250,Bodhgaya Regency,Active,90512,90512
 Zone 6,3250,Bokaro Midtown Couples,Active,86086,86086
-Zone 6,3250,Bokaro Steel City,Active,16006,16006
 Zone 6,3250,Chakia,Active,86785,86785
 Zone 6,3250,Chanakya,Active,78492,78492
 Zone 6,3250,Chanakya Pride,Active,224309,224309
 Zone 6,3250,Chapra,Active,16010,16010
-Zone 6,3250,Chas,Active,60875,60875
 Zone 6,3250,Daltonganj,Active,16014,16014
 Zone 6,3250,Damodar Valley,Active,52371,52371
 Zone 6,3250,Darbhanga,Active,16016,16016
 Zone 6,3250,Darbhanga City,Active,227410,227410
-Zone 6,3250,Darbhanga Vidyapati,Active,89528,89528
 Zone 6,3250,Deoghar,Active,16017,16017
 Zone 6,3250,Dhanbad Central,Active,86232,86232
 Zone 6,3250,Dhanbad North,Active,89600,89600
@@ -3380,6 +3373,7 @@ Zone 6,3250,Supaul,Active,223059,223059
 Zone 6,3250,Tirhut,Active,224681,224681
 Zone 6,3250,Urevela,Active,55875,55875
 Zone 6,3250,Vasundhara Patna,Active,225523,225523
+Zone 6,3250,Vidyapati Darbhanga,Active,89528,89528
 Zone 6,3250,Vikramshila,Active,85211,85211
 Zone 6,3250,Vikramshila Pink,Active,88782,88782
 Zone 6,3261,Anuppur Greater,Active,225250,225250
@@ -3427,7 +3421,6 @@ Zone 6,3261,Raipur Cosmo Divas,Active,224601,224601
 Zone 6,3261,Raipur East,Active,23298,23298
 Zone 6,3261,Raipur Excellence,Active,228208,228208
 Zone 6,3261,Raipur Friends,Active,226245,226245
-Zone 6,3261,Raipur Greater,Active,31295,31295
 Zone 6,3261,Raipur Heritage,Active,77128,77128
 Zone 6,3261,Raipur Infinity,Active,227593,227593
 Zone 6,3261,Raipur Mid Town,Active,16060,16060
@@ -3468,7 +3461,6 @@ Zone 6,3262,Baripada Heritage,Active,88326,88326
 Zone 6,3262,Baripada Mayur,Active,226387,226387
 Zone 6,3262,Basudevpur,Active,222364,222364
 Zone 6,3262,Berhampur Mid Town,Active,15997,15997
-Zone 6,3262,Berhampur Silk City,Active,52971,52971
 Zone 6,3262,Berhampur Sunrise,Active,228376,228376
 Zone 6,3262,Betnoti,Active,88693,88693
 Zone 6,3262,Bhandaripokhari,Active,224179,224179
@@ -3495,6 +3487,7 @@ Zone 6,3262,Bhubaneswar Temple City,Active,225742,225742
 Zone 6,3262,Bhubaneswar Unique,Active,90557,90557
 Zone 6,3262,Biraja Kshetra,Active,91232,91232
 Zone 6,3262,Brahmapur Creative,Active,227340,227340
+Zone 6,3262,Brahmapur Silk City,Active,52971,52971
 Zone 6,3262,Chatrapur-Ganjam,Active,79912,79912
 Zone 6,3262,Choudwar,Active,56058,56058
 Zone 6,3262,Cuttack Abhinav,Active,88013,88013
@@ -3546,7 +3539,6 @@ Zone 6,3292,Burtibang Dhorpatan,Active,90184,90184
 Zone 6,3292,Butwal Metro,Active,228305,228305
 Zone 6,3292,Capital Butwal,Active,221964,221964
 Zone 6,3292,Central Banke,Active,222032,222032
-Zone 6,3292,Central Kapilvastu,Active,223422,223422
 Zone 6,3292,Dhulikhel Shikhalapur,Active,226059,226059
 Zone 6,3292,E-Club of Medicofusion Hybrid Nepal,Active,221981,221981
 Zone 6,3292,E-Club of Namobuddha,Active,226271,226271
