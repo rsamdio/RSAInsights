@@ -31,7 +31,7 @@ This index is the primary navigation layer for AI coding agents. It provides a d
 | `app/club/[clubId]/page.js` | Universal Club Report: 2,820+ club profiles, TRF details, compliance action center | Club-level tasks |
 | `app/worldwide/page.js` | Worldwide Statistics: global club/member leaderboards, country rankings, baseline deltas | Global / Country stats |
 | `app/api/filters/route.js` | Server route providing dynamic filter options (cached 1d, stale 7d) | Filter backend tasks |
-| `app/api/v1/` | Public REST API endpoints (20 endpoints: summary, zones, districts, clubs, compliance including unified, opportunities, TRF, leaderboards, interact, worldwide) | REST API tasks |
+| `app/api/v1/` | Public REST API endpoints (summary, zones, districts, clubs, compliance including unified + baseline-outcomes, opportunities, TRF, leaderboards, interact, worldwide) | REST API tasks |
 | `app/api/mcp/route.js` | Dual-era HTTP MCP endpoint (default `2025-11-25`, full `2026-07-28` when requested) with SSE probe; answers `resources/templates/list` with an empty list; legacy ping only (modern ping returns `-32601`) | Remote MCP tasks |
 | `app/sse/route.js`, `app/api/sse/route.js`, `app/mcp/route.js`, `app/messages/route.js` | Dedicated MCP transports (SSE stream, Streamable HTTP, message ingress) for OpenAI/ChatGPT probes | MCP transport endpoints |
 | `lib/mcp/sse.js` | MCP version policy hub (default `2025-11-25`, modern `2026-07-28`), dual-era result shaping, CORS, SSE stream/session memory | MCP protocol / SSE tasks |
@@ -86,6 +86,7 @@ This index is the primary navigation layer for AI coding agents. It provides a d
                      [data/]
         - metadata.json (release date & rates) - all_clubs.json (2,820+ clubs)
         - dashboard_summary.json  - arrears.json & no_officers.json
+        - baseline_compliance_outcomes.json (July terminated/resolved/still_open)
         - zone_summary.json       - worldwide_clubs.json (9,820+ clubs)
         - worldwide_summary.json  - trf_contributions.json
         - unified_issues.json     - new_clubs.json (+ CSV equivalents)

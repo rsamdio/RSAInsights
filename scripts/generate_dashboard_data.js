@@ -394,6 +394,8 @@ function ensurePrevComplianceBucket(map, dist, extra = {}) {
     return map[dist];
 }
 
+const baselineComplianceClubs = [];
+
 const prevArrearsData = {};
 let prevArrearsExcludedTerminated = 0;
 let prevArrearsResolved = 0;
@@ -409,32 +411,62 @@ try {
             atRisk: 0, outstanding: 0, outstandingUSD: 0, arrUniv: 0, arrComm: 0
         });
 
+        const amtUSD = parseCurrency(row[' USD Outstanding ']);
+        const amtINR = Math.round(amtUSD * BASELINE_EXCHANGE_RATE);
+        const baseLabel = (row['Club Base'] || '').toString().trim() || 'Unknown';
+        const clubName = (row['Club Name'] || row['Rotaract Club Name'] || '').toString().trim();
+        const sponsorClubs = (row['Sponsor Clubs'] || row['Sponsor Club'] || '').toString().trim();
+
         // Terminated clubs leave the active roster; that is not arrears resolution.
         if (!activeClubIds.has(clubId)) {
             bucket.terminated += 1;
             prevArrearsExcludedTerminated += 1;
+            baselineComplianceClubs.push({
+                id: clubId,
+                name: clubName,
+                district: dist,
+                zone: districtToZone[dist],
+                base: baseLabel,
+                cohort: 'arrears',
+                outcome: 'terminated',
+                outstandingINR: amtINR,
+                outstandingUSD: amtUSD,
+                sponsorClubs: sponsorClubs || ''
+            });
             return;
         }
 
         bucket.count += 1;
-        if (!currentArrearsClubIds.has(clubId)) {
+        const outcome = !currentArrearsClubIds.has(clubId) ? 'resolved' : 'still_open';
+        if (outcome === 'resolved') {
             bucket.resolved += 1;
             prevArrearsResolved += 1;
         }
 
-        const amtUSD = parseCurrency(row[' USD Outstanding ']);
-        const amtINR = Math.round(amtUSD * BASELINE_EXCHANGE_RATE);
         bucket.outstanding += amtINR;
         bucket.outstandingUSD += amtUSD;
         if (amtUSD >= 75) {
             bucket.atRisk += 1;
         }
-        const baseType = (row['Club Base'] || '').toString().toLowerCase();
+        const baseType = baseLabel.toLowerCase();
         if (baseType.includes('university')) {
             bucket.arrUniv += 1;
         } else if (baseType.includes('community')) {
             bucket.arrComm += 1;
         }
+
+        baselineComplianceClubs.push({
+            id: clubId,
+            name: clubName,
+            district: dist,
+            zone: districtToZone[dist],
+            base: baseLabel,
+            cohort: 'arrears',
+            outcome,
+            outstandingINR: amtINR,
+            outstandingUSD: amtUSD,
+            sponsorClubs: sponsorClubs || ''
+        });
     });
     console.log(`Baseline arrears: ${prevArrearsResolved} resolved, ${prevArrearsExcludedTerminated} terminated (excluded from delta denominator).`);
 } catch (e) {
@@ -456,25 +488,55 @@ try {
             noOffUniv: 0, noOffComm: 0
         });
 
+        const baseLabel = (row['Club Base'] || row['Rotaract Club Base'] || '').toString().trim() || 'Unknown';
+        const clubName = (row['Rotaract Club Name'] || row['Club Name'] || '').toString().trim();
+        const sponsorClubs = (row['Sponsor Clubs'] || row['Sponsor Club'] || '').toString().trim();
+
         // Terminated clubs leave the active roster; that is not officer-report resolution.
         if (!activeClubIds.has(clubId)) {
             bucket.terminated += 1;
             prevOfficersExcludedTerminated += 1;
+            baselineComplianceClubs.push({
+                id: clubId,
+                name: clubName,
+                district: dist,
+                zone: districtToZone[dist],
+                base: baseLabel,
+                cohort: 'missing_officers',
+                outcome: 'terminated',
+                outstandingINR: 0,
+                outstandingUSD: 0,
+                sponsorClubs: sponsorClubs || ''
+            });
             return;
         }
 
         bucket.count += 1;
-        if (!currentOfficersClubIds.has(clubId)) {
+        const outcome = !currentOfficersClubIds.has(clubId) ? 'resolved' : 'still_open';
+        if (outcome === 'resolved') {
             bucket.resolved += 1;
             prevOfficersResolved += 1;
         }
 
-        const baseType = (row['Club Base'] || '').toString().toLowerCase();
+        const baseType = baseLabel.toLowerCase();
         if (baseType.includes('university')) {
             bucket.noOffUniv += 1;
         } else if (baseType.includes('community')) {
             bucket.noOffComm += 1;
         }
+
+        baselineComplianceClubs.push({
+            id: clubId,
+            name: clubName,
+            district: dist,
+            zone: districtToZone[dist],
+            base: baseLabel,
+            cohort: 'missing_officers',
+            outcome,
+            outstandingINR: 0,
+            outstandingUSD: 0,
+            sponsorClubs: sponsorClubs || ''
+        });
     });
     console.log(`Baseline missing officers: ${prevOfficersResolved} resolved, ${prevOfficersExcludedTerminated} terminated (excluded from delta denominator).`);
 } catch (e) {
@@ -1044,6 +1106,41 @@ fs.writeFileSync('data/all_clubs.json', JSON.stringify(allClubsSheet, null, 2));
 fs.writeFileSync('data/trf_contributions.json', JSON.stringify(trfSheet, null, 2));
 fs.writeFileSync('data/new_clubs.json', JSON.stringify(newClubsSheet, null, 2));
 fs.writeFileSync('data/district_officers.json', JSON.stringify(districtOfficersSheet, null, 2));
+
+const baselineComplianceTotals = {
+    arrearsTerminated: 0,
+    arrearsResolved: 0,
+    arrearsStillOpen: 0,
+    noOfficersTerminated: 0,
+    noOfficersResolved: 0,
+    noOfficersStillOpen: 0
+};
+baselineComplianceClubs.forEach(c => {
+    if (c.cohort === 'arrears') {
+        if (c.outcome === 'terminated') baselineComplianceTotals.arrearsTerminated += 1;
+        else if (c.outcome === 'resolved') baselineComplianceTotals.arrearsResolved += 1;
+        else baselineComplianceTotals.arrearsStillOpen += 1;
+    } else if (c.cohort === 'missing_officers') {
+        if (c.outcome === 'terminated') baselineComplianceTotals.noOfficersTerminated += 1;
+        else if (c.outcome === 'resolved') baselineComplianceTotals.noOfficersResolved += 1;
+        else baselineComplianceTotals.noOfficersStillOpen += 1;
+    }
+});
+baselineComplianceClubs.sort((a, b) => {
+    const d = String(a.district || '').localeCompare(String(b.district || ''), undefined, { numeric: true });
+    if (d !== 0) return d;
+    return String(a.name || '').localeCompare(String(b.name || ''));
+});
+const baselineCompliancePayload = {
+    baselineDate: metadata.baselineDate || '1 July 2026',
+    dataAsOf: DATA_AS_OF_DATE,
+    note: 'July arrears/missing-officer baseline clubs classified vs today active roster. Terminated means left active roster (not counted as resolution).',
+    totals: baselineComplianceTotals,
+    clubs: baselineComplianceClubs
+};
+fs.writeFileSync('data/baseline_compliance_outcomes.json', JSON.stringify(baselineCompliancePayload, null, 2));
+console.log(`Saved data/baseline_compliance_outcomes.json (${baselineComplianceClubs.length} club-cohort rows).`);
+exportToCsv(baselineComplianceClubs, 'data/baseline_compliance_outcomes.csv');
 
 let totalWorldwideClubs = 0;
 let totalWorldwideMembers = 0;

@@ -111,6 +111,7 @@ const expectedJsonFiles = [
     'all_clubs.json',
     'arrears.json',
     'no_officers.json',
+    'baseline_compliance_outcomes.json',
     'rotary_no_sponsor.json',
     'rotary_no_interact.json',
     'unified_issues.json',

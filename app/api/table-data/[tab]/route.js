@@ -8,6 +8,7 @@ import {
     getTRFContributions, 
     getAllClubs 
 } from '@/lib/api';
+import { getTerminatedClubsTable } from '@/lib/services/analyticsService';
 import { withApiTelemetry } from '@/lib/telemetry/axiom';
 
 export const dynamic = 'force-dynamic';
@@ -194,6 +195,16 @@ export const GET = withApiTelemetry(async function GET(request, { params }) {
                     'Total Reported Members': c['Total Reported Members'] ?? c.members ?? 0
                 }));
                 return NextResponse.json(trimmed, { headers: CACHE_HEADERS });
+            }
+
+            case 'terminated': {
+                const result = await getTerminatedClubsTable({
+                    zone: selectedZones.length > 0 ? selectedZones.join(',') : '',
+                    district: selectedDistricts.length > 0 ? selectedDistricts.join(',') : '',
+                    limit: 5000,
+                    offset: 0
+                });
+                return NextResponse.json(result.data || result.clubs || [], { headers: CACHE_HEADERS });
             }
 
             default:

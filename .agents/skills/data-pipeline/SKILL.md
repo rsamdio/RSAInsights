@@ -21,6 +21,7 @@ This skill guides the data ingestion, aggregation, and export pipeline for the R
    - `data/all_clubs.json`: Master roster for all 2,820+ South Asian clubs.
    - `data/rotary_no_sponsor.json` & `data/rotary_no_interact.json`: Rotary clubs without Rotaract / Interact sponsorship.
    - `data/arrears.json` & `data/no_officers.json`: Compliance records.
+  - `data/baseline_compliance_outcomes.json`: July arrears/missing-officer cohort rows with outcome `terminated` | `resolved` | `still_open` (club-level; termination is not resolution).
    - `data/trf_contributions.json` & `data/new_clubs.json`: TRF and new club records.
    - `data/district_officers.json` & `data/zone_summary.json`: Officer & district summaries.
    - Matching `.csv` exports for all tabular datasets.

@@ -17,6 +17,8 @@ const TAB_ALIASES = {
     new_clubs: 'new_clubs',
     trf: 'trf',
     all_clubs: 'all_clubs',
+    terminated: 'terminated',
+    terminated_clubs: 'terminated',
 };
 
 function LazyTabContent({ tabKey, initialData, columns, exportFilename, zone, district, cache }) {
@@ -132,7 +134,8 @@ function GlobalTablesInner({
     rotaryNoInteractData, 
     newClubsData, 
     trfData, 
-    allClubsData 
+    allClubsData,
+    terminatedData
 }) {
     const tabCache = useRef({});
     const searchParams = useSearchParams();
@@ -600,6 +603,50 @@ function GlobalTablesInner({
         }
     ];
 
+    // July compliance-cohort clubs no longer on the active roster (termination is not resolution).
+    const terminatedCols = [
+        {
+            header: 'Zone',
+            id: 'RI_Zone',
+            accessorKey: 'RI Zone',
+            accessorFn: row => String(row['RI Zone'] || '').replace('Zone ', '').trim()
+        },
+        { header: 'District', accessorKey: 'District' },
+        {
+            header: 'Club Name',
+            id: 'Club_Name',
+            accessorKey: 'Club Name',
+            cell: info => info.getValue() || '---'
+        },
+        { header: 'Club Base', id: 'Club_Base', accessorKey: 'Club Base' },
+        {
+            header: 'Cohort',
+            id: 'Cohort',
+            accessorKey: 'Cohort',
+            cell: info => info.getValue() || '---'
+        },
+        {
+            header: 'Sponsor Clubs',
+            id: 'Sponsor_Clubs',
+            accessorKey: 'Sponsor Clubs',
+            accessorFn: row => {
+                const val = row['Sponsor Clubs'] || row.sponsorClubs || '';
+                return val === 'None Reported' ? '' : val;
+            },
+            cell: info => info.getValue() || '---'
+        },
+        {
+            header: 'July Outstanding (₹)*',
+            id: 'Outstanding_INR',
+            accessorKey: 'Outstanding INR',
+            accessorFn: row => Number(row['Outstanding INR'] ?? row.outstandingINR ?? 0),
+            cell: info => {
+                const val = Number(info.getValue() || 0);
+                return val > 0 ? `₹${Math.round(val).toLocaleString('en-IN')}` : '---';
+            }
+        }
+    ];
+
     const tabsData = [
         { id: 'summary', label: 'District Summary', content: () => <DataTable data={validZoneData} columns={districtCols} exportFilename="District_Summary" /> },
         { id: 'arrears', label: 'Clubs in Arrears', content: () => <LazyTabContent key={`arrears:${zone || 'all'}:${district || 'all'}`} tabKey="arrears" initialData={arrearsData} columns={arrearsCols} exportFilename="Clubs_In_Arrears" zone={zone} district={district} cache={tabCache} /> },
@@ -608,7 +655,8 @@ function GlobalTablesInner({
         { id: 'rotary_no_interact', label: 'Rotary w/o Interact', content: () => <LazyTabContent key={`rotary_no_interact:${zone || 'all'}:${district || 'all'}`} tabKey="rotary_no_interact" initialData={rotaryNoInteractData} columns={rotaryNoInteractCols} exportFilename="Rotary_Without_Interact" zone={zone} district={district} cache={tabCache} /> },
         { id: 'new_clubs', label: 'New Clubs', content: () => <LazyTabContent key={`new_clubs:${zone || 'all'}:${district || 'all'}`} tabKey="new_clubs" initialData={newClubsData} columns={newClubsCols} exportFilename="New_Clubs" zone={zone} district={district} cache={tabCache} /> },
         { id: 'trf', label: 'TRF Contributions', content: () => <LazyTabContent key={`trf:${zone || 'all'}:${district || 'all'}`} tabKey="trf" initialData={trfData} columns={trfCols} exportFilename="TRF_Contributions" zone={zone} district={district} cache={tabCache} /> },
-        { id: 'all_clubs', label: 'All Clubs Roster', content: () => <LazyTabContent key={`all_clubs:${zone || 'all'}:${district || 'all'}`} tabKey="all_clubs" initialData={allClubsData} columns={allClubsCols} exportFilename="All_Clubs_Roster" zone={zone} district={district} cache={tabCache} /> }
+        { id: 'all_clubs', label: 'All Clubs Roster', content: () => <LazyTabContent key={`all_clubs:${zone || 'all'}:${district || 'all'}`} tabKey="all_clubs" initialData={allClubsData} columns={allClubsCols} exportFilename="All_Clubs_Roster" zone={zone} district={district} cache={tabCache} /> },
+        { id: 'terminated', label: 'Terminated Clubs', content: () => <LazyTabContent key={`terminated:${zone || 'all'}:${district || 'all'}`} tabKey="terminated" initialData={terminatedData} columns={terminatedCols} exportFilename="Terminated_Clubs" zone={zone} district={district} cache={tabCache} /> }
     ];
 
     const handleTabChange = (tabId) => {

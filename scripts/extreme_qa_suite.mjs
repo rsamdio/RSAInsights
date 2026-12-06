@@ -621,6 +621,22 @@ async function sectionCompliance() {
         expectTrue(r.data.total < overall.arrearsClubs, 'subset');
         return String(r.data.total);
     });
+    await test('MCP', 'find_compliance_risks includes baselineOutcomes', async () => {
+        const r = await mcpTool('find_compliance_risks', { riskType: 'arrears', limit: 3 });
+        expectTrue(!r.isError, errText(r.data));
+        expectTrue(!!r.data.baselineOutcomes, 'baselineOutcomes');
+        expectFinitePositive(r.data.baselineOutcomes.totals?.terminatedClubs, 'terminatedClubs');
+        expectTrue(Array.isArray(r.data.baselineOutcomes.terminatedClubs), 'terminated list');
+        expectTrue(r.data.baselineOutcomes.terminatedClubs.length > 0, 'terminated nonempty');
+        return `terminated=${r.data.baselineOutcomes.totals.terminatedClubs}`;
+    });
+    await test('MCP', 'get_summary includes baselineCompliance', async () => {
+        const r = await mcpTool('get_summary', {});
+        expectTrue(!r.isError, errText(r.data));
+        expectTrue(!!r.data.baselineCompliance, 'baselineCompliance');
+        expectFinitePositive(r.data.baselineCompliance.totals?.arrearsTerminated, 'arrearsTerminated');
+        return String(r.data.baselineCompliance.totals.arrearsTerminated);
+    });
     await test('MCP', 'find_dual_risk_clubs default', async () => {
         const r = await mcpTool('find_dual_risk_clubs', { limit: 3 });
         expectTrue(!r.isError, errText(r.data));
@@ -851,6 +867,16 @@ async function sectionRest() {
         ['/api/v1/compliance/officers?limit=2', (b) => expectEq(b.total, officers.length, 'off')],
         ['/api/v1/compliance/dual-risk?limit=2', (b) => expectFinitePositive(b.total, 'dual')],
         ['/api/v1/compliance/unified?limit=2', (b) => expectEq(b.total, unified.length, 'uni')],
+        ['/api/v1/compliance/baseline-outcomes?outcome=terminated&limit=5', (b) => {
+            expectFinitePositive(b.total, 'baseline total');
+            expectTrue(Array.isArray(b.clubs) && b.clubs.length > 0, 'baseline clubs');
+            expectTrue(b.clubs.every(c => c.outcome === 'terminated'), 'all terminated');
+        }],
+        ['/api/table-data/terminated?district=3011', (b) => {
+            const rows = Array.isArray(b) ? b : (b.data || []);
+            expectFinitePositive(rows.length, 'terminated table');
+            expectTrue(rows.every(r => String(r.District) === '3011'), 'district scoped');
+        }],
         ['/api/v1/interact', (b) => expectEq(b.totalInteractClubs ?? b.total, overall.totalInteractClubs, 'int')],
         ['/api/v1/opportunities/rotary?type=no_rotaract&limit=2', (b) => expectEq(b.total, noSponsor.length, 'nr')],
         ['/api/v1/opportunities/rotary?type=no_interact&limit=2', (b) => expectEq(b.total, noInteract.length, 'ni')],

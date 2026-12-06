@@ -21,6 +21,7 @@ This skill defines the design, terminology, and component patterns for the Rotar
 - **Club Drilldown & Roster Table Columns:**
   - Drilldown tables listing individual Rotaract clubs (`DistrictTable`, `Clubs in Arrears`, `Missing Officers`, `New Clubs`, `TRF Contributions`, `All Clubs Roster`) must include a `"Sponsor Clubs"` column displaying the sponsoring Rotary or Rotaract club names and exporting cleanly to CSV.
   - `"Clubs in Arrears"` table must include `"Affected Members"` displaying billable member count recorded for each club in arrears.
+  - `"Terminated Clubs"` tab (last Deep Data Drilldown tab): July arrears/missing-officer baseline clubs no longer on today's active roster. Deduped by club id with Cohort `Arrears`, `Missing Officers`, or `Both`. Termination is never treated as resolution. No club profile Action link (clubs left the active roster).
 - **Sponsorship & Youth Service:**
   - Dedicated drilldown tabs: `"Rotary w/o Rotaract"` and `"Rotary w/o Interact"`.
   - Terminology: Always use `"Sponsor Clubs"` (or `"Sponsor Club(s)"`) to reflect Rotaract, Rotary, and joint sponsorships.

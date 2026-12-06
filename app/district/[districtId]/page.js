@@ -407,7 +407,9 @@ export default async function DistrictPage({ params }) {
             <div id="section-tables" className="page-section-anchor">
             <h2 className="section-title" style={{ marginTop: '40px' }}>Deep Data Drilldown - District {districtId}</h2>
             <GlobalTables 
-                zoneTableData={zoneTableData} 
+                zoneTableData={zoneTableData}
+                zone={districtData.zone}
+                district={districtId}
                 arrearsData={arrearsData} 
                 officersData={officersData} 
                 rotaryData={rotaryData} 

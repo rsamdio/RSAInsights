@@ -85,7 +85,7 @@
 
 ### Tables (`components/tables/`)
 - `DataTable.js`: TanStack Table with 250ms debounced search, sort, pagination (15/25/50/100), CSV export via Blob URL.
-- `GlobalTables.js`: 8-tab deep drilldown (District Summary, Arrears, Missing Officers, Rotary w/o Rotaract, Rotary w/o Interact, New Clubs, TRF Contributions, All Clubs Roster). Each tab uses a lazy `content()` function.
+- `GlobalTables.js`: 9-tab deep drilldown (District Summary, Arrears, Missing Officers, Rotary w/o Rotaract, Rotary w/o Interact, New Clubs, TRF Contributions, All Clubs Roster, Terminated Clubs). Each tab uses a lazy `content()` function.
 - `DistrictTable.js`: Simplified club issues table at district level.
 
 ### Charts & Leaderboards
