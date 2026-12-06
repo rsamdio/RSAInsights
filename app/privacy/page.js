@@ -80,7 +80,7 @@ export default function PrivacyPolicyPage() {
                             <strong>No Sensitive Personal Data:</strong> We do not collect or process special categories of sensitive personal data (such as biometric data, health records, religious beliefs, or political opinions).
                         </li>
                         <li>
-                            <strong>Web Portal Telemetry:</strong> For visitors accessing the web dashboard, anonymous telemetry (aggregate page views, browser type, referring domain, and anonymized IP addresses) is gathered via Google Analytics to assess platform performance.
+                            <strong>Web Portal Telemetry:</strong> For visitors accessing the web dashboard, anonymous telemetry (aggregate page views, browser type, referring domain, and anonymized IP addresses) is gathered via Google Analytics to assess platform performance. Dashboard data requests are also recorded in server-side operational telemetry as described in Sections 4 and 5.
                         </li>
                     </ul>
                 </div>
@@ -115,7 +115,7 @@ export default function PrivacyPolicyPage() {
                         <li><strong>Cloudflare:</strong> Edge network proxy providing SSL/TLS termination, DDoS mitigation, and content delivery caching.</li>
                         <li><strong>Netlify:</strong> Cloud hosting infrastructure that hosts the Next.js application runtime and API serverless functions.</li>
                         <li><strong>Axiom:</strong> Optional server-side observability. When configured, structured operational events from REST and MCP handlers (tool or route name, filter/query arguments, status codes, latency, client IP, user-agent, and session identifiers) are sent to Axiom for diagnostics. Chat transcripts and AI-platform account profiles are not sent to Axiom.</li>
-                        <li><strong>OpenAI Platform:</strong> When you invoke the Rotaract Insights plugin via ChatGPT, communication between OpenAI and our MCP server is direct and governed by OpenAI's terms and privacy policies. No external third parties receive your queries.</li>
+                        <li><strong>OpenAI Platform:</strong> When you invoke the Rotaract Insights plugin via ChatGPT, communication between OpenAI and our MCP server is direct and governed by OpenAI's terms and privacy policies. Apart from the infrastructure and observability providers listed in this section, no additional third parties receive your queries.</li>
                         <li><strong>Anthropic Claude Platform:</strong> When you connect Rotaract Insights to Claude via the Model Context Protocol (Claude Connectors Directory, Claude Desktop, or Claude for Work), communication between Anthropic and our MCP server is direct, encrypted in transit via TLS, and governed by Anthropic's terms and data privacy standards. We do not receive Claude user account profiles or session credentials.</li>
                         <li><strong>Google Analytics:</strong> Provides aggregate, anonymized website traffic statistics for the browser interface (subject to Google's standard privacy safeguards with IP anonymization enabled).</li>
                     </ul>
@@ -153,7 +153,7 @@ export default function PrivacyPolicyPage() {
                     <ul style={{ margin: '0 0 14px 0', paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li><strong>Connector & Plugin Controls:</strong> You can install, enable, disable, disconnect, or remove Rotaract Insights at any time directly through OpenAI ChatGPT Plugin and App settings or Anthropic Claude Connector settings.</li>
                         <li><strong>Cookie & Telemetry Opt-Out:</strong> You can block cookies or disable JavaScript tracking in your browser or through privacy extensions (such as uBlock Origin or Privacy Badger) without losing access to the web dashboard.</li>
-                        <li><strong>Accountless Access:</strong> Because our services require no registration or user accounts, there are no personal user profiles, tracking histories, or stored credentials associated with your identity.</li>
+                        <li><strong>Accountless Access:</strong> Because our services require no registration or user accounts, there are no personal user profiles, tracking histories, or stored credentials associated with your identity, although short-lived operational telemetry may be retained as described in Section 5.</li>
                         <li><strong>Data Protection Inquiries:</strong> Under applicable data protection regulations (such as GDPR, CCPA, and the Digital Personal Data Protection Act), you have the right to inquire about our data practices or request information by contacting our privacy team.</li>
                     </ul>
                 </div>
@@ -168,7 +168,7 @@ export default function PrivacyPolicyPage() {
                     </p>
                     <ul style={{ margin: '0 0 14px 0', paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li><strong>Club Rosters:</strong> Official club names, charter IDs, district alignments, community or university classifications, and sponsoring Rotary clubs.</li>
-                        <li><strong>Leadership Directories:</strong> Public leadership names and designations for District Governors (DG), District Rotaract Representatives (DRR), and District Rotaract Committee Chairs (DRCC / DRC).</li>
+                        <li><strong>Leadership Directories:</strong> Public leadership names and designations for District Governors (DG), District Rotaract Representatives (DRR), and District Rotaract Committee Chairs (DRCC/DRC).</li>
                         <li><strong>Compliance Indicators:</strong> Aggregate membership headcounts, semi-annual dues arrears balances, and officer reporting status as compiled by Rotary International.</li>
                         <li><strong>The Rotary Foundation (TRF):</strong> Voluntary club-level giving records to the Annual Fund and PolioPlus.</li>
                         <li><strong>Worldwide Statistics:</strong> Global club, member, and country rankings published for benchmarking (outside the South Asia operational rollups).</li>
