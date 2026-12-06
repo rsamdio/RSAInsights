@@ -9,7 +9,7 @@ export const metadata = {
 };
 
 export default function TermsOfServicePage() {
-    const lastUpdated = 'September 2026';
+    const lastUpdated = 'December 2026';
 
     return (
         <div style={{ maxWidth: '960px', margin: '0 auto', padding: '20px 0 60px 0' }}>
@@ -96,11 +96,15 @@ export default function TermsOfServicePage() {
                         4. Open Data Licensing (ODbL)
                     </h2>
                     <p style={{ margin: '0 0 12px 0', fontSize: '14px', lineHeight: '1.7', color: 'var(--text-main)' }}>
-                        Master datasets and public API outputs are provided under the <strong>Open Data Commons Open Database License (ODbL)</strong>:
+                        Master datasets and public API outputs are provided under the <strong>Open Data Commons Open Database License v1.0 (ODbL-1.0)</strong>. The full license text is available at{' '}
+                        <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--primary, #0f4c81)' }}>
+                            opendatacommons.org/licenses/odbl/1-0/
+                        </a>.
                     </p>
                     <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li><strong>Attribution:</strong> You must credit <em>Rotaract South Asia MDIO (RSAMDIO)</em> and <em>Rotary International</em> when republishing or producing derivative works.</li>
                         <li><strong>Share-Alike:</strong> Any derivative database or enhanced dataset made publicly available must also be offered under the ODbL license.</li>
+                        <li><strong>Keep Open:</strong> You must keep the database (or a derivative database you publicly distribute) available under terms that preserve these freedoms; do not impose additional restrictions that prevent others from exercising ODbL rights.</li>
                     </ul>
                 </div>
 
