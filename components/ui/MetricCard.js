@@ -9,7 +9,7 @@ export default function MetricCard({ title, value, trend, comparison, isWarning 
             <h3>{title}</h3>
             <div className="value">{value}</div>
             {hasComparison ? (
-                <div className="metric-comparison" aria-label="Resolution vs July baseline">
+                <div className="metric-comparison" aria-label="Club outcomes since July 1">
                     <span className="metric-comparison-arrow">↓</span>
                     <span className="metric-comparison-resolved">
                         {(comparison.resolved || 0).toLocaleString()} resolved
@@ -19,7 +19,7 @@ export default function MetricCard({ title, value, trend, comparison, isWarning 
                         {(comparison.terminated || 0).toLocaleString()} terminated
                     </span>
                     <span className="metric-comparison-baseline">
-                        {' '}{comparison.baseline || 'vs July'}
+                        {' '}{comparison.baseline || 'vs July 1'}
                     </span>
                 </div>
             ) : trend ? (

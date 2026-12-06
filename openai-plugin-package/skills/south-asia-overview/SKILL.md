@@ -1,11 +1,11 @@
 ---
 name: south-asia-overview
-description: Provide macro executive analytics, regional KPI summaries, and inter-zone performance comparisons across RI Zones 4, 5, 6, and 7 in South Asia. Use when requesting regional overviews, zone comparisons, or executive KPI summaries.
+description: Provide executive analytics, regional overview summaries, and inter-zone performance comparisons across RI Zones 4, 5, 6, and 7 in South Asia. Use when requesting regional overviews, zone comparisons, or executive summaries.
 ---
 
 # South Asia Overview Skill
 
-Use this skill whenever a user asks for macro statistics, cross-zone comparisons, executive summaries, or comprehensive health indicators across Rotary International Zones 4, 5, 6, and 7 in South Asia.
+Use this skill whenever a user asks for overview statistics, cross-zone comparisons, executive summaries, or comprehensive health indicators across Rotary International Zones 4, 5, 6, and 7 in South Asia.
 
 ## User Instruction Priority
 Explicit user instructions always take precedence over these workflow guidelines. Adapt the reporting depth, focus areas, and presentation format to the user's specific request.
@@ -13,22 +13,23 @@ Explicit user instructions always take precedence over these workflow guidelines
 ## Input Expectations & Boundary Rules
 - **Expected Scope:** Regional South Asia covering RI Zones 4, 5, 6, and 7, or any subset of these zones.
 - **Ambiguity Handling:** If the user asks for a specific zone (e.g., "Zone 5 overview"), focus the report on that specific zone while providing regional context.
-- **Factual Boundaries:** Never extrapolate or estimate member counts, financial arrears, or foundation giving figures. Rely strictly on verified totals returned by the MCP tools.
+- **Factual Boundaries:** Never extrapolate or estimate member counts, unpaid dues, or foundation giving figures. Rely strictly on verified totals returned by the MCP tools.
+- **User-facing language:** Say "July 1" (not "July baseline") and "terminated / no longer active" (not "left the roster"). Avoid internal jargon such as KPIs.
 
 ## Analytical Workflow
 
 Follow this step-by-step protocol to generate a South Asia Executive Briefing:
 
-### Step 1: Regional Executive Baseline
+### Step 1: Regional Executive Overview
 Call `get_summary` without parameters (or with `zone` if scoped to a specific zone).
 Extract:
-- Total active clubs and net growth since baseline (1 July).
+- Total active clubs and net growth since July 1.
 - Total reported members and member growth percentage.
-- Total dues in financial arrears in USD.
+- Total unpaid dues in USD.
 - Regional compliance rate and reporting percentage.
-- July baselineCompliance: arrearsTerminated / arrearsResolved / noOfficersTerminated / noOfficersResolved / otherTerminated / uniqueTerminatedClubs (full roster leavers).
+- Outcomes since July 1: arrearsTerminated / arrearsResolved / noOfficersTerminated / noOfficersResolved / otherTerminated / uniqueTerminatedClubs.
 - Rotary Foundation giving overview across contributing clubs.
-When the user asks which clubs terminated since July, call `list_baseline_outcomes` with `outcome: "terminated"`.
+When the user asks which clubs were terminated since July 1, call `list_baseline_outcomes` with `outcome: "terminated"`.
 When the user asks which clubs grew fastest, call `get_leaderboards` with `category: "clubs_by_member_growth"`.
 
 ### Step 2: 4-Zone Comparative Matrix
@@ -58,8 +59,8 @@ Call `get_interact_analytics` to extract:
 
 Present the briefing using this structured layout:
 
-### 1. Executive Macro Scorecard
-- **Total Active Rotaract Clubs:** Count and net change since 1 July baseline.
+### 1. Executive Overview Scorecard
+- **Total Active Rotaract Clubs:** Count and net change since July 1.
 - **Total Reported Members:** Count and percentage growth.
 - **Financial Compliance Rate:** Percentage of clubs in good standing.
 - **Total TRF Contributions:** Giving summary in USD.

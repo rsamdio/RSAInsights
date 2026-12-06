@@ -17,14 +17,14 @@ Explicit user instructions always take precedence over these workflow guidelines
 
 ## Analytical Workflow
 
-Follow this step-by-step protocol to construct a comprehensive District Audit Dossier:
+Follow this step-by-step protocol to construct a clear District Report:
 
-### Step 1: Baseline Metrics and Leadership Roster
+### Step 1: Overview Metrics and Leadership Contacts
 Call `get_district_insights` with the requested `district` number (e.g. `3000`, `3191`, `3220`).
 Extract:
 - District Governor (DG), District Rotaract Representative (DRR), and District Rotaract Committee Chair (DRC).
 - Total active clubs, reported members, and average club size.
-- Total financial arrears in USD and estimated local currency.
+- Total unpaid dues in USD and estimated local currency.
 - Arrears ratio (percentage of clubs with overdue dues).
 - Missing officers count and non-reporting percentage.
 
@@ -40,12 +40,13 @@ Extract:
 Call `find_compliance_risks` with `district` and `riskType: "arrears"` to identify clubs with dues obligations only.
 Separately call `find_compliance_risks` with `district` and `riskType: "missing_officers"` to identify administrative reporting delays on Rotary Club Central.
 
-### Step 4: July Baseline Outcomes (Terminated vs Resolved)
-Call `list_baseline_outcomes` with `outcome: "terminated"` and the target `district` to list full-roster July leavers (Cohort Arrears / Missing Officers / Both / Other).
+### Step 4: Outcomes Since July 1 (Terminated vs Resolved)
+Call `list_baseline_outcomes` with `outcome: "terminated"` and the target `district` to list clubs terminated since July 1 (Arrears / Missing Officers / Both / Other).
 Call `list_baseline_outcomes` with `outcome: "resolved"` for clubs that cleared the issue while remaining active.
 Alternatively use `find_compliance_risks` with `riskType: "terminated"` / `"resolved"` / `"still_open"`.
 **Critical:** Termination is never resolution. Do not present terminated clubs as compliance improvement.
 Also read `baselineCompliance` / `baselineOutcomes` fields when already returned by district or live-risk tools.
+When speaking to users, say "terminated / no longer active" and "since July 1".
 
 ### Step 5: Top Anchor Club Strength
 Call `get_leaderboards` with `district` and `category: "largest_clubs"` to identify thriving anchor clubs whose leadership practices can support struggling clubs.
@@ -56,12 +57,12 @@ Call `get_leaderboards` with `district` and `category: "largest_clubs"` to ident
 
 Present the audit using the following clear sections:
 
-### 1. Executive Summary and Leadership
+### 1. Overview and Leadership
 - **District Number and RI Zone**
 - **District Leadership Team:** DG, DRR, and DRC names.
 - **Overall Health Indicators:** Total Clubs, Total Members, and Compliance Ratio (% of clubs in good standing).
 
-### 2. Priority Attention Watchlist (Dual-Risk Clubs)
+### 2. Clubs with Unpaid Dues and Missing Officer Reports
 Format as a clean table:
 | Club Name | Club ID | Outstanding Balance | Status | Priority Level |
 |-----------|---------|---------------------|--------|----------------|
@@ -78,8 +79,8 @@ If no dual-risk clubs exist, note that the district has zero clubs with simultan
 - Clubs that have not reported club officers on Rotary Club Central.
 - Guidance on logging into My Rotary to submit executive officer records.
 
-### 5. July Baseline Outcomes
-- Terminated count and sample club names (left active roster for any reason).
+### 5. Outcomes Since July 1
+- Terminated count and sample club names (no longer active for any reason).
 - Resolved count (still active and cleared).
 - Explicit note that termination is not resolution.
 

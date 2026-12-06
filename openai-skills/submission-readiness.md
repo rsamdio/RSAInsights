@@ -27,17 +27,17 @@ This document certifies the submission readiness of the **Rotaract South Asia An
 
 ## 2. Capability Summary
 - **Tools (15):**
-  1. `get_summary`: Executive macro KPIs plus July `baselineCompliance` / `previousOverall`.
+  1. `get_summary`: Executive overview plus since-July 1 `baselineCompliance` / `previousOverall`.
   2. `get_leaderboards`: Multi-category rankings (largest clubs, TRF giving, arrears, new clubs, growth).
-  3. `get_districts`: District roster with leadership and July terminated/resolved counts.
+  3. `get_districts`: District directory with leadership and terminated/resolved counts since July 1.
   4. `get_district_insights`: District dossier with `baselineCompliance` samples.
   5. `get_zone_summary`: Zone summary with previousStats and baselineCompliance.
   6. `search_clubs`: Full-text search and multi-facet filtering across Rotaract clubs.
-  7. `get_club_profile`: Complete dossier for an individual Rotaract club.
+  7. `get_club_profile`: Complete profile for an individual Rotaract club.
   8. `get_new_clubs`: Newly chartered clubs in the current period.
-  9. `find_compliance_risks`: Live risks plus July `terminated` / `resolved` / `still_open`.
+  9. `find_compliance_risks`: Live risks plus since-July 1 `terminated` / `resolved` / `still_open`.
   10. `find_dual_risk_clubs`: Live dual-risk clubs plus `baselineOutcomes` sibling.
-  11. `list_baseline_outcomes`: Dedicated July cohort lists (terminated/resolved/still_open).
+  11. `list_baseline_outcomes`: Dedicated since-July 1 lists (terminated/resolved/still_open).
   12. `get_interact_analytics`: Interact statistics and Rotaract sponsorship connections.
   13. `find_rotary_opportunities`: Rotary clubs lacking Rotaract or Interact sponsorship.
   14. `get_foundation_giving`: The Rotary Foundation contributions from Rotaract clubs.
@@ -66,7 +66,7 @@ Data is synchronized and refreshed regularly with active timestamp indicators di
 
 ### A. Positive Test Cases (5)
 
-#### Test Case 1: Executive Macro Summary
+#### Test Case 1: Executive Overview
 - **Invocation:** `get_summary()`
 - **Expected Status:** Success (`isError: false`)
 - **Key Validation Points:**
@@ -88,12 +88,12 @@ Data is synchronized and refreshed regularly with active timestamp indicators di
   - Returns clubs in Zone 5 having both overdue financial dues AND missing officer reports.
   - Each item includes `outstandingINR`, `outstandingUSD`, `missingOfficers: true`, and `isAtRisk: true`.
 
-#### Test Case 3b: July Baseline Terminated Clubs
+#### Test Case 3b: Terminated Clubs Since July 1
 - **Invocation:** `list_baseline_outcomes({ outcome: "terminated", zone: "5", limit: 5 })`
 - **Expected Status:** Success (`isError: false`)
 - **Key Validation Points:**
   - Returns named clubs with `outcome: "terminated"`.
-  - Totals reflect July leavers; termination is not treated as resolution.
+  - Totals reflect clubs terminated since July 1; termination is not treated as resolution.
   - Distinct from live `at_risk_only` ($75+) results.
 
 #### Test Case 4: Global Benchmark Dual Rankings

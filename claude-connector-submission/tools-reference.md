@@ -2,15 +2,15 @@
 
 The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All tools include human-readable execution titles (`title`), risk annotations (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`), and explicit JSON schemas.
 
-**July baseline semantics:** `terminated` means a club left today's active roster for any reason (July club roster minus today active). Cohort may be Arrears, Missing Officers, Both, or Other (no July issue). Termination is never counted as resolution. Prefer `list_baseline_outcomes` for terminated/resolved/still_open lists. Club profiles and `clubs_by_member_growth` expose membership growth vs July.
+**Outcomes since July 1:** `terminated` means a club is no longer active for any reason (July 1 club list minus today active). Cohort may be Arrears, Missing Officers, Both, or Other (no July 1 arrears/officer issue). Termination is never counted as resolution. Prefer `list_baseline_outcomes` for terminated/resolved/still_open lists. Club profiles and `clubs_by_member_growth` expose membership growth vs July 1. When speaking to users, say "July 1" and "terminated / no longer active".
 
 ---
 
 ## Complete Tools Catalog
 
 ### 1. `get_summary`
-- **Execution Title:** Executive Macro KPI Dashboard
-- **Description:** Get the top-level executive KPI dashboard for South Asia (RI Zones 4, 5, 6, 7 combined) or scoped to a single zone. Returns: total clubs, reported members, financial arrears in both INR and USD, clubs missing officer reports, TRF giving totals, new charters this period, and university vs community club breakdown.
+- **Execution Title:** South Asia Overview
+- **Description:** Get the top-level Rotaract overview for South Asia (RI Zones 4, 5, 6, 7 combined) or scoped to a single zone. Returns: total clubs, reported members, unpaid dues in both INR and USD, clubs missing officer reports, TRF giving totals, new charters this period, and university vs community club breakdown.
 - **Parameters:**
   - `zone` (string, optional): e.g. `"Zone 5"` or `"5"`.
 - **Annotations:** `readOnlyHint: true`, `idempotentHint: true`, `destructiveHint: false`.
@@ -18,7 +18,7 @@ The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All 
 ---
 
 ### 2. `get_leaderboards`
-- **Execution Title:** Ranked Performance Leaderboards
+- **Execution Title:** Club and District Rankings
 - **Description:** Get ranked top-N lists for clubs and districts in South Asia. Includes `clubs_by_member_growth` (membership % vs July 1, South Asia only).
 - **Parameters:**
   - `category` (string, optional): `"all"`, `"largest_clubs"`, `"clubs_by_member_growth"`, `"community_clubs"`, `"university_clubs"`, `"trf_giving"`, `"highest_arrears"`, `"at_risk_clubs"`, `"districts_by_clubs"`, `"districts_by_members"`, `"districts_by_trf"`, `"districts_by_arrears"`, `"districts_by_no_officers"`, `"districts_by_growth"`, `"districts_by_member_growth"`, `"new_clubs"`.
@@ -29,7 +29,7 @@ The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All 
 
 ### 3. `get_districts`
 - **Execution Title:** District Directory & Contacts
-- **Description:** List Rotary districts in South Asia with KPIs, leadership contacts (DG, DRR, DRC), financial health, TRF contributions, and growth metrics. Filter by zone (4, 5, 6, or 7) or country (India, Nepal, Sri Lanka). Sort by members, totalClubs, arrearsClubs, outstanding, trf, newClubs, interactGrowth, or noOfficers.
+- **Description:** List Rotary districts in South Asia with key metrics, leadership contacts (DG, DRR, DRC), financial health, TRF contributions, and growth. Filter by zone (4, 5, 6, or 7) or country (India, Nepal, Sri Lanka). Sort by members, totalClubs, arrearsClubs, outstanding, trf, newClubs, interactGrowth, or noOfficers.
 - **Parameters:**
   - `zone` (string, optional): e.g. `"Zone 5"`.
   - `country` (string, optional): `"India"`, `"Nepal"`, or `"Sri Lanka"`.
@@ -40,7 +40,7 @@ The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All 
 
 ### 4. `search_clubs`
 - **Execution Title:** Search & Filter Rotaract Clubs
-- **Description:** Search, filter, and paginate the full South Asia Rotaract club roster. Each club includes `previousMembers`, `memberGrowthAbs`, and `memberGrowthPct` vs July 1. Sort by `member_growth_pct` / `member_growth_abs` for growth rankings.
+- **Description:** Search, filter, and paginate South Asia Rotaract clubs. Each club includes `previousMembers`, `memberGrowthAbs`, and `memberGrowthPct` vs July 1. Sort by `member_growth_pct` / `member_growth_abs` for growth rankings.
 - **Parameters:**
   - `query` (string, optional): Search keyword.
   - `district` (string, optional): e.g. `"3000"`.
@@ -72,8 +72,8 @@ The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All 
 ---
 
 ### 6. `get_club_profile`
-- **Execution Title:** Universal Club Profile Dossier
-- **Description:** Get the full dossier for one specific Rotaract club. Returns membership, July `previousMembers` / `memberGrowthAbs` / `memberGrowthPct`, compliance, dues, TRF, Interact sponsorships, and district leadership.
+- **Execution Title:** Club Profile
+- **Description:** Get the full profile for one specific Rotaract club. Returns membership, July 1 `previousMembers` / `memberGrowthAbs` / `memberGrowthPct`, compliance, dues, TRF, Interact sponsorships, and district leadership.
 - **Parameters:**
   - `clubId` (string, required): e.g. `"8824847"` or club name.
 
@@ -89,18 +89,18 @@ The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All 
 
 ### 8. `get_zone_summary`
 - **Execution Title:** Zone Performance Summary
-- **Description:** Get comprehensive analytics for one entire RI Zone (Zone 4, 5, 6, or 7). Returns zone KPIs, growth vs baseline, intra-zone district leaderboards, and top 10 largest clubs within the zone.
+- **Description:** Get comprehensive analytics for one entire RI Zone (Zone 4, 5, 6, or 7). Returns zone metrics, growth vs July 1, intra-zone district leaderboards, and top 10 largest clubs within the zone.
 - **Parameters:**
   - `zone` (string, required): `"4"`, `"5"`, `"6"`, or `"7"`.
 
 ---
 
 ### 9. `find_compliance_risks`
-- **Execution Title:** Single-Risk Compliance Monitor
-- **Description:** Find clubs by live risk or July baseline outcome. Live: arrears, missing_officers, at_risk_only, dual_risk. July cohort: terminated, resolved, still_open. Prefer `list_baseline_outcomes` for dedicated July lists.
+- **Execution Title:** Club Issues and Outcomes
+- **Description:** Find clubs by current risk or outcome since July 1. Current: arrears, missing_officers, at_risk_only, dual_risk. Since July 1: terminated, resolved, still_open. Prefer `list_baseline_outcomes` for dedicated since-July 1 lists.
 - **Parameters:**
   - `riskType` (string, required): `"arrears"`, `"missing_officers"`, `"at_risk_only"`, `"dual_risk"`, `"terminated"`, `"resolved"`, or `"still_open"`.
-  - `cohort` (string, optional): `"arrears"`, `"missing_officers"`, `"both"`, or `"other"` for baseline riskTypes.
+  - `cohort` (string, optional): `"arrears"`, `"missing_officers"`, `"both"`, or `"other"` for since-July 1 riskTypes.
   - `district` (string, optional).
   - `zone` (string, optional).
   - `country` (string, optional).
@@ -110,8 +110,8 @@ The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All 
 ---
 
 ### 10. `find_dual_risk_clubs`
-- **Execution Title:** Dual-Risk Compliance & Termination Risk
-- **Description:** Find LIVE Rotaract clubs that simultaneously have BOTH unpaid financial dues AND missing officer reports. Also returns July `baselineOutcomes` sibling payload. For July leavers use `list_baseline_outcomes`.
+- **Execution Title:** Clubs with Unpaid Dues and Missing Officer Reports
+- **Description:** Find currently active Rotaract clubs that simultaneously have BOTH unpaid dues AND missing officer reports. Also returns since-July 1 terminated/resolved sibling payload. For clubs terminated since July 1 use `list_baseline_outcomes`.
 - **Parameters:**
   - `district` (string, optional).
   - `zone` (string, optional).
@@ -123,11 +123,11 @@ The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All 
 ---
 
 ### 11. `list_baseline_outcomes`
-- **Execution Title:** July Baseline Compliance Outcomes
-- **Description:** List July baseline clubs by outcome. Use for "terminated since July" (full roster including Cohort Other), resolved clearances, or still_open. Mirrors REST `/api/v1/compliance/baseline-outcomes`.
+- **Execution Title:** Club Outcomes Since July 1
+- **Description:** List clubs by outcome since July 1. Use for "terminated since July 1" (any reason including neither issue recorded), resolved clearances, or still_open. Mirrors REST `/api/v1/compliance/baseline-outcomes`.
 - **Parameters:**
-  - `outcome` (string, optional): `"terminated"` (default; left active roster for any reason), `"resolved"`, `"still_open"`.
-  - `cohort` (string, optional): `"arrears"`, `"missing_officers"`, `"both"`, or `"other"`.
+  - `outcome` (string, optional): `"terminated"` (default; no longer active for any reason), `"resolved"`, `"still_open"`.
+  - `cohort` (string, optional): `"arrears"`, `"missing_officers"`, `"both"`, or `"other"` (neither unpaid dues nor missing officers recorded on July 1).
   - `district` / `zone` / `country` / `base` (optional filters).
   - `dedupe` (boolean, optional): default true for terminated.
   - `limit` / `offset` (optional pagination).

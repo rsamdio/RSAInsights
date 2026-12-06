@@ -1,7 +1,7 @@
 {
   "baselineDate": "1 July 2026",
   "dataAsOf": "05 Dec 2026",
-  "note": "Full-roster terminations = July club roster minus today active. Cohort Other = no July arrears/missing-officer issue. Arrears/officer resolved and still_open remain compliance-cohort only. Terminated means left active roster for any reason (not counted as resolution).",
+  "note": "Terminated means the club is no longer active (compared with the July 1 club list). Other = terminated with no July 1 arrears or missing-officer issue. Resolved and still_open apply only to arrears/missing-officer compliance tracking. Termination is never counted as resolution.",
   "totals": {
     "arrearsTerminated": 383,
     "arrearsResolved": 327,

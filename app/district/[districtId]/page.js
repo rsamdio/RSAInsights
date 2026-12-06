@@ -81,7 +81,7 @@ export default async function DistrictPage({ params }) {
                         href="/" 
                         style={{ display: 'inline-block', background: 'var(--primary)', color: '#fff', padding: '10px 20px', borderRadius: '6px', textDecoration: 'none', fontWeight: 600 }}
                     >
-                        ← Back to Global Dashboard
+                        ← Back to South Asia Dashboard
                     </Link>
                 </div>
             </div>
@@ -143,7 +143,7 @@ export default async function DistrictPage({ params }) {
         const resolved = prevDistrictStats[resolvedKey] || 0;
         const terminated = prevDistrictStats[terminatedKey] || 0;
         if (!resolved && !terminated) return null;
-        return { resolved, terminated, baseline: 'vs July' };
+        return { resolved, terminated, baseline: 'vs July 1' };
     };
 
     const formatClubsShareValue = (count) => {
@@ -227,7 +227,7 @@ export default async function DistrictPage({ params }) {
     const termBaseChart = {
         labels: ['University', 'Community'],
         datasets: [{
-            label: 'Subject to Termination',
+            label: 'At Risk of Termination',
             data: [atRiskUniv, atRiskComm],
             backgroundColor: ['#d93025', '#c5221f'],
             borderRadius: 6
@@ -262,7 +262,7 @@ export default async function DistrictPage({ params }) {
         '@id': `https://insights.rsamdio.org/district/${districtId}#webpage`,
         url: `https://insights.rsamdio.org/district/${districtId}`,
         name: `District ${districtId} | Insights | Rotaract South Asia MDIO`,
-        description: `Official performance metrics and club roster for District ${districtId} (${districtData.zone}).`,
+        description: `Official performance metrics and club directory for District ${districtId} (${districtData.zone}).`,
         breadcrumb: {
             '@type': 'BreadcrumbList',
             itemListElement: [
@@ -294,8 +294,8 @@ export default async function DistrictPage({ params }) {
     };
 
     const jumpItems = [
-        { id: 'section-summary', label: 'Summary' },
-        { id: 'section-compliance', label: 'Compliance' },
+        { id: 'section-summary', label: 'Overview' },
+        { id: 'section-compliance', label: 'Dues & Officers' },
         { id: 'section-charts', label: 'Top Charts' },
         { id: 'section-tables', label: 'Tables' },
     ];
@@ -312,7 +312,7 @@ export default async function DistrictPage({ params }) {
             ]} />
             <SectionJumpBar items={jumpItems} />
             <div id="section-summary" className="page-section-anchor">
-            <h2 className="section-title" style={{ marginTop: 0 }}>Executive Summary - District {districtId}</h2>
+            <h2 className="section-title" style={{ marginTop: 0 }}>Overview - District {districtId}</h2>
             
             {distLeadership && (
                 <section className="metrics-grid three-cols leadership-grid" aria-label="District leadership">
@@ -334,40 +334,40 @@ export default async function DistrictPage({ params }) {
             <section className="metrics-grid three-cols" style={{ marginBottom: '20px' }}>
                 <MetricCard title="Total Rotaract Clubs" value={stats.totalClubs?.toLocaleString()} trend={getDelta('totalClubs')} delay={0.05} />
                 <MetricCard title="Total Members" value={stats.totalMembers?.toLocaleString()} trend={getDelta('totalMembers')} delay={0.1} />
-                <MetricCard title="Average Membership" value={avgMembers.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} trend={avgDelta} delay={0.15} />
-                <MetricCard title="New Chartered Clubs" value={stats.newTotalClubs?.toLocaleString()} delay={0.2} />
-                <MetricCard title="Clubs w/ TRF Contribution" value={stats.trfClubs?.toLocaleString()} delay={0.25} />
-                <MetricCard title="Total TRF Contributions" value={`$${stats.trfContributionsUSD?.toLocaleString()}`} delay={0.3} />
+                <MetricCard title="Average Members per Club" value={avgMembers.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} trend={avgDelta} delay={0.15} />
+                <MetricCard title="Newly Chartered Clubs" value={stats.newTotalClubs?.toLocaleString()} delay={0.2} />
+                <MetricCard title="Clubs Giving to The Rotary Foundation" value={stats.trfClubs?.toLocaleString()} delay={0.25} />
+                <MetricCard title="Total Foundation Giving (USD)" value={`$${stats.trfContributionsUSD?.toLocaleString()}`} delay={0.3} />
             </section>
 
-            <h2 className="section-title">Demographics & Foundation Breakdown</h2>
+            <h2 className="section-title">Club Types and Foundation Giving</h2>
             <section className="charts-grid three-cols" style={{ marginBottom: '40px' }}>
-                <BarChart data={demographicsBaseChart} title="Total Clubs by Base Type" />
-                <BarChart data={membersBaseChart} title="Total Members by Base Type" />
-                <BarChart data={trfFundChart} title="TRF Contributions by Fund (USD)" />
+                <BarChart data={demographicsBaseChart} title="Clubs by Type" />
+                <BarChart data={membersBaseChart} title="Members by Club Type" />
+                <BarChart data={trfFundChart} title="Foundation Giving by Fund (USD)" />
             </section>
 
-            <h2 className="section-title">Rotary-Rotaract Integration</h2>
+            <h2 className="section-title">Rotary Sponsorship of Rotaract</h2>
             <section className="metrics-grid three-cols" style={{ marginBottom: '40px' }}>
                 <MetricCard title="Total Rotary Clubs" value={stats.totalRotary?.toLocaleString() || '0'} trend={getDelta('totalRotary')} delay={0.05} />
-                <MetricCard title="Rotary with Sponsored Rotaract" value={stats.rotaryWithSponsor?.toLocaleString() || '0'} trend={{text: `${penGood}% Integration`, type: 'positive'}} delay={0.1} />
-                <MetricCard title="Rotary w/o Sponsored Rotaract" value={stats.rotaryWithoutSponsor?.toLocaleString() || '0'} trend={{text: `${penBad}% Missed Opportunity`, type: 'negative'}} isWarning={true} delay={0.15} />
+                <MetricCard title="Rotary with Sponsored Rotaract" value={stats.rotaryWithSponsor?.toLocaleString() || '0'} trend={{text: `${penGood}% Sponsor Rotaract`, type: 'positive'}} delay={0.1} />
+                <MetricCard title="Rotary without a Rotaract Club" value={stats.rotaryWithoutSponsor?.toLocaleString() || '0'} trend={{text: `${penBad}% Without Rotaract`, type: 'negative'}} isWarning={true} delay={0.15} />
             </section>
 
-            <h2 className="section-title">Interact Ecosystem</h2>
+            <h2 className="section-title">Interact Clubs and Sponsors</h2>
             <section className="metrics-grid four-cols" style={{ marginBottom: '40px' }}>
                 <MetricCard title="Total Interact Clubs" value={stats.totalInteractClubs?.toLocaleString() || '0'} trend={getDelta('totalInteractClubs')} delay={0.05} />
-                <MetricCard title="Active Interact Clubs" value={activeInteract.toLocaleString()} trend={{text: `${activeInteractPct}% Active Rate`, type: 'positive'}} delay={0.1} />
-                <MetricCard title="Rotary w/o Interact Club" value={stats.rotaryWithoutInteract?.toLocaleString() || '0'} trend={stats.totalRotary ? {text: `${Math.round(((stats.rotaryWithoutInteract || 0) / stats.totalRotary) * 100)}% Opportunity`, type: 'negative'} : null} isWarning={true} delay={0.15} />
+                <MetricCard title="Active Interact Clubs" value={activeInteract.toLocaleString()} trend={{text: `${activeInteractPct}% Active`, type: 'positive'}} delay={0.1} />
+                <MetricCard title="Rotary without an Interact Club" value={stats.rotaryWithoutInteract?.toLocaleString() || '0'} trend={stats.totalRotary ? {text: `${Math.round(((stats.rotaryWithoutInteract || 0) / stats.totalRotary) * 100)}% Without Interact`, type: 'negative'} : null} isWarning={true} delay={0.15} />
                 <MetricCard title="Rotaract Sponsoring Interact" value={stats.rotaractWithInteract?.toLocaleString() || '0'} trend={{text: `${rotaractSponsorPct}% of Rotaract Clubs`, type: 'positive'}} delay={0.2} />
             </section>
 
             </div>
 
             <div id="section-compliance" className="page-section-anchor">
-            <h2 className="section-title">Compliance & Risks</h2>
+            <h2 className="section-title">Dues and Officer Reporting</h2>
             <section className="metrics-grid five-cols" style={{ marginBottom: '20px' }}>
-                <MetricCard title="Outstanding Dues*" value={`₹${Math.round(stats.outstanding || 0).toLocaleString('en-IN')}`} trend={getDelta('outstanding', 'inr')} delay={0.05} />
+                <MetricCard title="Unpaid Dues*" value={`₹${Math.round(stats.outstanding || 0).toLocaleString('en-IN')}`} trend={getDelta('outstanding', 'inr')} delay={0.05} />
                 <MetricCard
                     title="Clubs in Arrears"
                     value={formatClubsShareValue(stats.arrearsClubs || 0)}
@@ -375,21 +375,21 @@ export default async function DistrictPage({ params }) {
                     delay={0.1}
                     href={tablesHref('arrears')}
                 />
-                <MetricCard title="Subject to Termination" value={stats.atRisk?.toLocaleString()} isWarning={true} trend={getDelta('atRisk')} delay={0.15} />
+                <MetricCard title="At Risk of Termination" value={stats.atRisk?.toLocaleString()} isWarning={true} trend={getDelta('atRisk')} delay={0.15} />
                 <MetricCard
-                    title="Unreported Officers"
+                    title="Clubs Missing Officer Reports"
                     value={formatClubsShareValue(stats.noOfficers || 0)}
                     comparison={getComplianceComparison('noOfficersResolved', 'noOfficersTerminated')}
                     delay={0.2}
                     href={tablesHref('officers')}
                 />
-                <MetricCard title="Suspended Interact" value={stats.suspendedInteractClubs?.toLocaleString() || '0'} trend={stats.totalInteractClubs ? {text: `${Math.round(((stats.suspendedInteractClubs || 0) / stats.totalInteractClubs) * 100)}% of Interact`, type: 'negative'} : null} isWarning={true} delay={0.25} />
+                <MetricCard title="Suspended Interact Clubs" value={stats.suspendedInteractClubs?.toLocaleString() || '0'} trend={stats.totalInteractClubs ? {text: `${Math.round(((stats.suspendedInteractClubs || 0) / stats.totalInteractClubs) * 100)}% of Interact`, type: 'negative'} : null} isWarning={true} delay={0.25} />
             </section>
             
             <section className="charts-grid three-cols" style={{ marginBottom: '40px' }}>
-                <BarChart data={termBaseChart} title="Subject to Termination by Base" />
-                <BarChart data={arrearsBaseChart} title="Arrears by Base" />
-                <BarChart data={officersBaseChart} title="Missing Officers by Base" />
+                <BarChart data={termBaseChart} title="At Risk of Termination by Base" />
+                <BarChart data={arrearsBaseChart} title="Clubs with Unpaid Dues by Club Type" />
+                <BarChart data={officersBaseChart} title="Clubs Missing Officer Reports by Club Type" />
             </section>
             </div>
             
@@ -405,7 +405,7 @@ export default async function DistrictPage({ params }) {
             <DistrictTable districtClubs={districtClubs} />
 
             <div id="section-tables" className="page-section-anchor">
-            <h2 className="section-title" style={{ marginTop: '40px' }}>Deep Data Drilldown - District {districtId}</h2>
+            <h2 className="section-title" style={{ marginTop: '40px' }}>District and Club Tables - District {districtId}</h2>
             <GlobalTables 
                 zoneTableData={zoneTableData}
                 zone={districtData.zone}

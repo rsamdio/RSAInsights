@@ -158,7 +158,7 @@ When information sources conflict, agents must follow this strict precedence:
 
 1. **District as Primary Key:** Districts serve as the immutable primary key. Zones are dynamically mapped from district mappings (`districtToZone[dist]`). Never hardcode static zone-district associations.
 2. **Raw Sheet Prioritization:** Critical compliance metrics (arrears, dues, missing officers) are aggregated from raw club-level sheets (`All Rotaract Clubs`, `Rotaract clubs in arrears`, `No Rotaract club officers`), never from summary sheets.
-2b. **Baseline Compliance Cohort:** July arrears / missing-officer baseline deltas intersect the July issue roster with today's active Rotaract clubs only. Terminated clubs (left the active roster for any reason) are excluded; termination is not treated as resolving the issue.
+2b. **Baseline Compliance Cohort:** July 1 arrears / missing-officer deltas intersect the July 1 issue list with today's active Rotaract clubs only. Terminated clubs (no longer active for any reason) are excluded; termination is not treated as resolving the issue.
 2c. **Full-Roster Terminations + Club Growth:** `basedata/1julyClubs.csv` is the July club universe. `uniqueTerminatedClubs` = July IDs not in today's Active roster (Cohort Other when no July arrears/officer issue). Active clubs get `previousMembers` / `memberGrowthAbs` / `memberGrowthPct`.
 3. **Geographic Scoping & Dual Ranking:**
    - South Asia is strictly RI Zones 4, 5, 6, and 7 (44 districts across India, Sri Lanka, and Nepal).

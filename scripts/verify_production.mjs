@@ -1,6 +1,6 @@
 // Comprehensive production and local verification script for REST API and MCP endpoints.
 // Do not pin volatile census totals; update data via ETL, not test constants.
-// Keep exact asserts only for true invariants (4 zones, 44 districts, 14 tools, known club IDs, protocol codes).
+// Keep exact asserts only for true invariants (4 zones, 44 districts, 15 tools, 9 resources, known club IDs, protocol codes).
 import https from 'node:https';
 import http from 'node:http';
 
@@ -848,7 +848,7 @@ async function run() {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         if (data.error) throw new Error(data.error.message);
-        if (data.result.tools.length !== 14) throw new Error(`Expected 14 tools, got ${data.result.tools.length}`);
+        if (data.result.tools.length !== 15) throw new Error(`Expected 15 tools, got ${data.result.tools.length}`);
         for (const tool of data.result.tools) {
             if (!tool.annotations || tool.annotations.readOnlyHint !== true || tool.annotations.destructiveHint !== false || tool.annotations.openWorldHint !== false) {
                 throw new Error(`Tool ${tool.name} missing required OpenAI risk annotations (readOnlyHint, destructiveHint, openWorldHint)`);
@@ -861,7 +861,7 @@ async function run() {
         return `Registered ${data.result.tools.length} Tools with valid annotations & outputSchema: [${toolNames}]`;
     });
 
-    // Test All 14 MCP Tools Individually
+    // Test All 15 MCP Tools Individually
     const mcpToolTests = [
         { name: 'get_summary', args: { zone: 'Zone 5' }, verify: d => `Zone 5 Clubs: ${d.stats?.totalClubs}, Members: ${d.stats?.totalMembers}` },
         { name: 'get_leaderboards', args: { category: 'largest_clubs', limit: 3 }, verify: d => `Top Club: ${d.data?.[0]?.name} (${d.data?.[0]?.members} members)` },
@@ -873,6 +873,10 @@ async function run() {
         { name: 'get_new_clubs', args: { limit: 3 }, verify: d => `New Clubs Count: ${d.total}, Sample: ${d.data[0]?.name}` },
         { name: 'find_compliance_risks', args: { riskType: 'arrears', district: '3000', limit: 2 }, verify: d => `Arrears in Dist 3000: ${d.total} clubs, Sample: ${d.data[0]?.name}` },
         { name: 'find_dual_risk_clubs', args: { limit: 3 }, verify: d => `Dual Risk Clubs: ${d.total}, Sample: ${d.data[0]?.name}` },
+        { name: 'list_baseline_outcomes', args: { outcome: 'terminated', cohort: 'other', limit: 5 }, verify: d => {
+            if (!Number.isFinite(d.total) || d.total < 1) throw new Error(`Expected other terminated clubs, got ${d.total}`);
+            return `Terminated (other) total=${d.total}, sample=${d.clubs?.[0]?.name || d.data?.[0]?.name}`;
+        } },
         { name: 'get_interact_analytics', args: {}, verify: d => `Interact Clubs: ${d.overview?.totalInteractClubs}, Sponsored by Rotaract: ${d.overview?.totalInteractClubsSponsoredByRotaract}` },
         { name: 'find_rotary_opportunities', args: { opportunityType: 'no_rotaract', district: '3000', limit: 2 }, verify: d => `Opportunities in Dist 3000: ${d.total} clubs, Sample: ${d.data[0]?.name}` },
         { name: 'get_foundation_giving', args: { limit: 3 }, verify: d => `Total Donors: ${d.total}, Top Club: ${d.data[0]?.name} ($${d.data[0]?.totalContributionsUSD})` },
@@ -883,8 +887,11 @@ async function run() {
             return `District 3233 worldwideRank=${d.districts[0].worldwideRank} southAsiaRank=${d.districts[0].southAsiaRank}`;
         } },
         { name: 'get_club_profile', args: { clubId: '8825786' }, verify: d => {
-            if (!d.districtLeadership) throw new Error('Missing districtLeadership on club profile');
-            return `Club ${d.name} leadership DG=${d.districtLeadership.dg || '(none)'} DRR=${d.districtLeadership.drr || '(none)'}`;
+            if (d.status !== 'Terminated' && d.outcome !== 'terminated') {
+                throw new Error(`Expected terminated club 8825786, got status=${d.status} outcome=${d.outcome}`);
+            }
+            if (!d.districtLeadership) throw new Error('Missing districtLeadership on terminated club profile');
+            return `Terminated club ${d.name} leadership DG=${d.districtLeadership.dg || '(none)'} DRR=${d.districtLeadership.drr || '(none)'}`;
         } },
         { name: 'get_worldwide_rankings', args: { type: 'country', sortBy: 'members', limit: 5 }, verify: d => `Top Country: ${d.countries?.[0]?.country} (${d.countries?.[0]?.totalMembers?.toLocaleString()} members, ${d.countries?.[0]?.activeClubs?.toLocaleString()} clubs)` },
         { name: 'get_worldwide_rankings', args: { type: 'clubs', limit: 10 }, verify: d => `Top 10 Worldwide Clubs: 1st ${d.clubs?.[0]?.clubName} (${d.clubs?.[0]?.members} members)` },
@@ -1019,7 +1026,7 @@ async function run() {
         return `type alias ok: opportunityType=${parsed.opportunityType} total=${parsed.total}`;
     });
 
-    // Test All 8 MCP Resources
+    // Test All 9 MCP Resources
     await test('MCP-RESOURCE', 'resources/list', async () => {
         const res = await fetchWithRetry(`${prodBase}/api/mcp`, {
             method: 'POST',
@@ -1028,12 +1035,13 @@ async function run() {
         });
         const data = await res.json();
         if (data.error) throw new Error(data.error.message);
-        if (data.result.resources.length !== 8) throw new Error(`Expected 8 resources, got ${data.result.resources.length}`);
+        if (data.result.resources.length !== 9) throw new Error(`Expected 9 resources, got ${data.result.resources.length}`);
         return `Registered ${data.result.resources.length} Resources: [${data.result.resources.map(r => r.uri).join(', ')}]`;
     });
 
     const mcpResources = [
         'rotaract://summary',
+        'rotaract://baseline-outcomes',
         'rotaract://leaderboards',
         'rotaract://new-clubs',
         'rotaract://interact',

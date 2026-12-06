@@ -24,16 +24,17 @@ The server registers **15 tools**. All tools feature explicit human-readable exe
 
 | Tool Identifier | Execution Title (`title` & `annotations.title`) | Mode |
 |---|---|---|
-| `get_summary` | Executive Macro KPI Dashboard | Read-only, Idempotent |
-| `get_leaderboards` | Ranked Performance Leaderboards | Read-only, Idempotent |
+| `get_summary` | South Asia Overview | Read-only, Idempotent |
+| `get_leaderboards` | Club and District Rankings | Read-only, Idempotent |
 | `get_districts` | District Directory & Contacts | Read-only, Idempotent |
 | `search_clubs` | Search & Filter Rotaract Clubs | Read-only, Idempotent |
 | `get_new_clubs` | Newly Chartered Clubs Directory | Read-only, Idempotent |
-| `get_club_profile` | Universal Club Profile Dossier | Read-only, Idempotent |
+| `get_club_profile` | Club Profile | Read-only, Idempotent |
 | `get_district_insights` | District Performance Insights | Read-only, Idempotent |
 | `get_zone_summary` | Zone Performance Summary | Read-only, Idempotent |
-| `find_compliance_risks` | Single-Risk Compliance Monitor | Read-only, Idempotent |
-| `find_dual_risk_clubs` | Dual-Risk Compliance & Termination Risk | Read-only, Idempotent |
+| `find_compliance_risks` | Club Issues and Outcomes | Read-only, Idempotent |
+| `find_dual_risk_clubs` | Clubs with Unpaid Dues and Missing Officer Reports | Read-only, Idempotent |
+| `list_baseline_outcomes` | Club Outcomes Since July 1 | Read-only, Idempotent |
 | `get_interact_analytics` | Interact Club Analytics & Demographics | Read-only, Idempotent |
 | `find_rotary_opportunities` | Rotary Club Sponsorship Opportunities | Read-only, Idempotent |
 | `get_foundation_giving` | The Rotary Foundation Giving | Read-only, Idempotent |
@@ -50,11 +51,11 @@ Copy and paste these exact fields into the directory listing form:
 ### Basic Information
 - **Connector Name / Display Name:** `Rotaract Insights`
 - **Short Description (under 100 characters):**
-  `Executive analytics, district KPIs, and compliance tracking for Rotaract across South Asia.`
+  `Explore Rotaract clubs and districts across South Asia: membership, dues, and sponsorship.`
 - **Long Description:**
-  `Rotaract Insights provides institutional analytics, district performance metrics, membership demographics, and compliance tracking for Rotaract clubs and Rotary districts across South Asia (Rotary International Zones 4, 5, 6, and 7), covering India, Nepal, and Sri Lanka. Query macro KPIs, financial dues in arrears (INR and USD), missing officer reports, The Rotary Foundation (TRF) giving, Interact club sponsorships, and worldwide benchmarks directly within Claude conversations.`
+  `Rotaract Insights helps you explore Rotaract clubs and Rotary districts across South Asia (Rotary International Zones 4, 5, 6, and 7), covering India, Nepal, and Sri Lanka. Compare membership with July 1, check unpaid dues and missing officer reports, see The Rotary Foundation (TRF) giving and Interact sponsorship, and find clubs that are no longer active since July 1, separately from active clubs that cleared an issue. Terminated means the club is no longer active for any reason and is never counted as resolution.`
 - **Category:** `Data & Analytics` (or `Productivity & Business Tools`)
-- **Tags / Keywords:** `rotary`, `rotaract`, `analytics`, `compliance`, `kpis`, `south-asia`, `districts`, `membership`, `interact`
+- **Tags / Keywords:** `rotary`, `rotaract`, `analytics`, `compliance`, `south-asia`, `districts`, `membership`, `interact`
 - **Primary Website:** `https://rsamdio.org`
 - **Dashboard Web App:** `https://insights.rsamdio.org`
 - **Brand Color:** `#D91B5C` (Rotaract Cranberry)
@@ -74,7 +75,7 @@ Assets located in `openai-plugin-package/assets/` can be reused directly for Cla
 Provide the following 5 user stories and use case scenarios:
 
 ### Use Case 1: Executive District Leadership Briefing
-- **Summary:** District Governors (DGs) and District Rotaract Representatives (DRRs) pull macro KPIs and district dossiers ahead of executive meetings.
+- **Summary:** District Governors (DGs) and District Rotaract Representatives (DRRs) pull overview metrics and district dossiers ahead of executive meetings.
 - **Sample Prompt:**
   `"Give me an executive performance summary of Rotary District 3191, including leadership contacts, top clubs, TRF giving, and compliance issues."`
 - **Tools Invoked:** `get_district_insights`, `get_summary`
@@ -147,8 +148,8 @@ Copy and paste these exact declarations into the Data Handling questionnaire:
 ### Quick Smoke Test Instructions for Claude Reviewers
 Reviewers can verify functionality in Claude with these three standard verification prompts:
 
-1. **Test Prompt 1 (Macro):**
-   `"Show me the top-level South Asia Rotaract executive summary KPIs."`
+1. **Test Prompt 1 (Overview):**
+   `"Show me the top-level South Asia Rotaract executive overview."`
    *Expected result:* Returns total clubs (2,800+), reported members, outstanding dues in INR/USD, and zone summaries.
 
 2. **Test Prompt 2 (District Search):**
@@ -159,9 +160,13 @@ Reviewers can verify functionality in Claude with these three standard verificat
    `"Get the club profile for Rotary Club ID 8824847."`
    *Expected result:* Returns exact club metrics, outstanding dues, TRF breakdown, and sponsor Rotary club.
 
-4. **Test Prompt 4 (July Terminations):**
-   `"List Rotaract clubs in Zone 5 that terminated since the July baseline. Do not treat termination as resolution."`
-   *Expected result:* Calls `list_baseline_outcomes` (or `find_compliance_risks` with `riskType=terminated`) and returns named leavers with totals.
+4. **Test Prompt 4 (Terminations Since July 1):**
+   `"List Rotaract clubs in Zone 5 that were terminated since July 1. Do not treat termination as resolution."`
+   *Expected result:* Calls `list_baseline_outcomes` (or `find_compliance_risks` with `riskType=terminated`) and returns named terminated clubs with totals.
+
+5. **Test Prompt 5 (Membership Growth):**
+   `"Which Rotaract clubs in South Asia grew fastest in membership since July 1?"`
+   *Expected result:* Calls `get_leaderboards` with `category=clubs_by_member_growth` and returns clubs with `previousMembers` / `memberGrowthPct`.
 
 - **Demo Video Walkthrough:** `https://kommodo.ai/recordings/9MjZFB2CtgkObgU2u7WW`
 - **Interactive Documentation URL:** `https://insights.rsamdio.org/docs`

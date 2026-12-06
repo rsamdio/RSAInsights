@@ -40,7 +40,7 @@ RSAMDIO is a recognized regional Rotary Multi-District Information Organisation 
 
 ## 4. Verification Suite & Test Prompts
 To test this connector in Claude:
-1. **Summary Test:** `"Show the executive summary KPIs for Rotaract in South Asia."`
+1. **Summary Test:** `"Show the executive overview for Rotaract in South Asia."`
    - *Verifies `get_summary`*
 2. **District Test:** `"Give me an analytical breakdown of Rotary District 3191."`
    - *Verifies `get_district_insights`*
@@ -48,6 +48,10 @@ To test this connector in Claude:
    - *Verifies `find_dual_risk_clubs`*
 4. **Worldwide Test:** `"What are the top 5 largest Rotaract clubs worldwide?"`
    - *Verifies `get_worldwide_rankings`*
+5. **Terminations Since July 1 Test:** `"List Rotaract clubs in Zone 5 that were terminated since July 1. Do not treat termination as resolution."`
+   - *Verifies `list_baseline_outcomes`*
+6. **Membership Growth Test:** `"Which Rotaract clubs grew fastest in membership since July 1?"`
+   - *Verifies `get_leaderboards` category `clubs_by_member_growth`*
 
 - **Walkthrough Video:** `https://kommodo.ai/recordings/9MjZFB2CtgkObgU2u7WW`
 - **Interactive Documentation:** `https://insights.rsamdio.org/docs`

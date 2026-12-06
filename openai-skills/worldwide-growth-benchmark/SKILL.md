@@ -38,7 +38,7 @@ Retrieve global rankings by country for total Rotaract clubs and reported member
 
 ### Step 3: Fetch Target District or Zone Details
 If benchmarking a specific district:
-- Call `get_district_insights` to retrieve exact member count, baseline net change, and growth percentage.
+- Call `get_district_insights` to retrieve exact member count, net change since July 1, and growth percentage.
 - Cross-reference against the global district distribution.
 
 If benchmarking a South Asian zone:
@@ -63,7 +63,7 @@ Present the benchmark with these sections:
 
 ### 2. Worldwide Growth Leaderboard Comparison
 Format as a clean table:
-| Global Rank | District | Country / Region | Baseline Members | Current Members | Growth % |
+| Global Rank | District | Country / Region | July 1 Members | Current Members | Growth % |
 |-------------|----------|------------------|------------------|-----------------|----------|
 | 1           | 3261     | India            | 1,200            | 1,850           | +54.2%   |
 | 5           | 3141     | India            | 2,400            | 3,100           | +29.2%   |

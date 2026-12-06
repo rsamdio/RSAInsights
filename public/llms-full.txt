@@ -14,7 +14,7 @@ Important notes for agents:
 ## Core product pages
 
 - [AI overview (Markdown)](https://insights.rsamdio.org/ai-overview.md): Authoritative factual brief for citation and tool routing
-- [Home dashboard](https://insights.rsamdio.org/): Executive KPIs, filters, charts, leaderboards, drilldown tables
+- [Home dashboard](https://insights.rsamdio.org/): Overview metrics, filters, charts, leaderboards, and tables
 - [Worldwide statistics](https://insights.rsamdio.org/worldwide): Global Rotaract/Interact rankings and growth
 - [API docs](https://insights.rsamdio.org/docs): Interactive REST reference
 - [OpenAPI JSON](https://insights.rsamdio.org/openapi.json): Full REST schema
@@ -31,7 +31,7 @@ Important notes for agents:
 
 ## REST API (high-value endpoints)
 
-- [GET /api/v1/summary](https://insights.rsamdio.org/api/v1/summary): Executive South Asia or zone-scoped KPI summary
+- [GET /api/v1/summary](https://insights.rsamdio.org/api/v1/summary): Executive South Asia or zone-scoped overview summary
 - [GET /api/v1/leaderboards](https://insights.rsamdio.org/api/v1/leaderboards): Top clubs, districts, arrears, and TRF rankings
 - [GET /api/v1/districts](https://insights.rsamdio.org/api/v1/districts): District roster and performance indicators
 - [GET /api/v1/clubs](https://insights.rsamdio.org/api/v1/clubs): Searchable Rotaract club roster

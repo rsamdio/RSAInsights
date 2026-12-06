@@ -207,7 +207,7 @@ function GlobalTablesInner({
             cell: info => Number(info.getValue()).toLocaleString()
         },
         { 
-            header: 'Rotary w/o Rotaract', 
+            header: 'Rotary without Rotaract', 
             id: 'Rotary_without_Rotaract_Club',
             accessorKey: 'Rotary without Rotaract Club',
             accessorFn: row => Number(row['Rotary without Rotaract Club'] || 0),
@@ -221,33 +221,33 @@ function GlobalTablesInner({
             cell: info => Number(info.getValue()).toLocaleString()
         },
         { 
-            header: 'Rotary w/o Interact', 
+            header: 'Rotary without Interact', 
             id: 'Rotary_without_Interact_Club',
             accessorKey: 'Rotary without Interact Club',
             accessorFn: row => Number(row['Rotary without Interact Club'] || 0),
             cell: info => Number(info.getValue()).toLocaleString()
         },
         { 
-            header: 'Outstanding (₹)*', 
+            header: 'Unpaid Dues (₹)*', 
             id: 'TotalINR',
             accessorKey: 'TotalINR',
             accessorFn: row => Number(row.TotalINR ?? row['Total Outstanding (INR)'] ?? row.outstanding ?? row.TotalUSD ?? 0),
             cell: info => `₹${Math.round(info.getValue()).toLocaleString('en-IN')}` 
         },
         { 
-            header: 'Arrears Clubs', 
+            header: 'Clubs with Unpaid Dues', 
             id: 'TotalClubsArrears',
             accessorKey: 'TotalClubsArrears',
             accessorFn: row => Number(row.TotalClubsArrears ?? row.arrearsClubs ?? 0) 
         },
         { 
-            header: 'No Officers', 
+            header: 'Missing Officer Reports', 
             id: 'No_Officer_Total',
             accessorKey: 'No Officer Total',
             accessorFn: row => Number(row['No Officer Total'] || 0) 
         },
         { 
-            header: 'Total TRF', 
+            header: 'Foundation Giving (USD)', 
             id: 'Total_Contributions_USD',
             accessorKey: 'Total Contributions USD',
             accessorFn: row => Number(row['Total Contributions USD'] || 0),
@@ -294,7 +294,7 @@ function GlobalTablesInner({
                 ) : info.getValue();
             }
         },
-        { header: 'Club Base', id: 'Club_Base', accessorKey: 'Club Base' },
+        { header: 'Club Type', id: 'Club_Base', accessorKey: 'Club Base' },
         { 
             header: 'Sponsor Clubs', 
             id: 'Sponsor_Clubs', 
@@ -313,7 +313,7 @@ function GlobalTablesInner({
             cell: info => Number(info.getValue() || 0).toLocaleString()
         },
         { 
-            header: 'Outstanding (₹)*', 
+            header: 'Unpaid Dues (₹)*', 
             id: 'Outstanding_INR',
             accessorKey: 'Outstanding INR',
             accessorFn: row => Number(row['Outstanding INR'] ?? row.outstanding ?? row.outstandingINR ?? row[' USD Outstanding '] ?? 0),
@@ -360,7 +360,7 @@ function GlobalTablesInner({
                 ) : info.getValue();
             }
         },
-        { header: 'Club Base', id: 'Club_Base', accessorKey: 'Club Base' },
+        { header: 'Club Type', id: 'Club_Base', accessorKey: 'Club Base' },
         { 
             header: 'Sponsor Clubs', 
             id: 'Sponsor_Clubs', 
@@ -442,7 +442,7 @@ function GlobalTablesInner({
                 ) : info.getValue();
             }
         },
-        { header: 'Club Base', id: 'Club_Subtype', accessorKey: 'Club Subtype' },
+        { header: 'Club Type', id: 'Club_Subtype', accessorKey: 'Club Subtype' },
         { 
             header: 'Sponsor Clubs', 
             id: 'Sponsor_Clubs', 
@@ -528,7 +528,7 @@ function GlobalTablesInner({
             cell: info => `$${info.getValue().toLocaleString()}` 
         },
         { 
-            header: 'Total TRF', 
+            header: 'Foundation Giving (USD)', 
             id: 'Total_Contributions_USD_TRF',
             accessorKey: 'Total Contributions USD',
             accessorFn: row => Number(row['Total Contributions USD'] || 0),
@@ -576,7 +576,7 @@ function GlobalTablesInner({
                 ) : info.getValue();
             }
         },
-        { header: 'Club Base', id: 'Rotaract_Club_Base', accessorKey: 'Rotaract Club Base' },
+        { header: 'Club Type', id: 'Rotaract_Club_Base', accessorKey: 'Rotaract Club Base' },
         { 
             header: 'Sponsor Clubs', 
             id: 'Sponsor_Clubs', 
@@ -589,13 +589,13 @@ function GlobalTablesInner({
         },
         { header: 'Members', id: 'Total_Reported_Members', accessorKey: 'Total Reported Members' },
         {
-            header: 'July Members',
+            header: 'Members on July 1',
             id: 'previousMembers',
             accessorKey: 'previousMembers',
             accessorFn: row => Number(row.previousMembers ?? 0)
         },
         {
-            header: 'Growth Abs',
+            header: 'Member Change vs July 1',
             id: 'memberGrowthAbs',
             accessorKey: 'memberGrowthAbs',
             accessorFn: row => Number(row.memberGrowthAbs ?? 0),
@@ -606,7 +606,7 @@ function GlobalTablesInner({
             }
         },
         {
-            header: 'Growth %',
+            header: 'Member Change (%) vs July 1',
             id: 'memberGrowthPct',
             accessorKey: 'memberGrowthPct',
             accessorFn: row => Number(row.memberGrowthPct ?? 0),
@@ -633,7 +633,7 @@ function GlobalTablesInner({
         }
     ];
 
-    // Full-roster July leavers (Cohort Arrears / Missing Officers / Both / Other). Termination is not resolution.
+    // Clubs terminated since July 1. Termination is not resolution.
     const terminatedCols = [
         {
             header: 'Zone',
@@ -648,15 +648,15 @@ function GlobalTablesInner({
             accessorKey: 'Club Name',
             cell: info => info.getValue() || '---'
         },
-        { header: 'Club Base', id: 'Club_Base', accessorKey: 'Club Base' },
+        { header: 'Club Type', id: 'Club_Base', accessorKey: 'Club Base' },
         {
-            header: 'Cohort',
+            header: 'Issue on July 1',
             id: 'Cohort',
             accessorKey: 'Cohort',
             cell: info => info.getValue() || '---'
         },
         {
-            header: 'July Members',
+            header: 'Members on July 1',
             id: 'July_Members',
             accessorKey: 'July Members',
             accessorFn: row => {
@@ -679,7 +679,7 @@ function GlobalTablesInner({
             cell: info => info.getValue() || '---'
         },
         {
-            header: 'July Outstanding (₹)*',
+            header: 'Unpaid Dues on July 1 (₹)*',
             id: 'Outstanding_INR',
             accessorKey: 'Outstanding INR',
             accessorFn: row => Number(row['Outstanding INR'] ?? row.outstandingINR ?? 0),
@@ -694,11 +694,11 @@ function GlobalTablesInner({
         { id: 'summary', label: 'District Summary', content: () => <DataTable data={validZoneData} columns={districtCols} exportFilename="District_Summary" /> },
         { id: 'arrears', label: 'Clubs in Arrears', content: () => <LazyTabContent key={`arrears:${zone || 'all'}:${district || 'all'}`} tabKey="arrears" initialData={arrearsData} columns={arrearsCols} exportFilename="Clubs_In_Arrears" zone={zone} district={district} cache={tabCache} /> },
         { id: 'officers', label: 'Missing Officers', content: () => <LazyTabContent key={`officers:${zone || 'all'}:${district || 'all'}`} tabKey="officers" initialData={officersData} columns={officersCols} exportFilename="Missing_Officers" zone={zone} district={district} cache={tabCache} /> },
-        { id: 'rotary', label: 'Rotary w/o Rotaract', content: () => <LazyTabContent key={`rotary:${zone || 'all'}:${district || 'all'}`} tabKey="rotary" initialData={rotaryData} columns={rotaryCols} exportFilename="Rotary_Without_Rotaract" zone={zone} district={district} cache={tabCache} /> },
-        { id: 'rotary_no_interact', label: 'Rotary w/o Interact', content: () => <LazyTabContent key={`rotary_no_interact:${zone || 'all'}:${district || 'all'}`} tabKey="rotary_no_interact" initialData={rotaryNoInteractData} columns={rotaryNoInteractCols} exportFilename="Rotary_Without_Interact" zone={zone} district={district} cache={tabCache} /> },
+        { id: 'rotary', label: 'Rotary without Rotaract', content: () => <LazyTabContent key={`rotary:${zone || 'all'}:${district || 'all'}`} tabKey="rotary" initialData={rotaryData} columns={rotaryCols} exportFilename="Rotary_Without_Rotaract" zone={zone} district={district} cache={tabCache} /> },
+        { id: 'rotary_no_interact', label: 'Rotary without Interact', content: () => <LazyTabContent key={`rotary_no_interact:${zone || 'all'}:${district || 'all'}`} tabKey="rotary_no_interact" initialData={rotaryNoInteractData} columns={rotaryNoInteractCols} exportFilename="Rotary_Without_Interact" zone={zone} district={district} cache={tabCache} /> },
         { id: 'new_clubs', label: 'New Clubs', content: () => <LazyTabContent key={`new_clubs:${zone || 'all'}:${district || 'all'}`} tabKey="new_clubs" initialData={newClubsData} columns={newClubsCols} exportFilename="New_Clubs" zone={zone} district={district} cache={tabCache} /> },
-        { id: 'trf', label: 'TRF Contributions', content: () => <LazyTabContent key={`trf:${zone || 'all'}:${district || 'all'}`} tabKey="trf" initialData={trfData} columns={trfCols} exportFilename="TRF_Contributions" zone={zone} district={district} cache={tabCache} /> },
-        { id: 'all_clubs', label: 'All Clubs Roster', content: () => <LazyTabContent key={`all_clubs:v2:${zone || 'all'}:${district || 'all'}`} tabKey="all_clubs" initialData={allClubsData} columns={allClubsCols} exportFilename="All_Clubs_Roster" zone={zone} district={district} cache={tabCache} /> },
+        { id: 'trf', label: 'Foundation Giving', content: () => <LazyTabContent key={`trf:${zone || 'all'}:${district || 'all'}`} tabKey="trf" initialData={trfData} columns={trfCols} exportFilename="TRF_Contributions" zone={zone} district={district} cache={tabCache} /> },
+        { id: 'all_clubs', label: 'Club Directory', content: () => <LazyTabContent key={`all_clubs:v2:${zone || 'all'}:${district || 'all'}`} tabKey="all_clubs" initialData={allClubsData} columns={allClubsCols} exportFilename="All_Clubs_Roster" zone={zone} district={district} cache={tabCache} /> },
         { id: 'terminated', label: 'Terminated Clubs', content: () => <LazyTabContent key={`terminated:v2:${zone || 'all'}:${district || 'all'}`} tabKey="terminated" initialData={terminatedData} columns={terminatedCols} exportFilename="Terminated_Clubs" zone={zone} district={district} cache={tabCache} /> }
     ];
 

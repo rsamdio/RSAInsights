@@ -5,7 +5,7 @@ import Link from 'next/link';
 export default function DistrictTable({ districtClubs }) {
     const columns = [
         { header: 'Club Name', accessorKey: 'name' },
-        { header: 'Club Base', accessorKey: 'base' },
+        { header: 'Club Type', accessorKey: 'base' },
         { 
             header: 'Sponsor Clubs', 
             id: 'sponsorClubs',
@@ -17,18 +17,18 @@ export default function DistrictTable({ districtClubs }) {
             cell: info => info.getValue() || '---'
         },
         { 
-            header: 'Outstanding (₹)*', 
+            header: 'Unpaid Dues (₹)*', 
             id: 'outstanding',
             accessorFn: row => Number(row.outstanding || 0),
             cell: info => `₹${Math.round(info.getValue()).toLocaleString('en-IN')}`
         },
         { 
-            header: 'At Risk', 
+            header: 'At Risk of Termination', 
             accessorKey: 'isAtRisk',
             cell: info => info.getValue() ? '🚨 Yes' : 'No'
         },
         { 
-            header: 'Missing Officers', 
+            header: 'Missing Officer Reports', 
             accessorKey: 'isNoOfficers',
             cell: info => info.getValue() ? '❌ Yes' : '✅ Reported'
         },

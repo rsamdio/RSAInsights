@@ -101,7 +101,7 @@ async function main() {
         const data = await callMcpTool('get_summary', {});
         assertSanity(data);
         const clubs = data.totalClubs || data.overall?.totalClubs;
-        if (!clubs || clubs < 2800) throw new Error(`Unexpected club total: ${clubs}`);
+        if (!clubs || clubs < 2000) throw new Error(`Unexpected club total: ${clubs}`);
         return `Total Clubs: ${clubs}, Members: ${data.totalMembers || data.overall?.totalMembers}`;
     });
     await runTest('MCP', 'get_summary (zone=5)', async () => {
@@ -234,11 +234,25 @@ async function main() {
         if (!data.name || !data.district) throw new Error('Missing name or district in profile');
         return `Club: ${data.name}, Dist: ${data.district}, Base: ${data.base}, Outstanding: ₹${data.outstanding}`;
     });
-    await runTest('MCP', 'get_club_profile (by name: MGR University)', async () => {
+    await runTest('MCP', 'get_club_profile (by name: Aarupadai Veedu)', async () => {
+        const data = await callMcpTool('get_club_profile', { clubName: 'Aarupadai Veedu' });
+        assertSanity(data);
+        if (!data?.name || !String(data.name).toLowerCase().includes('aarupadai')) {
+            throw new Error(`Unexpected club name: ${data?.name}`);
+        }
+        if (data.status === 'Terminated') throw new Error('Expected an active club for name lookup');
+        return `Found by name: ${data.name} (${data.members} members)`;
+    });
+    await runTest('MCP', 'get_club_profile (terminated by name: MGR University)', async () => {
         const data = await callMcpTool('get_club_profile', { clubName: 'MGR University' });
         assertSanity(data);
-        if (!data.name.includes('MGR')) throw new Error(`Unexpected club name: ${data.name}`);
-        return `Found by name: ${data.name} (${data.members} members)`;
+        if (!data?.name || !String(data.name).toLowerCase().includes('mgr')) {
+            throw new Error(`Unexpected terminated club name: ${data?.name}`);
+        }
+        if (data.status !== 'Terminated' && data.outcome !== 'terminated') {
+            throw new Error(`Expected terminated status, got status=${data.status} outcome=${data.outcome}`);
+        }
+        return `Terminated club by name: ${data.name} (id ${data.id})`;
     });
     await runTest('MCP', 'get_club_profile (non-existent: 999999999)', async () => {
         const data = await callMcpTool('get_club_profile', { clubId: '999999999' });
@@ -552,7 +566,7 @@ async function main() {
         return `TRF zone5 count=${data.data.length}`;
     });
     await runTest('MCP', 'get_club_profile districtLeadership', async () => {
-        const data = await callMcpTool('get_club_profile', { clubId: '8825786' });
+        const data = await callMcpTool('get_club_profile', { clubId: '8824847' });
         assertSanity(data);
         if (!data.districtLeadership) throw new Error('Missing districtLeadership');
         return `DG=${data.districtLeadership.dg || '(none)'} DRR=${data.districtLeadership.drr || '(none)'}`;

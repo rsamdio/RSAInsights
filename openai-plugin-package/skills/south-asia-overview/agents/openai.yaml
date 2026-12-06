@@ -1,7 +1,7 @@
 interface:
   display_name: "South Asia Overview"
-  short_description: "Macro executive analytics, regional KPI summaries, and inter-zone performance comparisons."
-  brand_color: "#D91B5C"
+  short_description: "Executive analytics, regional overview summaries, and inter-zone performance comparisons."
+  brand_color: "#005596"
   default_prompt: "Provide an executive overview and zone comparison across South Asia"
 
 policy:

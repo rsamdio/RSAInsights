@@ -240,7 +240,7 @@ function buildGlobalSchemas(dataAsOfLabel) {
       name: 'Rotaract Insights MCP Server',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
-      description: 'Model Context Protocol server exposing 14 analytical tools, 8 resources, and 4 prompts for Rotaract South Asia intelligence inside ChatGPT, Claude, and other MCP clients.',
+      description: 'Model Context Protocol server exposing 15 analytical tools, 9 resources, and 4 prompts for Rotaract South Asia club and district statistics inside ChatGPT, Claude, and other MCP clients.',
       url: 'https://insights.rsamdio.org/api/mcp',
       downloadUrl: 'https://insights.rsamdio.org/.well-known/mcp-server.json',
       offers: {

@@ -4,11 +4,11 @@ Rotaract Insights (https://insights.rsamdio.org) is the official open analytics 
 
 ## What this site is
 
-- Public executive dashboard for Rotary International Zones 4, 5, 6, and 7
+- Public dashboard for Rotary International Zones 4, 5, 6, and 7
 - Public REST API (`/api/v1/*`) documented at `/docs` and `/openapi.json`
 - Remote Model Context Protocol (MCP) server for AI assistants at `/api/mcp`
 - Listed in the ChatGPT plugin directory and the Claude Connectors directory
-- Zero-account architecture: no login required for dashboard, REST, or MCP access
+- No account required: no login required for dashboard, REST, or MCP access
 
 ## Geographic coverage
 
@@ -31,7 +31,7 @@ Figures below are South Asia (Zones 4-7) unless noted. Always re-check live endp
 - Outstanding dues (INR, club-level rounded integers): about ₹10.16 million
 - New clubs in the current reporting window: 162
 - TRF-contributing clubs: 53; TRF contributions tracked in USD
-- Interact clubs associated with the ecosystem: 9,204 (including suspended counts tracked separately)
+- Interact clubs in these zones: 9,204 (including suspended counts tracked separately)
 - Rotary clubs without a sponsored Rotaract club: 3,434
 - Rotary clubs without Interact: 2,939
 

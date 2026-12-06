@@ -40,7 +40,7 @@ export default function ClubLeaderboardsSection({ allClubsData = [], trfData = [
         }));
     }, [allClubsData]);
 
-    // 1b. Fastest growing clubs by membership % vs July baseline (requires July members)
+    // 1b. Fastest growing clubs by membership % vs July 1 (requires July members)
     const clubsByMemberGrowth = useMemo(() => {
         const list = [...(allClubsData || [])]
             .filter(club => Number(club.previousMembers || 0) > 0)
@@ -205,7 +205,7 @@ export default function ClubLeaderboardsSection({ allClubsData = [], trfData = [
                 {clubsByMemberGrowth.length > 0 && (
                     <Leaderboard 
                         title="Fastest Growing Clubs" 
-                        description="Membership growth % vs the July 1 baseline (clubs with July members only)."
+                        description="Membership growth % vs July 1. Includes only clubs that had members on July 1."
                         data={clubsByMemberGrowth} 
                         maxItems={limit}
                         badge={`Top ${Math.min(limit, clubsByMemberGrowth.length)}`}

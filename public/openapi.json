@@ -36,11 +36,11 @@
     },
     {
       "name": "Districts",
-      "description": "District performance indicators and leadership rosters"
+      "description": "District metrics and leadership contacts"
     },
     {
       "name": "Clubs",
-      "description": "Master club roster search, filtering, and universal club dossiers"
+      "description": "Club search, filtering, and club profiles"
     },
     {
       "name": "Compliance",
@@ -73,8 +73,8 @@
         "tags": [
           "Overview"
         ],
-        "summary": "Executive Summary Metrics",
-        "description": "Returns high-level aggregate KPI metrics for South Asia or scoped to a specific zone.",
+        "summary": "South Asia Overview Metrics",
+        "description": "Returns overview metrics for South Asia or scoped to a specific zone.",
         "operationId": "getSummary",
         "parameters": [
           {
@@ -2296,7 +2296,7 @@
         "tags": [
           "Districts"
         ],
-        "summary": "District Clubs Roster",
+        "summary": "District Clubs List",
         "description": "Lists all Rotaract clubs belonging to a specific district with filtering, sorting, and pagination.",
         "operationId": "getDistrictClubs",
         "parameters": [
@@ -2459,8 +2459,8 @@
         "tags": [
           "Compliance"
         ],
-        "summary": "July Baseline Compliance Outcomes",
-        "description": "Returns July baseline cohort outcomes. Terminated = left today's active roster for any reason (full July club roster minus today active), including Cohort Other (no July arrears/missing-officer issue). Resolved/still_open remain arrears or missing_officers compliance-cohort only. Termination is never counted as resolution. Use outcome=terminated with default dedupe for unique club rows (Cohort Arrears, Missing Officers, Both, or Other).",
+        "summary": "Outcomes Since July 1",
+        "description": "Returns club outcomes since July 1. Terminated = no longer active (compared with the July 1 club list), including Other (no July 1 arrears/missing-officer issue). Resolved/still_open apply only to arrears or missing_officers compliance tracking. Termination is never counted as resolution. Use outcome=terminated with default dedupe for unique club rows (Arrears, Missing Officers, Both, or Other).",
         "operationId": "getBaselineComplianceOutcomes",
         "x-openai-isConsequential": false,
         "parameters": [
@@ -2482,7 +2482,7 @@
             "name": "cohort",
             "in": "query",
             "required": false,
-            "description": "Filter by July baseline cohort: arrears, missing_officers, both (dual arrears+officers rows), or other",
+            "description": "Filter by source group: arrears, missing_officers, both (dues and officers), or other",
             "schema": {
               "type": "string",
               "enum": [
@@ -2565,7 +2565,7 @@
         ],
         "responses": {
           "200": {
-            "description": "Baseline compliance outcomes retrieved",
+            "description": "Outcomes since July 1 retrieved",
             "content": {
               "application/json": {
                 "schema": {
@@ -2605,7 +2605,7 @@
         "tags": [
           "Compliance"
         ],
-        "summary": "Unified Compliance Issues Roster",
+        "summary": "Unified Compliance Issues",
         "description": "Unified compliance endpoint querying clubs across all issue categories: financial arrears, missing officer reports, at-risk termination status, and dual-risk non-compliance.",
         "operationId": "getUnifiedComplianceIssues",
         "x-openai-isConsequential": false,
@@ -3016,7 +3016,7 @@
           },
           "previousMembers": {
             "type": "integer",
-            "description": "Reported members as of the July 1 baseline (0 if not in July roster / new club)",
+            "description": "Reported members as of July 1 (0 if not on the July 1 list / new club)",
             "example": 1
           },
           "memberGrowthAbs": {
@@ -3109,7 +3109,7 @@
           },
           "previousMembers": {
             "type": "integer",
-            "description": "Reported members as of the July 1 baseline"
+            "description": "Reported members as of July 1"
           },
           "memberGrowthAbs": {
             "type": "integer"

@@ -6,26 +6,26 @@ This document provides ready-to-test prompts for verifying the **Rotaract Insigh
 
 ## 1. Positive Verification Prompts
 
-### Test Case 1: Macro Executive Overview
+### Test Case 1: Executive Overview
 - **Prompt:**
-  `"Can you show me the high-level executive dashboard summary for Rotaract in South Asia?"`
+  `"Can you show me the high-level executive overview for Rotaract in South Asia?"`
 - **Tool Invoked:** `get_summary()`
 - **Expected Result:**
-  Returns aggregate macro statistics covering total clubs (2,800+), reported active members, financial arrears totals in both Indian Rupees (INR) and US Dollars (USD), clubs with missing officer reporting, and individual zone breakdowns for Zones 4, 5, 6, and 7.
+  Returns overview metrics covering total clubs (2,800+), reported active members, unpaid dues totals in both Indian Rupees (INR) and US Dollars (USD), clubs with missing officer reporting, and individual zone breakdowns for Zones 4, 5, 6, and 7.
 
 ### Test Case 2: District Deep Dive
 - **Prompt:**
-  `"Give me an analytical dossier for Rotary District 3191, including district leadership, club totals, and top 5 largest clubs."`
+  `"Give me a district report for Rotary District 3191, including district leadership, club totals, and top 5 largest clubs."`
 - **Tool Invoked:** `get_district_insights({ district: "3191" })`
 - **Expected Result:**
   Returns leadership contacts (District Governor, DRR, and DRC Chair), club count, total members, average club size, and pre-computed top-5 rankings.
 
 ### Test Case 3: Dual-Risk Compliance Intervention
 - **Prompt:**
-  `"Which Rotaract clubs in Zone 5 are at immediate risk of termination with both overdue dues and missing officer reports?"`
+  `"Which Rotaract clubs in Zone 5 have both unpaid dues and missing officer reports?"`
 - **Tool Invoked:** `find_dual_risk_clubs({ zone: "5", limit: 5 })`
 - **Expected Result:**
-  Returns top clubs facing dual compliance failure, showing exact outstanding balances in INR and USD, club ID, and sponsoring Rotary club.
+  Returns clubs with both issues, showing unpaid dues in INR and USD, club ID, and sponsoring Rotary club.
 
 ### Test Case 4: Rotary Club Youth Extension Targets
 - **Prompt:**
@@ -41,12 +41,12 @@ This document provides ready-to-test prompts for verifying the **Rotaract Insigh
 - **Expected Result:**
   Returns contributing Rotaract clubs in District 3220 (Sri Lanka) with giving broken down by Annual Fund and PolioPlus.
 
-### Test Case 6: July Baseline Terminated Clubs
+### Test Case 6: Terminated Clubs Since July 1
 - **Prompt:**
-  `"Which Rotaract clubs in Zone 5 left the active roster since the July baseline? Do not treat termination as resolution."`
+  `"Which Rotaract clubs in Zone 5 were terminated since July 1? Do not treat termination as resolution."`
 - **Tool Invoked:** `list_baseline_outcomes({ outcome: "terminated", zone: "5" })`
 - **Expected Result:**
-  Returns named terminated clubs (left the active roster for any reason) from the July arrears/missing-officer cohort with totals. Distinguishes from live at-risk ($75+) and dual-risk lists.
+  Returns named terminated clubs (no longer active for any reason) since July 1, with totals. Distinguishes from live at-risk ($75+) and dual-risk lists.
 
 ---
 

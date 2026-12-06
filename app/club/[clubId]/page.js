@@ -74,7 +74,7 @@ export default async function ClubPage({ params }) {
                         href="/" 
                         style={{ display: 'inline-block', background: 'var(--primary)', color: '#fff', padding: '10px 20px', borderRadius: '6px', textDecoration: 'none', fontWeight: 600 }}
                     >
-                        ← Back to Global Dashboard
+                        ← Back to South Asia Dashboard
                     </Link>
                 </div>
             </div>
@@ -218,21 +218,21 @@ export default async function ClubPage({ params }) {
                         })()}
                     />
                     <MetricCard 
-                        title="Total TRF Giving" 
+                        title="Foundation Giving" 
                         value={`$${club.trfTotal.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`} 
                         trend={club.trfTotal > 0 ? { text: 'TRF Contributor', type: 'positive' } : { text: 'No Donations', type: 'neutral' }}
                     />
                     <MetricCard 
-                        title="Outstanding Dues*" 
+                        title="Unpaid Dues*" 
                         value={`₹${Math.round(club.outstanding || 0).toLocaleString('en-IN')}`} 
                         isWarning={club.outstanding > 0} 
-                        trend={club.outstanding === 0 ? { text: 'Compliant (₹0)', type: 'positive' } : (club.isAtRisk ? { text: 'High Risk (≥ ₹7,200)', type: 'negative' } : { text: 'Arrears Pending', type: 'negative' })}
+                        trend={club.outstanding === 0 ? { text: 'No unpaid dues', type: 'positive' } : (club.isAtRisk ? { text: 'At risk of termination (US$75+)', type: 'negative' } : { text: 'Unpaid dues', type: 'negative' })}
                     />
                     <MetricCard 
                         title="Officer Reporting" 
-                        value={club.isNoOfficers ? 'Unreported' : 'Reported'} 
+                        value={club.isNoOfficers ? 'Not reported' : 'Reported'} 
                         isWarning={club.isNoOfficers} 
-                        trend={club.isNoOfficers ? { text: 'Action Required', type: 'negative' } : { text: 'Compliant', type: 'positive' }}
+                        trend={club.isNoOfficers ? { text: 'Action needed', type: 'negative' } : { text: 'Officers reported', type: 'positive' }}
                     />
                 </section>
 
@@ -244,9 +244,9 @@ export default async function ClubPage({ params }) {
                                 <div style={{ background: '#fffafa', padding: '20px', borderRadius: '8px', border: '1px solid #fdd', color: 'var(--danger)', display: 'flex', gap: '15px', alignItems: 'flex-start' }}>
                                     <div style={{ fontSize: '28px', lineHeight: 1 }}>🚨</div>
                                     <div>
-                                        <h3 style={{ margin: '0 0 5px 0', fontSize: '16px', fontWeight: 700 }}>High Risk of Termination by Rotary International</h3>
+                                        <h3 style={{ margin: '0 0 5px 0', fontSize: '16px', fontWeight: 700 }}>At Risk of Termination</h3>
                                         <p style={{ margin: 0, fontSize: '14px', color: 'var(--text-muted)', lineHeight: '1.5' }}>
-                                            This club owes <strong>₹{Math.round(club.outstanding || 0).toLocaleString('en-IN')}</strong> in outstanding dues (meeting or exceeding the <strong>₹7,200 ($75.00 USD)</strong> termination threshold). Immediate settlement of dues via Rotary Club Central / District leadership is required to prevent club de-chartering.
+                                            This club owes <strong>₹{Math.round(club.outstanding || 0).toLocaleString('en-IN')}</strong> in unpaid dues (US$75 or more). Contact your district leadership about paying the outstanding balance to reduce the risk of termination.
                                         </p>
                                     </div>
                                 </div>
@@ -255,9 +255,9 @@ export default async function ClubPage({ params }) {
                                 <div style={{ background: '#fffcf0', padding: '20px', borderRadius: '8px', border: '1px solid #fde68a', color: '#b45309', display: 'flex', gap: '15px', alignItems: 'flex-start' }}>
                                     <div style={{ fontSize: '28px', lineHeight: 1 }}>💳</div>
                                     <div>
-                                        <h3 style={{ margin: '0 0 5px 0', fontSize: '16px', fontWeight: 700 }}>Pending Dues in Arrears</h3>
+                                        <h3 style={{ margin: '0 0 5px 0', fontSize: '16px', fontWeight: 700 }}>Unpaid Dues</h3>
                                         <p style={{ margin: 0, fontSize: '14px', color: 'var(--text-muted)', lineHeight: '1.5' }}>
-                                            This club has an outstanding balance of <strong>₹{Math.round(club.outstanding || 0).toLocaleString('en-IN')}</strong>. Please ensure timely payment to remain in good standing.
+                                            This club has unpaid dues of <strong>₹{Math.round(club.outstanding || 0).toLocaleString('en-IN')}</strong>. Please arrange payment to stay in good standing.
                                         </p>
                                     </div>
                                 </div>
@@ -266,7 +266,7 @@ export default async function ClubPage({ params }) {
                                 <div style={{ background: '#fffafa', padding: '20px', borderRadius: '8px', border: '1px solid #fdd', color: 'var(--danger)', display: 'flex', gap: '15px', alignItems: 'flex-start' }}>
                                     <div style={{ fontSize: '28px', lineHeight: 1 }}>⚠️</div>
                                     <div>
-                                        <h3 style={{ margin: '0 0 5px 0', fontSize: '16px', fontWeight: 700 }}>Missing Club Officer Reporting</h3>
+                                        <h3 style={{ margin: '0 0 5px 0', fontSize: '16px', fontWeight: 700 }}>Club Officers Not Yet Reported</h3>
                                         <p style={{ margin: 0, fontSize: '14px', color: 'var(--text-muted)', lineHeight: '1.5' }}>
                                             Current Club officers have not been reported on MyRotary. The Club President, with the help of the District Rotaract Representative (DRR) or the Sponsor Club(s), must update officer details on MyRotary immediately to maintain active communication with RI.
                                         </p>
@@ -278,9 +278,9 @@ export default async function ClubPage({ params }) {
                         <div style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '8px', padding: '20px', display: 'flex', gap: '15px', alignItems: 'center', marginBottom: '30px' }}>
                             <div style={{ fontSize: '28px', lineHeight: 1 }}>🛡️</div>
                             <div>
-                                <h3 style={{ margin: '0 0 4px 0', fontSize: '16px', fontWeight: 700, color: 'var(--success)' }}>100% Compliant & in Good Standing</h3>
+                                <h3 style={{ margin: '0 0 4px 0', fontSize: '16px', fontWeight: 700, color: 'var(--success)' }}>Dues Paid and Officers Reported</h3>
                                 <p style={{ margin: 0, fontSize: '14px', color: '#166534', lineHeight: '1.4' }}>
-                                    Club officer reporting is up to date and there are zero outstanding dues recorded for this club.
+                                    Club officer reporting is up to date and there are no unpaid dues recorded for this club.
                                 </p>
                             </div>
                         </div>

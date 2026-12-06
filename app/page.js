@@ -51,7 +51,7 @@ export default async function GlobalDashboard({ searchParams }) {
     const allClubsData = await getAllClubs() || [];
     const trfData = await getTRFContributions() || [];
     
-    if (!summary) return <div>Error loading data. Run data generation script first.</div>;
+    if (!summary) return <div>The dashboard data is unavailable. Please try again later.</div>;
     
     let overall = summary.current.overall;
     let prevOverall = summary.previous?.overall || {};
@@ -311,7 +311,7 @@ export default async function GlobalDashboard({ searchParams }) {
         const resolved = prevOverall[resolvedKey] || 0;
         const terminated = prevOverall[terminatedKey] || 0;
         if (!resolved && !terminated) return null;
-        return { resolved, terminated, baseline: 'vs July' };
+        return { resolved, terminated, baseline: 'vs July 1' };
     };
 
     const formatClubsShareValue = (count) => {
@@ -366,7 +366,7 @@ export default async function GlobalDashboard({ searchParams }) {
     const termBaseChart = {
         labels: ['University', 'Community'],
         datasets: [{
-            label: 'Subject to Termination',
+            label: 'At Risk of Termination',
             data: [atRiskUniv, atRiskComm],
             backgroundColor: ['#d93025', '#c5221f'],
             borderRadius: 6
@@ -517,8 +517,8 @@ export default async function GlobalDashboard({ searchParams }) {
     const leaderboardClubsData = Array.from(leaderboardClubsMap.values());
 
     const jumpItems = [
-        { id: 'section-summary', label: 'Summary' },
-        { id: 'section-compliance', label: 'Compliance' },
+        { id: 'section-summary', label: 'Overview' },
+        { id: 'section-compliance', label: 'Dues & Officers' },
         { id: 'section-charts', label: 'Top Charts' },
         { id: 'section-zones', label: 'Zones' },
         { id: 'section-tables', label: 'Tables' },
@@ -537,47 +537,47 @@ export default async function GlobalDashboard({ searchParams }) {
             <SectionJumpBar items={jumpItems} />
             <div id="section-summary" className="page-section-anchor">
             <h2 className="section-title" style={{ marginTop: 0 }}>
-                Executive Summary
+                Overview
             </h2>
             <section className="metrics-grid three-cols" style={{ marginBottom: '20px' }}>
                 <MetricCard title="Total Rotaract Clubs" value={overall.totalClubs?.toLocaleString()} trend={getDelta('totalClubs')} delay={0.05} />
                 <MetricCard title="Total Members" value={overall.totalMembers?.toLocaleString()} trend={getDelta('totalMembers')} delay={0.1} />
-                <MetricCard title="Average Membership" value={avgMembers.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} trend={avgDelta} delay={0.15} />
-                <MetricCard title="New Chartered Clubs" value={overall.newTotalClubs?.toLocaleString()} delay={0.2} />
-                <MetricCard title="Clubs w/ TRF Contribution" value={overall.trfClubs?.toLocaleString()} delay={0.25} />
-                <MetricCard title="Total TRF Contributions" value={`$${overall.trfContributionsUSD?.toLocaleString()}`} delay={0.3} />
+                <MetricCard title="Average Members per Club" value={avgMembers.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })} trend={avgDelta} delay={0.15} />
+                <MetricCard title="Newly Chartered Clubs" value={overall.newTotalClubs?.toLocaleString()} delay={0.2} />
+                <MetricCard title="Clubs Giving to The Rotary Foundation" value={overall.trfClubs?.toLocaleString()} delay={0.25} />
+                <MetricCard title="Total Foundation Giving (USD)" value={`$${overall.trfContributionsUSD?.toLocaleString()}`} delay={0.3} />
             </section>
 
             <AiConnect />
 
-            <h2 className="section-title">Demographics & Foundation Breakdown</h2>
+            <h2 className="section-title">Club Types and Foundation Giving</h2>
             <section className="charts-grid three-cols" style={{ marginBottom: '40px' }}>
-                <BarChart data={demographicsBaseChart} title="Total Clubs by Base Type" />
-                <BarChart data={membersBaseChart} title="Total Members by Base Type" />
-                <BarChart data={trfFundChart} title="TRF Contributions by Fund (USD)" />
+                <BarChart data={demographicsBaseChart} title="Clubs by Type" />
+                <BarChart data={membersBaseChart} title="Members by Club Type" />
+                <BarChart data={trfFundChart} title="Foundation Giving by Fund (USD)" />
             </section>
 
-            <h2 className="section-title">Rotary-Rotaract Integration</h2>
+            <h2 className="section-title">Rotary Sponsorship of Rotaract</h2>
             <section className="metrics-grid three-cols" style={{ marginBottom: '40px' }}>
                 <MetricCard title="Total Rotary Clubs" value={overall.totalRotary?.toLocaleString()} trend={getDelta('totalRotary')} delay={0.05} />
-                <MetricCard title="Rotary with Sponsored Rotaract" value={overall.rotaryWithSponsor.toLocaleString()} trend={{text: `${penGood}% Integration`, type: 'positive'}} delay={0.1} />
-                <MetricCard title="Rotary w/o Sponsored Rotaract" value={overall.rotaryWithoutSponsor.toLocaleString()} trend={{text: `${penBad}% Missed Opportunity`, type: 'negative'}} isWarning={true} delay={0.15} />
+                <MetricCard title="Rotary with Sponsored Rotaract" value={overall.rotaryWithSponsor.toLocaleString()} trend={{text: `${penGood}% Sponsor Rotaract`, type: 'positive'}} delay={0.1} />
+                <MetricCard title="Rotary without a Rotaract Club" value={overall.rotaryWithoutSponsor.toLocaleString()} trend={{text: `${penBad}% Without Rotaract`, type: 'negative'}} isWarning={true} delay={0.15} />
             </section>
 
-            <h2 className="section-title">Interact Ecosystem</h2>
+            <h2 className="section-title">Interact Clubs and Sponsors</h2>
             <section className="metrics-grid four-cols" style={{ marginBottom: '40px' }}>
                 <MetricCard title="Total Interact Clubs" value={overall.totalInteractClubs?.toLocaleString() || '0'} trend={getDelta('totalInteractClubs')} delay={0.05} />
-                <MetricCard title="Active Interact Clubs" value={activeInteract.toLocaleString()} trend={{text: `${activeInteractPct}% Active Rate`, type: 'positive'}} delay={0.1} />
-                <MetricCard title="Rotary w/o Interact Club" value={overall.rotaryWithoutInteract?.toLocaleString() || '0'} trend={overall.totalRotary ? {text: `${Math.round(((overall.rotaryWithoutInteract || 0) / overall.totalRotary) * 100)}% Opportunity`, type: 'negative'} : null} isWarning={true} delay={0.15} />
+                <MetricCard title="Active Interact Clubs" value={activeInteract.toLocaleString()} trend={{text: `${activeInteractPct}% Active`, type: 'positive'}} delay={0.1} />
+                <MetricCard title="Rotary without an Interact Club" value={overall.rotaryWithoutInteract?.toLocaleString() || '0'} trend={overall.totalRotary ? {text: `${Math.round(((overall.rotaryWithoutInteract || 0) / overall.totalRotary) * 100)}% Without Interact`, type: 'negative'} : null} isWarning={true} delay={0.15} />
                 <MetricCard title="Rotaract Sponsoring Interact" value={overall.rotaractWithInteract?.toLocaleString() || '0'} trend={{text: `${rotaractSponsorPct}% of Rotaract Clubs`, type: 'positive'}} delay={0.2} />
             </section>
 
             </div>
 
             <div id="section-compliance" className="page-section-anchor">
-            <h2 className="section-title">Compliance & Risks</h2>
+            <h2 className="section-title">Dues and Officer Reporting</h2>
             <section className="metrics-grid five-cols" style={{ marginBottom: '20px' }}>
-                <MetricCard title="Outstanding Dues*" value={`₹${Math.round(overall.outstanding || 0).toLocaleString('en-IN')}`} trend={getDelta('outstanding', 'inr')} delay={0.05} />
+                <MetricCard title="Unpaid Dues*" value={`₹${Math.round(overall.outstanding || 0).toLocaleString('en-IN')}`} trend={getDelta('outstanding', 'inr')} delay={0.05} />
                 <MetricCard
                     title="Clubs in Arrears"
                     value={formatClubsShareValue(overall.arrearsClubs || 0)}
@@ -585,21 +585,21 @@ export default async function GlobalDashboard({ searchParams }) {
                     delay={0.1}
                     href={tablesHref('arrears')}
                 />
-                <MetricCard title="Subject to Termination" value={overall.atRisk?.toLocaleString()} isWarning={true} trend={getDelta('atRisk')} delay={0.15} />
+                <MetricCard title="At Risk of Termination" value={overall.atRisk?.toLocaleString()} isWarning={true} trend={getDelta('atRisk')} delay={0.15} />
                 <MetricCard
-                    title="Unreported Officers"
+                    title="Clubs Missing Officer Reports"
                     value={formatClubsShareValue(overall.noOfficers || 0)}
                     comparison={getComplianceComparison('noOfficersResolved', 'noOfficersTerminated')}
                     delay={0.2}
                     href={tablesHref('officers')}
                 />
-                <MetricCard title="Suspended Interact" value={overall.suspendedInteractClubs?.toLocaleString() || '0'} trend={overall.totalInteractClubs ? {text: `${Math.round(((overall.suspendedInteractClubs || 0) / overall.totalInteractClubs) * 100)}% of Interact`, type: 'negative'} : null} isWarning={true} delay={0.25} />
+                <MetricCard title="Suspended Interact Clubs" value={overall.suspendedInteractClubs?.toLocaleString() || '0'} trend={overall.totalInteractClubs ? {text: `${Math.round(((overall.suspendedInteractClubs || 0) / overall.totalInteractClubs) * 100)}% of Interact`, type: 'negative'} : null} isWarning={true} delay={0.25} />
             </section>
             
             <section className="charts-grid three-cols" style={{ marginBottom: '40px' }}>
-                <BarChart data={termBaseChart} title="Subject to Termination by Base" />
-                <BarChart data={arrearsBaseChart} title="Arrears by Base" />
-                <BarChart data={officersBaseChart} title="Missing Officers by Base" />
+                <BarChart data={termBaseChart} title="At Risk of Termination by Base" />
+                <BarChart data={arrearsBaseChart} title="Clubs with Unpaid Dues by Club Type" />
+                <BarChart data={officersBaseChart} title="Clubs Missing Officer Reports by Club Type" />
             </section>
             </div>
 
@@ -637,12 +637,12 @@ export default async function GlobalDashboard({ searchParams }) {
             </section>
 
             <div id="section-zones" className="page-section-anchor">
-            <h2 className="section-title">Drill Down by Zone</h2>
+            <h2 className="section-title">Explore by Zone</h2>
             <section style={{ marginBottom: '40px' }}>
                 <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
-                    <h2 style={{ margin: '0 0 5px 0' }}>Zones Directory</h2>
+                    <h2 style={{ margin: '0 0 5px 0' }}>Zones</h2>
                     <p style={{ color: 'var(--text-muted)', fontSize: '14px', margin: 0, marginBottom: '15px' }}>
-                        Click on a zone below to perform a deep-dive analysis into its districts and individual clubs.
+                        Choose a zone to see its districts and clubs.
                     </p>
                     <div style={{ display: 'grid', gap: '10px' }}>
                         {zoneLabels.map(zLabel => {
@@ -663,10 +663,10 @@ export default async function GlobalDashboard({ searchParams }) {
                                         <span><strong>{zStats.totalClubs}</strong> Clubs</span>
                                         <span><strong>{zStats.totalMembers}</strong> Members</span>
                                         <span><strong>${zStats.trfContributionsUSD?.toLocaleString()}</strong> TRF</span>
-                                        <span style={{ color: zStats.arrearsClubs > 0 ? 'var(--danger)' : 'var(--success)' }}><strong>{zStats.arrearsClubs}</strong> Arrears</span>
-                                        <span style={{ color: (zStats.noOfficers || 0) > 0 ? 'var(--danger)' : 'var(--success)' }}><strong>{zStats.noOfficers || 0}</strong> Officers</span>
+                                        <span style={{ color: zStats.arrearsClubs > 0 ? 'var(--danger)' : 'var(--success)' }}><strong>{zStats.arrearsClubs}</strong> with unpaid dues</span>
+                                        <span style={{ color: (zStats.noOfficers || 0) > 0 ? 'var(--danger)' : 'var(--success)' }}><strong>{zStats.noOfficers || 0}</strong> missing officer reports</span>
                                         {(zStats.atRisk != null) && (
-                                            <span style={{ color: zStats.atRisk > 0 ? 'var(--danger)' : 'var(--success)' }}><strong>{zStats.atRisk}</strong> At Risk</span>
+                                            <span style={{ color: zStats.atRisk > 0 ? 'var(--danger)' : 'var(--success)' }}><strong>{zStats.atRisk}</strong> at risk of termination</span>
                                         )}
                                         <span style={{ color: 'var(--primary)', marginLeft: '10px' }}>Explore →</span>
                                     </div>
@@ -679,7 +679,7 @@ export default async function GlobalDashboard({ searchParams }) {
             </div>
 
             <div id="section-tables" className="page-section-anchor">
-            <h2 className="section-title">Deep Data Drilldown</h2>
+            <h2 className="section-title">District and Club Tables</h2>
             <section style={{ marginBottom: '40px' }}>
                 <div className="card">
                     <GlobalTables 

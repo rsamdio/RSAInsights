@@ -5,11 +5,11 @@ import { useState } from 'react';
 const MCP_TOOLS = [
     {
         name: 'get_summary',
-        label: 'Executive Summary',
-        badge: 'Macro KPIs',
-        description: 'Retrieve macro performance indicators and executive summary metrics for South Asia or scoped to a specific Zone (Zone 4, 5, 6, 7). Returns total clubs, reported members, financial arrears, total dues (INR/USD), clubs missing officers, TRF giving, new clubs, and university vs community breakdown.',
+        label: 'South Asia Overview',
+        badge: 'Overview',
+        description: 'Retrieve an executive overview for South Asia or a specific Zone (4, 5, 6, or 7). Returns total clubs, reported members, unpaid dues (INR/USD), clubs missing officers, TRF giving, new clubs, and university vs community breakdown.',
         exampleArgs: { zone: 'Zone 5' },
-        examplePrompt: 'What are the overall membership, club counts, and arrears dues for Zone 5?',
+        examplePrompt: 'What are the overall membership, club counts, and unpaid dues for Zone 5?',
         params: [
             { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter (e.g. "Zone 5" or "5")' }
         ]
@@ -35,8 +35,8 @@ const MCP_TOOLS = [
     {
         name: 'get_districts',
         label: 'All Districts Directory',
-        badge: 'Districts Roster',
-        description: 'Retrieve Rotary districts in South Asia with comprehensive KPIs, leadership contacts (DG, DRR, DRC), financial health, TRF contributions, and growth metrics. Supports filtering by zone and sorting.',
+        badge: 'Districts',
+        description: 'Retrieve Rotary districts in South Asia with key metrics, leadership contacts (DG, DRR, DRC), financial health, TRF contributions, and growth. Supports filtering by zone and sorting.',
         exampleArgs: { sortBy: 'totalClubs', sortOrder: 'desc' },
         examplePrompt: 'List districts sorted by total clubs descending.',
         params: [
@@ -48,8 +48,8 @@ const MCP_TOOLS = [
     {
         name: 'search_clubs',
         label: 'Search & Filter Clubs',
-        badge: 'Query Engine',
-        description: 'Search, filter, and sort across Rotaract clubs in South Asia. Use sortBy="members" for largest clubs, sortBy="member_growth_pct" for fastest growers vs July 1 (July baseline required; new clubs without July members rank after), or sortBy="outstanding" for highest dues. Supports filtering by country (India, Nepal, Sri Lanka) and Interact sponsorship.',
+        badge: 'Club Search',
+        description: 'Search, filter, and sort Rotaract clubs in South Asia. Use sortBy="members" for largest clubs, sortBy="member_growth_pct" for fastest growers since July 1 (clubs with July 1 members rank first), or sortBy="outstanding" for highest dues. Supports filtering by country (India, Nepal, Sri Lanka) and Interact sponsorship.',
         exampleArgs: { query: 'Delhi', sortBy: 'members', sortOrder: 'desc', limit: 3 },
         examplePrompt: 'Find active university-based Rotaract clubs in Delhi sorted by membership.',
         params: [
@@ -91,9 +91,9 @@ const MCP_TOOLS = [
     },
     {
         name: 'get_club_profile',
-        label: 'Universal Club Profile',
-        badge: 'O(1) Hash Map',
-        description: 'Retrieve the complete dossier for a single Rotaract club by its Rotary Club ID or club name, including membership, July previousMembers / memberGrowthAbs / memberGrowthPct, compliance status, dues outstanding, TRF giving, and sponsored Interact clubs.',
+        label: 'Club Profile',
+        badge: 'Find One Club',
+        description: 'Retrieve one Rotaract club profile by Rotary Club ID or club name. Active clubs include membership on July 1 and how it has changed, unpaid dues, officer reporting, Foundation giving, and sponsored Interact clubs. Clubs terminated since July 1 return status Terminated with outcome details.',
         exampleArgs: { clubId: '8824847' },
         examplePrompt: 'Get the full profile and compliance standing for club ID 8824847.',
         params: [
@@ -104,20 +104,20 @@ const MCP_TOOLS = [
         name: 'get_district_insights',
         label: 'District Insights & Leadership',
         badge: 'District Analytics',
-        description: 'Get deep analytical insights, KPI metrics, leadership contacts (DG, DRR, DRC), and club health metrics for a specific Rotary district.',
+        description: 'Get district figures, leadership contacts (DG, DRR, DRC), and club health for a specific Rotary district.',
         exampleArgs: { district: '3000' },
-        examplePrompt: 'What is the current health and officer roster for District 3000?',
+        examplePrompt: 'What is the current health and officer reporting status for District 3000?',
         params: [
             { name: 'district', type: 'string', required: true, desc: 'The 4-digit Rotary district number (e.g. "3000", "3141", "3292")' }
         ]
     },
     {
         name: 'get_zone_summary',
-        label: 'Zone Macro Summary',
-        badge: 'Zone Rollup',
-        description: 'Retrieve executive summary, total club counts, active members, arrears metrics, and district breakdown for an entire RI Zone (4, 5, 6, or 7).',
+        label: 'Zone Overview',
+        badge: 'Zone Totals',
+        description: 'Retrieve zone totals, club counts, active members, unpaid dues, and district breakdown for an RI Zone (4, 5, 6, or 7).',
         exampleArgs: { zone: '5' },
-        examplePrompt: 'Give me a macro summary of membership and total clubs in Zone 5.',
+        examplePrompt: 'Give me an overview of membership and total clubs in Zone 5.',
         params: [
             { name: 'zone', type: 'string', required: true, desc: 'RI Zone identifier (e.g. "4", "5", "6", "7", or "Zone 5")' }
         ]
@@ -126,12 +126,12 @@ const MCP_TOOLS = [
         name: 'find_compliance_risks',
         label: 'Compliance & Arrears Risks',
         badge: 'Risk Monitor',
-        description: 'Identify live roster risks (arrears, missing officers, at_risk_only, dual_risk) or July baseline outcomes (terminated, resolved, still_open). Prefer list_baseline_outcomes for dedicated July terminated/resolved lists.',
+        description: 'Identify current risks (arrears, missing officers, at_risk_only, dual_risk) or outcomes since July 1 (terminated, resolved, still_open). Prefer list_baseline_outcomes for terminated/resolved lists since July 1.',
         exampleArgs: { riskType: 'at_risk_only', limit: 5 },
         examplePrompt: 'Which clubs have outstanding dues of $75 USD or more and are at immediate risk of termination?',
         params: [
-            { name: 'riskType', type: 'string', required: false, desc: 'Live: "arrears", "missing_officers", "at_risk_only", "dual_risk". July: "terminated", "resolved", "still_open"' },
-            { name: 'cohort', type: 'string', required: false, desc: 'For July riskTypes: "arrears", "missing_officers", "both", or "other"' },
+            { name: 'riskType', type: 'string', required: false, desc: 'Current: "arrears", "missing_officers", "at_risk_only", "dual_risk". Since July 1: "terminated", "resolved", "still_open"' },
+            { name: 'cohort', type: 'string', required: false, desc: 'For since-July 1 riskTypes: "arrears", "missing_officers", "both", or "other"' },
             { name: 'district', type: 'string', required: false, desc: 'Optional district number filter' },
             { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter' },
             { name: 'country', type: 'string', required: false, desc: 'Filter by country: "India", "Nepal", "Sri Lanka"' },
@@ -140,11 +140,11 @@ const MCP_TOOLS = [
     },
     {
         name: 'find_dual_risk_clubs',
-        label: 'Dual Non-Compliance Risk',
-        badge: 'Highest Risk Cohort',
-        description: 'Find Rotaract clubs that have BOTH outstanding financial arrears AND missing officer reports simultaneously: the highest aggregate compliance risk group.',
+        label: 'Unpaid Dues and Missing Officer Reports',
+        badge: 'Both Issues',
+        description: 'Find Rotaract clubs that have BOTH unpaid dues AND missing officer reports. This is an overlap of two issues, not by itself the US$75 termination-risk list.',
         exampleArgs: { limit: 5 },
-        examplePrompt: 'Show me the clubs with both financial arrears and missing officers in District 3000.',
+        examplePrompt: 'Show me the clubs with both unpaid dues and missing officer reports in District 3000.',
         params: [
             { name: 'district', type: 'string', required: false, desc: 'Optional district number filter' },
             { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter' },
@@ -154,18 +154,18 @@ const MCP_TOOLS = [
     },
     {
         name: 'list_baseline_outcomes',
-        label: 'July Baseline Outcomes',
-        badge: 'July Cohort',
-        description: 'List July baseline clubs by outcome: terminated (left active roster for any reason, including Cohort Other), resolved, or still_open. Filter by cohort arrears, missing_officers, both, or other.',
+        label: 'Outcomes Since July 1',
+        badge: 'Since July 1',
+        description: 'List clubs by outcome since July 1: terminated (no longer active, any reason including other), resolved, or still_open. Filter by cohort arrears, missing_officers, both, or other.',
         exampleArgs: { outcome: 'terminated', cohort: 'other', limit: 10 },
-        examplePrompt: 'Which July clubs left the active roster for reasons other than arrears or missing officers?',
+        examplePrompt: 'Which clubs are no longer active and had neither unpaid dues nor a missing officer report on July 1?',
         params: [
             { name: 'outcome', type: 'string', required: false, desc: '"terminated" (default), "resolved", or "still_open"' },
             { name: 'cohort', type: 'string', required: false, desc: '"arrears", "missing_officers", "both", or "other"' },
             { name: 'district', type: 'string', required: false, desc: 'Optional district number filter' },
             { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter' },
             { name: 'country', type: 'string', required: false, desc: 'Filter by country: "India", "Nepal", "Sri Lanka"' },
-            { name: 'dedupe', type: 'boolean', required: false, desc: 'Dedupe terminated clubs (default true); labels Cohort Both when dual' },
+            { name: 'dedupe', type: 'boolean', required: false, desc: 'Dedupe terminated clubs (default true); labels Both issues when dual' },
             { name: 'limit', type: 'integer', required: false, desc: 'Maximum clubs to return (default 25)' },
             { name: 'offset', type: 'integer', required: false, desc: 'Pagination offset (default 0)' }
         ]
@@ -185,7 +185,7 @@ const MCP_TOOLS = [
     {
         name: 'find_rotary_opportunities',
         label: 'Rotary Sponsorship Opportunities',
-        badge: 'Extension Opportunity',
+        badge: 'Sponsorship',
         description: 'Find Rotary clubs with extension opportunities: Rotary clubs that do not currently sponsor any Rotaract club, or Rotary clubs without an Interact club.',
         exampleArgs: { opportunityType: 'no_rotaract', district: '3000', limit: 5 },
         examplePrompt: 'Which Rotary clubs in District 3000 do not sponsor any Rotaract club?',
@@ -217,7 +217,7 @@ const MCP_TOOLS = [
         exampleArgs: { type: 'clubs', limit: 5 },
         examplePrompt: 'What are the top 5 largest Rotaract clubs in the world by reported membership?',
         params: [
-            { name: 'type', type: 'string', required: false, desc: 'Focus: "clubs" (global club leaderboards), "summary" (macro totals), "country" (country rankings), "district" (all 599 districts), "interact" (Interact stats), "new_clubs" (charter trends), or "all"' },
+            { name: 'type', type: 'string', required: false, desc: 'Focus: "clubs" (global club leaderboards), "summary" (overall totals), "country" (country rankings), "district" (all 599 districts), "interact" (Interact stats), "new_clubs" (charter trends), or "all"' },
             { name: 'base', type: 'string', required: false, desc: 'Filter worldwide clubs by base: "all" (default), "community", or "university"' },
             { name: 'district', type: 'string', required: false, desc: 'Filter by district number (e.g. "3000", "3233")' },
             { name: 'country', type: 'string', required: false, desc: 'Filter country name (e.g. "India", "United States", "Sri Lanka")' },
@@ -471,7 +471,7 @@ export default function DocsClient() {
                     }}
                 >
                     <span>🤖 Model Context Protocol (MCP) Server</span>
-                    <span style={{ fontSize: '11px', background: '#ecfdf5', color: '#059669', padding: '2px 8px', borderRadius: '10px', fontWeight: 600 }}>14 AI Tools</span>
+                    <span style={{ fontSize: '11px', background: '#ecfdf5', color: '#059669', padding: '2px 8px', borderRadius: '10px', fontWeight: 600 }}>15 AI Tools</span>
                 </button>
             </div>
 
@@ -628,7 +628,7 @@ export default function DocsClient() {
                         <div style={{ fontSize: '12.5px', color: '#64748b', lineHeight: '1.5' }}>
                             {activeClientTab === 'cursor' && 'Zero installation: In Cursor, navigate to Settings > Features > MCP > Add New MCP Server. Select Type: SSE and set Server URL to https://insights.rsamdio.org/sse.'}
                             {activeClientTab === 'claude' && 'Zero installation: Add this block to claude_desktop_config.json in your Claude Application Support directory. It uses npx mcp-remote to connect to the live cloud server.'}
-                            {activeClientTab === 'antigravity' && 'Zero installation: Add to your mcp_config.json file in ~/.gemini/config/ to enable all 14 tools and 8 resources in Antigravity.'}
+                            {activeClientTab === 'antigravity' && `Zero installation: Add to your mcp_config.json file in ~/.gemini/config/ to enable all ${MCP_TOOLS.length} tools and 9 resources in Antigravity.`}
                             {activeClientTab === 'http' && 'Send standard JSON-RPC 2.0 POST requests directly to https://insights.rsamdio.org/api/mcp. Unauthenticated, CORS-enabled, and instant.'}
                             {activeClientTab === 'stdio' && 'For developers working locally within the cloned repository. Replace <ABSOLUTE_PATH_TO_REPO> with your local path to run via StdioServerTransport.'}
                         </div>
@@ -648,7 +648,7 @@ export default function DocsClient() {
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
                             <div>
                                 <h3 style={{ margin: 0, fontSize: '18px', color: '#1e293b' }}>Live MCP Tool Playground</h3>
-                                <div style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>Test any of the 14 MCP tools live in your browser against the API endpoint.</div>
+                                <div style={{ fontSize: '13px', color: '#64748b', marginTop: '2px' }}>Test any of the 15 MCP tools live in your browser against the API endpoint.</div>
                             </div>
                             <button
                                 onClick={handleRunTool}
@@ -774,7 +774,7 @@ export default function DocsClient() {
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
                         <div>
                             <h3 style={{ margin: '8px 0 4px 0', fontSize: '20px', color: '#1e293b' }}>
-                                Available AI Tools Directory (14 Tools)
+                                Available AI Tools Directory ({MCP_TOOLS.length} Tools)
                             </h3>
                             <p style={{ margin: 0, color: '#64748b', fontSize: '14px' }}>
                                 Your AI model can invoke any of the following tools automatically based on the user's conversational intent.
@@ -861,7 +861,7 @@ export default function DocsClient() {
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
                         <div>
                             <h3 style={{ margin: '8px 0 4px 0', fontSize: '20px', color: '#1e293b' }}>
-                                Available MCP Resources (8 Data URIs)
+                                Available MCP Resources (9 Data Sources)
                             </h3>
                             <p style={{ margin: 0, color: '#64748b', fontSize: '14px' }}>
                                 AI clients can directly attach or inspect these live contextual resources via MCP URI without invoking tools.
@@ -870,15 +870,15 @@ export default function DocsClient() {
 
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '16px' }}>
                             {[
-                                { uri: 'rotaract://summary', name: 'South Asia Executive Summary', desc: 'Executive summary metrics and macro KPIs across Zones 4, 5, 6, and 7' },
-                                { uri: 'rotaract://leaderboards', name: 'South Asia Top Rankings & Leaderboards', desc: 'Master leaderboards for largest clubs, fastest growers vs July 1, top TRF donors, highest arrears, and top districts' },
-                                { uri: 'rotaract://new-clubs', name: 'Newly Chartered Clubs Roster', desc: 'Roster of newly chartered clubs in South Asia with charter dates and sponsor clubs' },
+                                { uri: 'rotaract://summary', name: 'South Asia Overview', desc: 'Overview metrics across Zones 4, 5, 6, and 7' },
+                                { uri: 'rotaract://leaderboards', name: 'South Asia Top Rankings & Leaderboards', desc: 'Leaderboards for largest clubs, fastest growers since July 1, top TRF donors, highest arrears, and top districts' },
+                                { uri: 'rotaract://new-clubs', name: 'Newly Chartered Clubs', desc: 'Newly chartered clubs in South Asia with charter dates and sponsor clubs' },
                                 { uri: 'rotaract://interact', name: 'Interact Analytics & Rotaract Sponsorships', desc: 'Overview of Interact clubs and clubs sponsored by Rotaract clubs in South Asia' },
                                 { uri: 'rotaract://worldwide', name: 'Worldwide Statistics & Country Standings', desc: 'Global statistics, country growth leaderboards, and district rankings across the world' },
-                                { uri: 'rotaract://zones', name: 'All 4 RI Zones Roster', desc: 'Macro demographics and district lists for Zones 4, 5, 6, and 7' },
-                                { uri: 'rotaract://districts', name: 'Districts Summary', desc: 'Complete roster of districts across South Asia with key performance indicators and leadership contacts' },
-                                { uri: 'rotaract://dual-risk', name: 'High Risk Dual Non-Compliance Roster', desc: 'Roster of Rotaract clubs having both unpaid financial arrears and missing officer reports' },
-                                { uri: 'rotaract://baseline-outcomes', name: 'July Baseline Terminated Roster', desc: 'First page of full-roster July leavers (Arrears, Missing Officers, Both, Other)' }
+                                { uri: 'rotaract://zones', name: 'The Four South Asia Zones', desc: 'Zone metrics and district lists for Zones 4, 5, 6, and 7' },
+                                { uri: 'rotaract://districts', name: 'Districts Summary', desc: 'Districts across South Asia with key metrics and leadership contacts' },
+                                { uri: 'rotaract://dual-risk', name: 'Clubs with Unpaid Dues and Missing Officer Reports', desc: 'Rotaract clubs with both unpaid dues and missing officer reports' },
+                                { uri: 'rotaract://baseline-outcomes', name: 'Terminated Clubs Since July 1', desc: 'First page of clubs terminated since July 1 (Arrears, Missing Officers, Both, Other)' }
                             ].map(res => (
                                 <div
                                     key={res.uri}
@@ -920,7 +920,7 @@ export default function DocsClient() {
                                 { name: 'club_rankings_dossier', label: 'Club Rankings & Leaderboards Briefing', args: 'district (optional), zone (optional)', desc: 'Generates an executive briefing comparing top clubs, largest clubs, and TRF giving leaders.' },
                                 { name: 'audit_district_compliance', label: 'District Compliance Audit', args: 'district (e.g. "3000")', desc: 'Deep automated audit of club arrears, termination dues risk, and officer reporting status.' },
                                 { name: 'sponsorship_opportunity_report', label: 'Sponsorship Opportunity Report', args: 'district (e.g. "3000")', desc: 'Identifies Rotary clubs without Rotaract or Interact sponsorship and produces extension targets.' },
-                                { name: 'zone_performance_comparison', label: 'Zone Performance Comparison', args: 'zone (e.g. "5")', desc: 'Macro performance analysis comparing club growth, university vs community split, and TRF giving.' }
+                                { name: 'zone_performance_comparison', label: 'Zone Performance Comparison', args: 'zone (e.g. "5")', desc: 'Zone comparison of club growth, university vs community split, and TRF giving.' }
                             ].map(p => (
                                 <div
                                     key={p.name}

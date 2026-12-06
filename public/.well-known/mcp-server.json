@@ -12,7 +12,7 @@
     "2026-07-28"
   ],
   "name": "Rotaract Insights",
-  "description": "Open analytics API for Rotaract and Rotary across South Asia (RI Zones 4, 5, 6, and 7). Covers Rotary districts, Rotaract clubs, membership growth vs July 1, live financial compliance, full-roster July terminations (including Cohort Other), TRF giving, Interact statistics, and worldwide rankings.",
+  "description": "Open analytics for Rotaract and Rotary across South Asia (RI Zones 4, 5, 6, and 7). Covers Rotary districts, Rotaract clubs, membership growth since July 1, financial compliance, clubs terminated since July 1, The Rotary Foundation giving, Interact statistics, and worldwide rankings.",
   "tools": 15,
   "resources": 9,
   "prompts": 4,

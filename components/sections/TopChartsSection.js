@@ -7,9 +7,9 @@ import { scrollElementBelowChrome } from '@/lib/stickyChrome';
 const CHART_CATEGORIES = [
     { id: 'growth', label: 'Growth' },
     { id: 'interact', label: 'Interact' },
-    { id: 'integration', label: 'Integration' },
+    { id: 'integration', label: 'Sponsorship' },
     { id: 'trf', label: 'TRF' },
-    { id: 'compliance', label: 'Compliance' },
+    { id: 'compliance', label: 'Dues & Officers' },
 ];
 const PRIMARY_DEPTHS = [5, 10, 20];
 const ADVANCED_DEPTHS = [50, 100];
@@ -397,7 +397,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
         }));
     }, [distStats]);
 
-    // 13. Most Missed Opportunities (Absolute number of Rotary w/o Sponsor)
+    // 13. Most Rotary Clubs without Rotaract (Absolute number of Rotary w/o Sponsor)
     const topMissedOpportunities = useMemo(() => {
         const list = [...distStats]
             .sort((a, b) => b.rotaryWithoutSponsor - a.rotaryWithoutSponsor);
@@ -436,7 +436,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
         }));
     }, [distStats]);
 
-    // 14b. Most Clubs Subject to Termination (Absolute)
+    // 14b. Most Clubs at Risk of Termination (Absolute)
     const topDistAtRiskAbs = useMemo(() => {
         const list = [...distStats]
             .filter(s => s.atRisk > 0)
@@ -475,7 +475,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
         }));
     }, [distStats]);
 
-    // 15c. Most Unreported Officers (Absolute)
+    // 15c. Most Clubs Missing Officer Reports (Absolute)
     const topDistMissingOfficersAbs = useMemo(() => {
         const list = [...distStats]
             .filter(s => s.noOfficers > 0)
@@ -615,7 +615,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
         [distStats]
     );
 
-    // Interact Ecosystem Leaderboards
+    // Interact Clubs and Sponsors Leaderboards
     const topDistInteractClubs = useMemo(() => {
         const list = [...distStats]
             .filter(s => (s.totalInteractClubs || 0) > 0)
@@ -906,7 +906,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                 />
                 <Leaderboard
                     title="Club Member Growth (%)"
-                    description="Clubs ranked by membership % change vs July 1 (requires July members)."
+                    description="Clubs ranked by membership % change vs July 1 (includes only clubs with members on July 1)."
                     data={topClubMemberGrowthPct}
                     maxItems={limit}
                     badge={`Top ${Math.min(limit, topClubMemberGrowthPct.length)}`}
@@ -936,10 +936,10 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
             </div>
             )}
 
-            {/* 2. Interact Ecosystem */}
+            {/* 2. Interact Clubs and Sponsors */}
             {category === 'interact' && (
             <div>
-            <h3 style={{ fontSize: '18px', color: 'var(--text-main)', marginBottom: '15px' }}>Interact Ecosystem</h3>
+            <h3 style={{ fontSize: '18px', color: 'var(--text-main)', marginBottom: '15px' }}>Interact Clubs and Sponsors</h3>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px', marginBottom: '40px' }}>
                 <Leaderboard
                     title="Most Interact Clubs"
@@ -984,7 +984,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topDistRotaractSponsorInteractPct.length)}`}
                 />
                 <Leaderboard
-                    title="Highest % Rotary w/o Interact"
+                    title="Highest % Rotary without Interact"
                     description="Districts with the highest percentage of Rotary clubs without an Interact Club."
                     data={topDistRotaryNoInteractPct}
                     isNegative={true}
@@ -992,7 +992,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topDistRotaryNoInteractPct.length)}`}
                 />
                 <Leaderboard
-                    title="Most Rotary w/o Interact"
+                    title="Most Rotary without Interact"
                     description="Districts with the highest number of Rotary clubs without an Interact Club."
                     data={topDistRotaryNoInteract}
                     isNegative={true}
@@ -1003,20 +1003,20 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
             </div>
             )}
 
-            {/* 3. Rotary-Rotaract Integration */}
+            {/* 3. Rotary Sponsorship of Rotaract */}
             {category === 'integration' && (
             <div>
-            <h3 style={{ fontSize: '18px', color: 'var(--text-main)', marginBottom: '15px' }}>Rotary-Rotaract Integration</h3>
+            <h3 style={{ fontSize: '18px', color: 'var(--text-main)', marginBottom: '15px' }}>Rotary Sponsorship of Rotaract</h3>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px', marginBottom: '40px' }}>
                 <Leaderboard
-                    title="Highest Rotary Penetration (%)"
+                    title="Highest Share Sponsoring Rotaract (%)"
                     description="Districts with the highest percentage of Rotary clubs that sponsor a Rotaract club."
                     data={topRotaryPenetration}
                     maxItems={limit}
                     badge={`Top ${Math.min(limit, topRotaryPenetration.length)}`}
                 />
                 <Leaderboard
-                    title="Highest % Missed Opportunities"
+                    title="Highest % Rotary without Rotaract"
                     description="Districts with the highest percentage of Rotary clubs without a Sponsored Rotaract Club."
                     data={topMissedPct}
                     isNegative={true}
@@ -1024,7 +1024,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topMissedPct.length)}`}
                 />
                 <Leaderboard
-                    title="Most Missed Opportunities"
+                    title="Most Rotary Clubs without Rotaract"
                     description="Districts with the highest total number of Rotary clubs without a Sponsored Rotaract Club."
                     data={topMissedOpportunities}
                     isNegative={true}
@@ -1041,14 +1041,14 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
             <h3 style={{ fontSize: '18px', color: 'var(--text-main)', marginBottom: '15px' }}>The Rotary Foundation</h3>
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '20px', marginBottom: '40px' }}>
                 <Leaderboard
-                    title="Highest TRF Contributions (Districts)"
+                    title="Highest Foundation Giving (Districts)"
                     description="Districts whose clubs have made the largest combined TRF contributions in USD."
                     data={topDistTRF}
                     maxItems={limit}
                     badge={`Top ${Math.min(limit, topDistTRF.length)}`}
                 />
                 <Leaderboard
-                    title="Highest TRF Contributions (Clubs)"
+                    title="Highest Foundation Giving (Clubs)"
                     description="Clubs that have made the largest total TRF contributions in USD."
                     data={topTRFClubs}
                     maxItems={limit}
@@ -1082,7 +1082,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topReportedOfficersAbs.length)}`}
                 />
                 <Leaderboard
-                    title="Most Unreported Officers"
+                    title="Most Clubs Missing Officer Reports"
                     description="Districts with the highest number of clubs missing officer data."
                     data={topDistMissingOfficersAbs}
                     isNegative={true}
@@ -1098,7 +1098,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topDistArrearsClubsAbs.length)}`}
                 />
                 <Leaderboard
-                    title="Highest Outstanding Dues (Districts)*"
+                    title="Highest Unpaid Dues (Districts)*"
                     description="Districts with the largest combined outstanding balances in INR."
                     data={topDistOutstanding}
                     isNegative={true}
@@ -1106,7 +1106,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topDistOutstanding.length)}`}
                 />
                 <Leaderboard
-                    title="Most Clubs Subject to Termination"
+                    title="Most Clubs at Risk of Termination"
                     description="Districts with the highest number of clubs at risk of termination."
                     data={topDistAtRiskAbs}
                     isNegative={true}
@@ -1122,7 +1122,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topDistSuspendedInteract.length)}`}
                 />
                 <Leaderboard
-                    title="Highest Outstanding Dues (Clubs)*"
+                    title="Highest Unpaid Dues (Clubs)*"
                     description="Individual clubs with the largest outstanding balances in INR."
                     data={topArrearsClubs}
                     isNegative={true}
@@ -1150,7 +1150,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topReportedOfficers.length)}`}
                 />
                 <Leaderboard
-                    title="Highest % Unreported Officers"
+                    title="Highest % Missing Officer Reports"
                     description="Districts with the highest percentage of clubs missing officer data."
                     data={topDistMissing}
                     isNegative={true}
@@ -1166,8 +1166,8 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     badge={`Top ${Math.min(limit, topDistArrearsPct.length)}`}
                 />
                 <Leaderboard
-                    title="Highest % Subject to Termination"
-                    description="Districts with the highest percentage of clubs with Outstanding Dues of ₹7,200 ($75) or more."
+                    title="Highest % at Risk of Termination"
+                    description="Districts with the highest percentage of clubs with unpaid dues of US$75 or more."
                     data={topDistAtRisk}
                     isNegative={true}
                     maxItems={limit}
