@@ -137,7 +137,7 @@ const RESOURCES = [
     { uri: 'rotaract://worldwide', name: 'Worldwide standings', desc: 'Global stats, country growth, district rankings' },
     { uri: 'rotaract://zones', name: 'The four South Asia zones', desc: 'Zone metrics and district lists' },
     { uri: 'rotaract://districts', name: 'Districts summary', desc: 'Districts with metrics and leadership contacts' },
-    { uri: 'rotaract://dual-risk', name: 'Both issues open', desc: 'Unpaid dues and missing officer reports' },
+    { uri: 'rotaract://dual-risk', name: 'Unpaid dues and missing officer reports', desc: 'Clubs that currently have both issues open' },
     { uri: 'rotaract://baseline-outcomes', name: 'Terminated since July 1', desc: 'Clubs no longer active since July 1' },
 ];
 

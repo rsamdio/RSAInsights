@@ -23,7 +23,7 @@ Write for general Rotaract and Rotary users, not internal analysts.
 - Prefer **without** over **w/o**.
 - Prefer **Rotary sponsorship of Rotaract** over "integration" / "penetration".
 - Prefer **Interact clubs and sponsors** over "Interact Ecosystem".
-- Prefer **Issue on July 1** over "Cohort"; display values: Unpaid dues / Missing officer reports / Both issues / Neither issue recorded.
+- Prefer **Issue on July 1** over "Cohort"; display values: `Unpaid dues` / `Missing officer reports` / `Unpaid dues and missing officer reports` / `Neither unpaid dues nor missing officer report on July 1`. Never say "Both issues" or bare "Neither issue recorded".
 - Avoid "dossier", "cohort", "non-compliance", and "deep-dive" in UI copy.
 
 ## Terminology & Column Standards
@@ -37,9 +37,9 @@ Write for general Rotaract and Rotary users, not internal analysts.
   - `"Unpaid Dues (₹)*"` and MetricCard `"Unpaid Dues*"` must carry an asterisk (`*`) to denote whole-number integer conversion and rounding at the club level, annotated with the footer disclaimer.
   - Compliance comparison cards (`"Clubs in Arrears"`, `"Clubs Missing Officer Reports"`): show `N clubs (X%)` plus since-July 1 breakdown with green `resolved` (still-active clubs that cleared the issue) and red `terminated` (no longer active for any reason). Termination is never treated as resolution.
 - **Club Drilldown & Directory Table Columns:**
-  - Drilldown tables listing individual Rotaract clubs must include a `"Sponsor Clubs"` column displaying the sponsoring Rotary or Rotaract club names and exporting cleanly to CSV.
+  - Drilldown tables listing individual **active** Rotaract clubs must include a `"Sponsor Clubs"` column displaying the sponsoring Rotary or Rotaract club names and exporting cleanly to CSV.
   - `"Clubs in Arrears"` table must include `"Affected Members"` displaying billable member count recorded for each club in arrears.
-  - `"Terminated Clubs"` tab: Clubs terminated since July 1 (any reason). Deduped by club id with Issue on July 1: `Unpaid dues`, `Missing officer reports`, `Both issues`, or `Neither issue recorded`. Shows Members on July 1 when available. Termination is never treated as resolution. No club profile Action link (club is no longer active).
+  - `"Terminated Clubs"` tab: Clubs terminated since July 1 (any reason). Deduped by club id with columns including `Club ID`, Issue on July 1 (`Unpaid dues`, `Missing officer reports`, `Unpaid dues and missing officer reports`, or `Neither unpaid dues nor missing officer report on July 1`), and Members on July 1 when available. Do **not** include `"Sponsor Clubs"` (July source files and current master do not retain sponsor mapping for terminated clubs). Termination is never treated as resolution. Show Club ID as text; no club profile Action link (club is no longer active).
   - Club Directory: include Members on July 1, Member Change vs July 1, and Member Change (%) vs July 1.
   - Club profile Reported Members MetricCard: show growth abs/% vs July 1.
   - Top Charts / ClubLeaderboards: Fastest Growing Clubs (membership % vs July 1; includes only clubs that had members on July 1).

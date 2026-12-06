@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "rotaract-insights",
+  "name": "app-6ab5fc441f8c81919b26dbd012f277f7",
   "version": "1.1.0",
   "description": "Explore Rotaract clubs and districts across South Asia. Compare membership with July 1, check unpaid dues and officer reports, and see Foundation giving and Interact sponsorship.",
   "author": {
@@ -44,18 +44,14 @@
         "defaultPrompt": [
           "How is Rotaract doing across South Asia since July 1?",
           "Which districts have the highest membership in Zone 5?",
-          "Which Rotaract clubs in Zone 5 are no longer active since July 1?",
-          "Which Rotaract clubs have contributed to The Rotary Foundation?"
+          "Which Rotaract clubs in Zone 5 are no longer active since July 1?"
         ],
         "brandColor": "#D91B5C",
         "brandColorDark": "#E83A78",
         "composerIcon": "./assets/icon.png",
         "composerIconDark": "./assets/icon-dark.png",
         "logo": "./assets/logo.png",
-        "logoDark": "./assets/logo-dark.png",
-        "screenshots": [
-          "./assets/screenshot.png"
-        ]
+        "logoDark": "./assets/logo-dark.png"
       },
       "onboardingSkill": "./skills/south-asia-overview/SKILL.md",
       "review": {

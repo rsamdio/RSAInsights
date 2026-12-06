@@ -7,7 +7,8 @@ Ship package **1.1.0**. This version was prepared in-repo earlier but not upload
 | Item | Value |
 |---|---|
 | ZIP | `rotaract-insights.zip` (repo root; also `public/rotaract-insights.zip` and `openai-skills/rotaract-insights-plugin-bundle.zip`) |
-| Package name | `rotaract-insights` |
+| Package `name` in plugin.json | `app-6ab5fc441f8c81919b26dbd012f277f7` (must match existing OpenAI plugin id) |
+| Display name | Rotaract Insights |
 | Version | `1.1.0` |
 | MCP endpoint | `https://insights.rsamdio.org/api/mcp` |
 | Docs | `https://insights.rsamdio.org/docs` |
@@ -15,6 +16,8 @@ Ship package **1.1.0**. This version was prepared in-repo earlier but not upload
 | Live listing | https://chatgpt.com/plugins/plugin_asdk_app_6ad0c19aaa448191806eefd29e8edec7 |
 
 ZIP root must contain: `plugin.json`, `mcp.json`, `assets/`, `skills/` (do not nest another folder).
+
+Do **not** include `interface.screenshots` in `plugin.json` (OpenAI rejects it for non-UI MCP plugins). Keep at most **3** `defaultPrompt` strings. Assets in the ZIP should be icons only (`icon`, `icon-dark`, `logo`, `logo-dark`).
 
 ## Before you upload
 
