@@ -9,7 +9,7 @@ export const metadata = {
 };
 
 export default function PrivacyPolicyPage() {
-    const lastUpdated = 'October 2026';
+    const lastUpdated = 'December 2026';
 
     return (
         <div style={{ maxWidth: '960px', margin: '0 auto', padding: '20px 0 60px 0' }}>
@@ -65,7 +65,7 @@ export default function PrivacyPolicyPage() {
                     </p>
                     <ul style={{ margin: '0 0 14px 0', paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li>
-                            <strong>AI Assistant Connectors & MCP Servers (ChatGPT & Claude):</strong> Zero end-user personal data is collected. The MCP server accepts strictly analytical filter parameters (such as district numbers, club names, zone identifiers, or country names) necessary to fulfill your informational query. We do not require, request, or collect user account details, email addresses, names, or passwords.
+                            <strong>AI Assistant Connectors & MCP Servers (ChatGPT & Claude):</strong> We do not require, request, or collect end-user account details, email addresses, names, or passwords. The MCP server accepts analytical filter parameters (such as district numbers, club names, zone identifiers, or country names) needed to fulfill the query. When server observability is enabled, those filter parameters may also appear in short-lived operational telemetry (see Sections 4 and 5).
                         </li>
                         <li>
                             <strong>Prohibition of Restricted Data:</strong> We do not collect, solicit, or process any Restricted Data as defined by platform safety policies, including:
@@ -95,7 +95,7 @@ export default function PrivacyPolicyPage() {
                     </p>
                     <ul style={{ margin: '0 0 14px 0', paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li><strong>Fulfilling User Queries:</strong> Executing read-only analytical computations, searches, and leaderboard rankings requested interactively by the user.</li>
-                        <li><strong>Platform Maintenance & Security:</strong> Monitoring service availability, preventing denial-of-service (DDoS) attacks, enforcing rate limits, and debugging server errors.</li>
+                        <li><strong>Platform Maintenance & Security:</strong> Monitoring service availability, mitigating denial-of-service (DDoS) risk at the edge or hosting platform, debugging server errors, and reviewing operational telemetry for reliability.</li>
                         <li><strong>Aggregate Reporting:</strong> Gauging aggregate community interest across regional zones and districts to optimize server caching and dataset updates.</li>
                     </ul>
                     <p style={{ margin: 0, fontSize: '13.5px', lineHeight: '1.6', color: 'var(--text-muted)', background: 'var(--bg-gradient, #f8f9fa)', padding: '14px', borderRadius: '8px', borderLeft: '4px solid var(--primary, #0f4c81)' }}>
@@ -114,6 +114,7 @@ export default function PrivacyPolicyPage() {
                     <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li><strong>Cloudflare:</strong> Edge network proxy providing SSL/TLS termination, DDoS mitigation, and content delivery caching.</li>
                         <li><strong>Netlify:</strong> Cloud hosting infrastructure that hosts the Next.js application runtime and API serverless functions.</li>
+                        <li><strong>Axiom:</strong> Optional server-side observability. When configured, structured operational events from REST and MCP handlers (tool or route name, filter/query arguments, status codes, latency, client IP, user-agent, and session identifiers) are sent to Axiom for diagnostics. Chat transcripts and AI-platform account profiles are not sent to Axiom.</li>
                         <li><strong>OpenAI Platform:</strong> When you invoke the Rotaract Insights plugin via ChatGPT, communication between OpenAI and our MCP server is direct and governed by OpenAI's terms and privacy policies. No external third parties receive your queries.</li>
                         <li><strong>Anthropic Claude Platform:</strong> When you connect Rotaract Insights to Claude via the Model Context Protocol (Claude Connectors Directory, Claude Desktop, or Claude for Work), communication between Anthropic and our MCP server is direct, encrypted in transit via TLS, and governed by Anthropic's terms and data privacy standards. We do not receive Claude user account profiles or session credentials.</li>
                         <li><strong>Google Analytics:</strong> Provides aggregate, anonymized website traffic statistics for the browser interface (subject to Google's standard privacy safeguards with IP anonymization enabled).</li>
@@ -130,7 +131,7 @@ export default function PrivacyPolicyPage() {
                     </p>
                     <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li>
-                            <strong>AI Connectors & MCP Query Data (Zero Retention):</strong> Query parameters sent to the MCP server from ChatGPT, Claude, or standalone MCP clients are processed entirely in-memory and discarded immediately upon generation of the response. We do not persist, log, or store chat messages, prompt texts, or query histories to any database or permanent storage.
+                            <strong>AI Connectors & MCP Operational Telemetry (14-30 Days):</strong> RSAMDIO does not store ChatGPT or Claude chat transcripts, prompt text as conversation history, or end-user account profiles. When Axiom telemetry is enabled, operational MCP and API events (including tool names, filter or query arguments, status, latency, client IP, user-agent, and session identifiers) are retained for diagnostic and security review for a maximum rolling window of 14 to 30 days, after which they are purged or aged out with the logging platform.
                         </li>
                         <li>
                             <strong>Server Operational Access Logs (14-30 Days):</strong> Standard HTTP access logs (containing anonymized IP addresses, endpoint paths, response codes, and timestamps) are kept in secure, access-controlled infrastructure for diagnostic and security auditing for a maximum rolling window of 14 to 30 days, after which they are automatically purged.
