@@ -315,22 +315,20 @@ export default async function DistrictPage({ params }) {
             <h2 className="section-title" style={{ marginTop: 0 }}>Executive Summary - District {districtId}</h2>
             
             {distLeadership && (
-                <div className="card" style={{ marginBottom: '30px', display: 'flex', flexDirection: 'column', gap: '20px', background: 'linear-gradient(to bottom right, #e8f0fe, #fff)', borderLeft: '4px solid var(--primary)' }}>
-                    <div style={{ textAlign: 'center', paddingBottom: '15px', borderBottom: '1px solid #d2e3fc' }}>
-                        <span style={{ fontSize: '13px', textTransform: 'uppercase', color: 'var(--text-muted)', letterSpacing: '0.5px', fontWeight: 600 }}>District Governor (DG)</span>
-                        <div style={{ fontSize: '22px', fontWeight: 800, color: 'var(--text-main)', marginTop: '5px' }}>{distLeadership['DG'] || 'Unknown'}</div>
+                <section className="metrics-grid three-cols leadership-grid" aria-label="District leadership">
+                    <div className="card leadership-role">
+                        <h3>District Governor (DG)</h3>
+                        <div className="leadership-name">{distLeadership['DG'] || 'Unknown'}</div>
                     </div>
-                    <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', textAlign: 'center' }}>
-                        <div>
-                            <span style={{ fontSize: '12px', textTransform: 'uppercase', color: 'var(--text-muted)', letterSpacing: '0.5px', fontWeight: 600 }}>District Rotaract Representative (DRR)</span>
-                            <div style={{ fontSize: '18px', fontWeight: 700, color: 'var(--text-main)', marginTop: '5px' }}>{distLeadership['DRR'] || 'Unknown'}</div>
-                        </div>
-                        <div>
-                            <span style={{ fontSize: '12px', textTransform: 'uppercase', color: 'var(--text-muted)', letterSpacing: '0.5px', fontWeight: 600 }}>District Rotaract Committee Chair (DRC)</span>
-                            <div style={{ fontSize: '18px', fontWeight: 700, color: 'var(--text-main)', marginTop: '5px' }}>{distLeadership['DRC'] || 'Unknown'}</div>
-                        </div>
+                    <div className="card leadership-role">
+                        <h3>District Rotaract Representative (DRR)</h3>
+                        <div className="leadership-name">{distLeadership['DRR'] || 'Unknown'}</div>
                     </div>
-                </div>
+                    <div className="card leadership-role">
+                        <h3>District Rotaract Committee Chair (DRC)</h3>
+                        <div className="leadership-name">{distLeadership['DRC'] || 'Unknown'}</div>
+                    </div>
+                </section>
             )}
             
             <section className="metrics-grid three-cols" style={{ marginBottom: '20px' }}>

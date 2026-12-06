@@ -1,7 +1,22 @@
 'use client';
 import { useRouter, useSearchParams, useParams, usePathname } from 'next/navigation';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import Select from 'react-select';
+
+const PANEL_ID = 'filters';
+
+function FilterIcon() {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+                d="M4 6h16M7 12h10M10 18h4"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+            />
+        </svg>
+    );
+}
 
 export default function HeaderFilters() {
     const router = useRouter();
@@ -9,7 +24,8 @@ export default function HeaderFilters() {
     const pathParams = useParams();
     const pathname = usePathname();
     const [options, setOptions] = useState({ zones: [], districts: [], districtToZone: {} });
-    const [mounted, setMounted] = useState(false);
+    const [panelOpen, setPanelOpen] = useState(false);
+    const wrapRef = useRef(null);
     
     const initialZone = searchParams.get('zone');
     const initialDistrict = searchParams.get('district');
@@ -33,9 +49,44 @@ export default function HeaderFilters() {
     }, [searchParams, pathname]);
 
     useEffect(() => {
-        setMounted(true);
         fetch('/api/filters').then(r => r.json()).then(data => setOptions(data)).catch(() => {});
     }, []);
+
+    useEffect(() => {
+        const onPeer = (event) => {
+            if (event.detail?.id && event.detail.id !== PANEL_ID) {
+                setPanelOpen(false);
+            }
+        };
+        window.addEventListener('header-popover-open', onPeer);
+        return () => window.removeEventListener('header-popover-open', onPeer);
+    }, []);
+
+    useEffect(() => {
+        if (!panelOpen) return undefined;
+        window.dispatchEvent(new CustomEvent('header-popover-open', { detail: { id: PANEL_ID } }));
+        return undefined;
+    }, [panelOpen]);
+
+    useEffect(() => {
+        const onDocClick = (event) => {
+            if (wrapRef.current?.contains(event.target)) return;
+            // Ignore portaled react-select menus (rendered on document.body)
+            if (event.target.closest?.('.header-filter__menu, .header-filter__menu-portal')) return;
+            setPanelOpen(false);
+        };
+        const onKeyDown = (event) => {
+            if (event.key === 'Escape' && panelOpen) {
+                setPanelOpen(false);
+            }
+        };
+        document.addEventListener('mousedown', onDocClick);
+        document.addEventListener('keydown', onKeyDown);
+        return () => {
+            document.removeEventListener('mousedown', onDocClick);
+            document.removeEventListener('keydown', onKeyDown);
+        };
+    }, [panelOpen]);
 
     const isZoneRoute = !!pathParams?.zoneId;
     const isDistrictRoute = !!pathParams?.districtId;
@@ -177,6 +228,10 @@ export default function HeaderFilters() {
             fontSize: '14px',
             zIndex: 1001
         }),
+        menuPortal: (provided) => ({
+            ...provided,
+            zIndex: 1300
+        }),
         multiValue: (provided) => ({
             ...provided,
             backgroundColor: 'var(--primary-light)',
@@ -198,8 +253,10 @@ export default function HeaderFilters() {
         })
     };
 
-    if (!mounted || isClubRoute || isWorldwideRoute) return null;
-    
+    // Hide on club/worldwide routes only. Do not gate on a post-hydration
+    // `mounted` flag: that deferred the filter icon until after useEffect.
+    if (isClubRoute || isWorldwideRoute) return null;
+
     const pathZoneId = pathParams?.zoneId ? (pathParams.zoneId.startsWith('Zone') ? pathParams.zoneId : `Zone ${pathParams.zoneId}`) : null;
     const pathDistrictId = pathParams?.districtId;
     const effectiveZone = isZoneRoute ? pathZoneId : (isDistrictRoute && options.districtToZone ? options.districtToZone[pathDistrictId] : null);
@@ -212,28 +269,62 @@ export default function HeaderFilters() {
         ? options.districts.filter(d => activeZoneValues.has(d.zone))
         : options.districts;
 
+    const filterCount = displayZone.length + displayDistrict.length;
+
     return (
-        <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', justifyContent: 'center' }}>
-            <Select 
-                instanceId="zone-select"
-                isMulti
-                options={options.zones} 
-                value={displayZone}
-                onChange={(s) => handleFilterChange('zone', s)}
-                isClearable={true}
-                placeholder="All Zones" 
-                styles={customStyles}
-            />
-            <Select 
-                instanceId="district-select"
-                isMulti
-                options={availableDistricts} 
-                value={displayDistrict}
-                onChange={(s) => handleFilterChange('district', s)}
-                isClearable={true}
-                placeholder="All Districts" 
-                styles={customStyles}
-            />
+        <div className="header-filters header-popover" ref={wrapRef}>
+            <button
+                type="button"
+                className={`header-icon-btn${panelOpen ? ' is-active' : ''}`}
+                aria-label="Filter by zone and district"
+                aria-expanded={panelOpen}
+                aria-controls="header-filters-panel"
+                onClick={() => setPanelOpen((v) => !v)}
+            >
+                <FilterIcon />
+                {filterCount > 0 && (
+                    <span className="header-filter-badge" aria-label={`${filterCount} filters active`}>
+                        {filterCount}
+                    </span>
+                )}
+            </button>
+            {panelOpen && (
+                <div
+                    id="header-filters-panel"
+                    className="header-popover-panel"
+                    role="dialog"
+                    aria-label="Zone and district filters"
+                >
+                    <div className="header-filters-fields">
+                        <Select 
+                            instanceId="zone-select"
+                            classNamePrefix="header-filter"
+                            isMulti
+                            options={options.zones} 
+                            value={displayZone}
+                            onChange={(s) => handleFilterChange('zone', s)}
+                            isClearable={true}
+                            placeholder="All Zones" 
+                            styles={customStyles}
+                            menuPortalTarget={typeof document !== 'undefined' ? document.body : null}
+                            menuPosition="fixed"
+                        />
+                        <Select 
+                            instanceId="district-select"
+                            classNamePrefix="header-filter"
+                            isMulti
+                            options={availableDistricts} 
+                            value={displayDistrict}
+                            onChange={(s) => handleFilterChange('district', s)}
+                            isClearable={true}
+                            placeholder="All Districts" 
+                            styles={customStyles}
+                            menuPortalTarget={typeof document !== 'undefined' ? document.body : null}
+                            menuPosition="fixed"
+                        />
+                    </div>
+                </div>
+            )}
         </div>
     );
 }

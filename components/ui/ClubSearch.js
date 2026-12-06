@@ -3,6 +3,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 
+const PANEL_ID = 'search';
+
 function normalizeClubResult(club) {
     const id = String(club.id || club.clubId || club['Club ID'] || '').trim();
     const name = club.name || club.clubName || club['Club Name'] || club['Rotaract Club Name'] || 'Unknown Club';
@@ -10,27 +12,67 @@ function normalizeClubResult(club) {
     return { id, name, district };
 }
 
+function SearchIcon() {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" stroke="currentColor" strokeWidth="2" />
+            <path d="M20 20l-3.5-3.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+        </svg>
+    );
+}
+
 export default function ClubSearch() {
     const router = useRouter();
+    const [panelOpen, setPanelOpen] = useState(false);
     const [query, setQuery] = useState('');
     const [results, setResults] = useState([]);
-    const [open, setOpen] = useState(false);
+    const [resultsOpen, setResultsOpen] = useState(false);
     const [loading, setLoading] = useState(false);
     const [activeIndex, setActiveIndex] = useState(-1);
     const wrapRef = useRef(null);
+    const inputRef = useRef(null);
     const debounceRef = useRef(null);
     const abortRef = useRef(null);
 
     useEffect(() => {
+        const onPeer = (event) => {
+            if (event.detail?.id && event.detail.id !== PANEL_ID) {
+                setPanelOpen(false);
+            }
+        };
+        window.addEventListener('header-popover-open', onPeer);
+        return () => window.removeEventListener('header-popover-open', onPeer);
+    }, []);
+
+    useEffect(() => {
+        if (!panelOpen) return undefined;
+        window.dispatchEvent(new CustomEvent('header-popover-open', { detail: { id: PANEL_ID } }));
+        inputRef.current?.focus();
+        return undefined;
+    }, [panelOpen]);
+
+    useEffect(() => {
         const onDocClick = (event) => {
             if (!wrapRef.current?.contains(event.target)) {
-                setOpen(false);
+                setPanelOpen(false);
+                setResultsOpen(false);
+                setActiveIndex(-1);
+            }
+        };
+        const onKeyDown = (event) => {
+            if (event.key === 'Escape' && panelOpen) {
+                setPanelOpen(false);
+                setResultsOpen(false);
                 setActiveIndex(-1);
             }
         };
         document.addEventListener('mousedown', onDocClick);
-        return () => document.removeEventListener('mousedown', onDocClick);
-    }, []);
+        document.addEventListener('keydown', onKeyDown);
+        return () => {
+            document.removeEventListener('mousedown', onDocClick);
+            document.removeEventListener('keydown', onKeyDown);
+        };
+    }, [panelOpen]);
 
     useEffect(() => {
         const trimmed = query.trim();
@@ -40,7 +82,7 @@ export default function ClubSearch() {
         if (trimmed.length < 2) {
             setResults([]);
             setLoading(false);
-            setOpen(false);
+            setResultsOpen(false);
             setActiveIndex(-1);
             return undefined;
         }
@@ -60,12 +102,12 @@ export default function ClubSearch() {
                     : (Array.isArray(json.data) ? json.data : []);
                 const mapped = rows.map(normalizeClubResult).filter(c => c.id);
                 setResults(mapped);
-                setOpen(true);
+                setResultsOpen(true);
                 setActiveIndex(mapped.length > 0 ? 0 : -1);
             } catch (err) {
                 if (err.name === 'AbortError') return;
                 setResults([]);
-                setOpen(false);
+                setResultsOpen(false);
                 setActiveIndex(-1);
             } finally {
                 setLoading(false);
@@ -81,7 +123,8 @@ export default function ClubSearch() {
         if (!club?.id) return;
         setQuery('');
         setResults([]);
-        setOpen(false);
+        setResultsOpen(false);
+        setPanelOpen(false);
         setActiveIndex(-1);
         document.documentElement.setAttribute('data-loading', 'true');
         if (typeof window !== 'undefined' && window.triggerNavigationProgress) {
@@ -91,8 +134,11 @@ export default function ClubSearch() {
     };
 
     const onKeyDown = (event) => {
-        if (!open || results.length === 0) {
-            if (event.key === 'Escape') setOpen(false);
+        if (!resultsOpen || results.length === 0) {
+            if (event.key === 'Escape') {
+                setPanelOpen(false);
+                setResultsOpen(false);
+            }
             return;
         }
         if (event.key === 'ArrowDown') {
@@ -106,54 +152,75 @@ export default function ClubSearch() {
             const target = results[activeIndex] || results[0];
             goToClub(target);
         } else if (event.key === 'Escape') {
-            setOpen(false);
+            setPanelOpen(false);
+            setResultsOpen(false);
             setActiveIndex(-1);
         }
     };
 
     return (
-        <div className="club-search" ref={wrapRef}>
-            <label className="visually-hidden" htmlFor="header-club-search">Search clubs</label>
-            <input
-                id="header-club-search"
-                type="search"
-                className="club-search-input"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                onFocus={() => {
-                    if (results.length > 0) setOpen(true);
-                }}
-                onKeyDown={onKeyDown}
-                placeholder="Search club name or ID"
-                autoComplete="off"
-                aria-autocomplete="list"
-                aria-expanded={open}
-                aria-controls="header-club-search-results"
-            />
-            {open && (
-                <ul id="header-club-search-results" className="club-search-results" role="listbox">
-                    {loading && results.length === 0 && (
-                        <li className="club-search-empty">Searching...</li>
+        <div className="club-search header-popover" ref={wrapRef}>
+            <button
+                type="button"
+                className={`header-icon-btn${panelOpen ? ' is-active' : ''}`}
+                aria-label="Search clubs"
+                aria-expanded={panelOpen}
+                aria-controls="header-club-search-panel"
+                onClick={() => setPanelOpen((v) => !v)}
+            >
+                <SearchIcon />
+            </button>
+            {panelOpen && (
+                <div
+                    id="header-club-search-panel"
+                    className="header-popover-panel"
+                    role="dialog"
+                    aria-label="Search clubs"
+                >
+                    <label className="visually-hidden" htmlFor="header-club-search">Search clubs</label>
+                    <input
+                        id="header-club-search"
+                        ref={inputRef}
+                        type="search"
+                        className="club-search-input"
+                        value={query}
+                        onChange={(e) => setQuery(e.target.value)}
+                        onFocus={() => {
+                            if (results.length > 0) setResultsOpen(true);
+                        }}
+                        onKeyDown={onKeyDown}
+                        placeholder="Search club name or ID"
+                        autoComplete="off"
+                        aria-autocomplete="list"
+                        aria-expanded={resultsOpen}
+                        aria-controls="header-club-search-results"
+                    />
+                    {resultsOpen && (
+                        <ul id="header-club-search-results" className="club-search-results" role="listbox">
+                            {loading && results.length === 0 && (
+                                <li className="club-search-empty">Searching...</li>
+                            )}
+                            {!loading && results.length === 0 && (
+                                <li className="club-search-empty">No matching clubs</li>
+                            )}
+                            {results.map((club, idx) => (
+                                <li key={club.id} role="option" aria-selected={idx === activeIndex}>
+                                    <button
+                                        type="button"
+                                        className={`club-search-option${idx === activeIndex ? ' is-active' : ''}`}
+                                        onMouseEnter={() => setActiveIndex(idx)}
+                                        onClick={() => goToClub(club)}
+                                    >
+                                        <span className="club-search-option-name">{club.name}</span>
+                                        <span className="club-search-option-meta">
+                                            ID {club.id}{club.district ? ` · D-${club.district}` : ''}
+                                        </span>
+                                    </button>
+                                </li>
+                            ))}
+                        </ul>
                     )}
-                    {!loading && results.length === 0 && (
-                        <li className="club-search-empty">No matching clubs</li>
-                    )}
-                    {results.map((club, idx) => (
-                        <li key={club.id} role="option" aria-selected={idx === activeIndex}>
-                            <button
-                                type="button"
-                                className={`club-search-option${idx === activeIndex ? ' is-active' : ''}`}
-                                onMouseEnter={() => setActiveIndex(idx)}
-                                onClick={() => goToClub(club)}
-                            >
-                                <span className="club-search-option-name">{club.name}</span>
-                                <span className="club-search-option-meta">
-                                    ID {club.id}{club.district ? ` · D-${club.district}` : ''}
-                                </span>
-                            </button>
-                        </li>
-                    ))}
-                </ul>
+                </div>
             )}
         </div>
     );

@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Leaderboard from '../ui/Leaderboard';
+import { scrollElementBelowChrome } from '@/lib/stickyChrome';
 
 const CHART_CATEGORIES = [
     { id: 'growth', label: 'Growth' },
@@ -37,7 +38,7 @@ function buildDistrictGrowthBoard(distStats, getVal, { asPercent = false } = {})
 
 export default function TopChartsSection({ summary, arrearsData, allClubsData, trfData, complianceData }) {
     const [limit, setLimit] = useState(5);
-    const [category, setCategory] = useState('compliance');
+    const [category, setCategory] = useState('growth');
     const [showAdvancedDepth, setShowAdvancedDepth] = useState(false);
 
     useEffect(() => {
@@ -679,19 +680,21 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
         transition: 'all 0.15s ease'
     });
 
+    const selectCategory = (nextId) => {
+        setCategory(nextId);
+        // Instant scroll after layout: category swaps change section height, so
+        // smooth scrolling from mid-section often lands short of the start.
+        window.setTimeout(() => {
+            const anchor = document.getElementById('top-charts-anchor')
+                || document.getElementById('section-charts');
+            if (anchor) scrollElementBelowChrome(anchor, { behavior: 'auto', extra: 10 });
+        }, 40);
+    };
+
     return (
-        <div style={{ marginTop: '50px', marginBottom: '50px' }}>
+        <div className="top-charts-section">
             {/* Header with Title and Interactive Depth Selector */}
-            <div style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                flexWrap: 'wrap',
-                gap: '16px',
-                marginBottom: '16px',
-                paddingBottom: '16px',
-                borderBottom: '1px solid var(--border-color)'
-            }}>
+            <div id="top-charts-anchor" className="top-charts-section-header">
                 <h2 className="section-title" style={{ margin: 0, border: 'none', padding: 0 }}>
                     Top Charts
                 </h2>
@@ -749,7 +752,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                 </div>
             </div>
 
-            <div className="charts-category-tabs" role="tablist" aria-label="Top Charts categories">
+            <div className="charts-category-tabs charts-category-tabs--sticky" role="tablist" aria-label="Top Charts categories">
                 {CHART_CATEGORIES.map((item) => (
                     <button
                         key={item.id}
@@ -757,7 +760,7 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                         role="tab"
                         aria-selected={category === item.id}
                         className={`charts-category-tab${category === item.id ? ' is-active' : ''}`}
-                        onClick={() => setCategory(item.id)}
+                        onClick={() => selectCategory(item.id)}
                     >
                         {item.label}
                     </button>

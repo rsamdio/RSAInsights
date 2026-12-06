@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Leaderboard from '@/components/ui/Leaderboard';
+import { scrollElementBelowChrome } from '@/lib/stickyChrome';
 
 const WORLDWIDE_CATEGORIES = [
     { id: 'club', label: 'By Club' },
@@ -36,7 +37,7 @@ function buildSignedGrowthBoard(rows, getVal, getLabel, { asPercent = false } = 
 
 export default function WorldwideLeaderboardsSection({ summary = {} }) {
     const [limit, setLimit] = useState(10);
-    const [category, setCategory] = useState('club');
+    const [category, setCategory] = useState('district');
     const [showAdvancedDepth, setShowAdvancedDepth] = useState(false);
 
     useEffect(() => {
@@ -457,19 +458,19 @@ export default function WorldwideLeaderboardsSection({ summary = {} }) {
         transition: 'all 0.15s ease'
     });
 
+    const selectCategory = (nextId) => {
+        setCategory(nextId);
+        window.setTimeout(() => {
+            const anchor = document.getElementById('worldwide-charts-anchor')
+                || document.getElementById('section-worldwide-charts');
+            if (anchor) scrollElementBelowChrome(anchor, { behavior: 'auto', extra: 10 });
+        }, 40);
+    };
+
     return (
-        <section style={{ marginBottom: '50px' }}>
+        <section id="section-worldwide-charts" className="top-charts-section page-section-anchor">
             {/* Master Header with Universal Depth Selector */}
-            <div style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-                flexWrap: 'wrap',
-                gap: '16px',
-                marginBottom: '16px',
-                paddingBottom: '16px',
-                borderBottom: '1px solid var(--border-color)'
-            }}>
+            <div id="worldwide-charts-anchor" className="top-charts-section-header">
                 <h2 className="section-title" style={{ margin: 0, border: 'none', padding: 0 }}>
                     Worldwide Leaderboards
                 </h2>
@@ -527,7 +528,7 @@ export default function WorldwideLeaderboardsSection({ summary = {} }) {
                 </div>
             </div>
 
-            <div className="charts-category-tabs" role="tablist" aria-label="Worldwide leaderboard categories">
+            <div className="charts-category-tabs charts-category-tabs--sticky" role="tablist" aria-label="Worldwide leaderboard categories">
                 {WORLDWIDE_CATEGORIES.map((item) => (
                     <button
                         key={item.id}
@@ -535,7 +536,7 @@ export default function WorldwideLeaderboardsSection({ summary = {} }) {
                         role="tab"
                         aria-selected={category === item.id}
                         className={`charts-category-tab${category === item.id ? ' is-active' : ''}`}
-                        onClick={() => setCategory(item.id)}
+                        onClick={() => selectCategory(item.id)}
                     >
                         {item.label}
                     </button>

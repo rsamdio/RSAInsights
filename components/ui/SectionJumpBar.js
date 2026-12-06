@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { getStickyChromeOffset, scrollElementBelowChrome } from '@/lib/stickyChrome';
 
 /**
  * Sticky in-page jump links with active section highlighting.
@@ -12,7 +13,6 @@ export default function SectionJumpBar({ items = [] }) {
     useEffect(() => {
         if (!items.length || typeof window === 'undefined') return undefined;
 
-        const headerOffset = 120;
         const elements = items
             .map((item) => document.getElementById(item.id))
             .filter(Boolean);
@@ -29,7 +29,7 @@ export default function SectionJumpBar({ items = [] }) {
                 }
             },
             {
-                rootMargin: `-${headerOffset}px 0px -55% 0px`,
+                rootMargin: `-${getStickyChromeOffset(4)}px 0px -55% 0px`,
                 threshold: [0.1, 0.25, 0.5]
             }
         );
@@ -41,9 +41,7 @@ export default function SectionJumpBar({ items = [] }) {
     const scrollTo = (id) => {
         const el = document.getElementById(id);
         if (!el) return;
-        const headerOffset = 110;
-        const top = el.getBoundingClientRect().top + window.scrollY - headerOffset;
-        window.scrollTo({ top, behavior: 'smooth' });
+        scrollElementBelowChrome(el, { behavior: 'smooth', extra: 8 });
         setActiveId(id);
         if (typeof history !== 'undefined' && history.replaceState) {
             history.replaceState(null, '', `#${id}`);

@@ -1,18 +1,11 @@
 import { Suspense } from 'react';
 import Link from 'next/link';
-import dynamic from 'next/dynamic';
 import './globals.css';
 import Footer from '@/components/ui/Footer';
-
-const HeaderFilters = dynamic(() => import('@/components/ui/HeaderFilters'), {
-  loading: () => <div style={{ minHeight: '38px', minWidth: '200px' }} />
-});
-const HeaderNav = dynamic(() => import('@/components/ui/HeaderNav'), {
-  loading: () => <div className="header-nav" aria-hidden="true" />
-});
-const ClubSearch = dynamic(() => import('@/components/ui/ClubSearch'), {
-  loading: () => <div className="club-search" aria-hidden="true" />
-});
+import HeaderFilters from '@/components/ui/HeaderFilters';
+import HeaderNav from '@/components/ui/HeaderNav';
+import HeaderBrandSub from '@/components/ui/HeaderBrandSub';
+import ClubSearch from '@/components/ui/ClubSearch';
 
 import Script from 'next/script';
 import { Inter } from 'next/font/google';
@@ -299,33 +292,38 @@ export default function RootLayout({ children }) {
         <Suspense fallback={null}>
           <Analytics />
         </Suspense>
-        <div className="app-container">
-          <header className="header">
-            <div className="header-brand-cluster">
-              <Link href="/" className="header-brand-link">
-                <img src="/rsamdio.webp" alt="RSAMDIO Logo" width="40" height="40" className="header-logo" />
+        <header className="header">
+          <div className="header-inner">
+            <div className="header-main">
+              <Link href="/" className="header-brand-link" title="Insights | Rotaract South Asia MDIO">
+                <img src="/rsamdio.webp" alt="RSAMDIO Logo" width="28" height="28" className="header-logo" />
                 <div className="header-brand-text">
                   <h1>Insights</h1>
-                  <span>Zones 4, 5, 6 & 7</span>
+                  <Suspense fallback={<span className="header-brand-sub" aria-hidden="true">&nbsp;</span>}>
+                    <HeaderBrandSub />
+                  </Suspense>
                 </div>
               </Link>
-              <div className="header-data-badge">
-                <span className="header-data-dot" aria-hidden="true"></span>
-                <span>Data as of: <strong>{formattedDate}</strong></span>
-              </div>
               <Suspense fallback={<div className="header-nav" aria-hidden="true" />}>
                 <HeaderNav />
               </Suspense>
             </div>
             <div className="header-controls">
-              <Suspense fallback={<div className="club-search" aria-hidden="true" />}>
+              <div className="header-data-badge" title={`Data as of ${formattedDate}`}>
+                <span className="header-data-dot" aria-hidden="true"></span>
+                <span className="header-data-badge-label">As of </span>
+                <strong>{formattedDate}</strong>
+              </div>
+              <Suspense fallback={<div className="header-icon-btn" aria-hidden="true" />}>
                 <ClubSearch />
               </Suspense>
-              <Suspense fallback={<div>Loading filters...</div>}>
+              <Suspense fallback={<div className="header-icon-btn" aria-hidden="true" />}>
                 <HeaderFilters />
               </Suspense>
             </div>
-          </header>
+          </div>
+        </header>
+        <div className="app-container">
           <main>{children}</main>
           <Footer lastUpdated={formattedDate} />
         </div>
