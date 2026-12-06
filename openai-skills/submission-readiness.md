@@ -1,6 +1,6 @@
 # OpenAI Platform Submission Readiness & Verification Package
 
-This document certifies the submission readiness of the **Rotaract South Asia Analytics** Model Context Protocol (MCP) server and REST API for the OpenAI App Directory and AI platform integrations.
+This document certifies the submission readiness of the **Rotaract Insights** Model Context Protocol (MCP) server for the OpenAI App Directory and ChatGPT.
 
 ---
 
@@ -11,9 +11,8 @@ This document certifies the submission readiness of the **Rotaract South Asia An
 - **Developer URL:** `https://rsamdio.org`
 - **Short Description:** Institutional analytics, compliance tracking, and rankings for Rotaract clubs and Rotary districts across Rotary International Zones 4, 5, 6, and 7.
 - **MCP Endpoint URL:** `https://insights.rsamdio.org/api/mcp` (JSON-RPC 2.0 over HTTPS)
-- **REST API Base URL:** `https://insights.rsamdio.org/api/v1`
-- **Interactive Documentation:** `https://insights.rsamdio.org/docs`
-- **OpenAPI 3.1.0 Specification:** `https://insights.rsamdio.org/openapi.json`
+- **MCP Documentation:** `https://insights.rsamdio.org/docs`
+- **MCP Discovery Manifest:** `https://insights.rsamdio.org/.well-known/mcp-server.json`
 - **Discovery Manifest:** `https://insights.rsamdio.org/.well-known/mcp-server.json`
 - **Domain Verification Token:** `/.well-known/openai-apps-challenge` (Verified)
 - **Protocol Version:** MCP Protocol default `2025-11-25` (dual-era also supports `2026-07-28` and earlier legacy revisions)
@@ -46,7 +45,8 @@ This document certifies the submission readiness of the **Rotaract South Asia An
   `rotaract://summary`, `rotaract://baseline-outcomes`, `rotaract://leaderboards`, `rotaract://new-clubs`, `rotaract://interact`, `rotaract://worldwide`, `rotaract://zones`, `rotaract://districts`, `rotaract://dual-risk`.
 - **Prompts (4):**
   `club_rankings_dossier`, `audit_district_compliance`, `sponsorship_opportunity_report`, `zone_performance_comparison`.
-- **Package version:** `openai-plugin-package/plugin.json` → `1.1.0` (ZIP: `rotaract-insights.zip`).
+- **Package version:** `openai-plugin-package/plugin.json` → `1.1.0` (ZIP: `rotaract-insights.zip`). First upload of this version (1.1.0 was prepared locally but not previously submitted).
+- **Submission steps:** see `openai-skills/SUBMISSION-STEPS.md`.
 
 ---
 

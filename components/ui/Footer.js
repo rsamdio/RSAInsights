@@ -20,7 +20,7 @@ export default function Footer({ lastUpdated = metadata.lastUpdated }) {
                 <span style={{ color: 'var(--border-color)' }}>•</span>
                 <span>Last Updated: {lastUpdated}</span>
                 <span style={{ color: 'var(--border-color)' }}>•</span>
-                <a href="/docs" style={{ color: 'var(--primary, #0f4c81)', textDecoration: 'none' }}>API & Open Data</a>
+                <a href="/docs" style={{ color: 'var(--primary, #0f4c81)', textDecoration: 'none' }}>MCP</a>
                 <span style={{ color: 'var(--border-color)' }}>•</span>
                 <a href="/privacy" style={{ color: 'var(--primary, #0f4c81)', textDecoration: 'none' }}>Privacy Policy</a>
                 <span style={{ color: 'var(--border-color)' }}>•</span>

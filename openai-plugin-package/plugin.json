@@ -42,9 +42,9 @@
         "privacyPolicyURL": "https://insights.rsamdio.org/privacy",
         "termsOfServiceURL": "https://insights.rsamdio.org/terms",
         "defaultPrompt": [
-          "How is Rotaract doing across South Asia?",
+          "How is Rotaract doing across South Asia since July 1?",
           "Which districts have the highest membership in Zone 5?",
-          "Which Rotaract clubs in Zone 5 were terminated since July 1?",
+          "Which Rotaract clubs in Zone 5 are no longer active since July 1?",
           "Which Rotaract clubs have contributed to The Rotary Foundation?"
         ],
         "brandColor": "#D91B5C",
@@ -112,7 +112,7 @@
         "commerce_description": "This plugin does not sell products or process payments. All data is informational and read-only."
       },
       "publication": {
-        "release_notes": "Version 1.1.0 of Rotaract Insights: adds list_baseline_outcomes (cohorts arrears/missing_officers/both/other) and expands find_compliance_risks with since-July 1 riskTypes (terminated, resolved, still_open). Adds clubs_by_member_growth leaderboards and previousMembers/memberGrowth fields on club search and profiles vs July 1. Clarifies that terminated means no longer active for any reason and is never counted as resolution. Still read-only and unauthenticated; 15 tools covering South Asia overview metrics, live compliance, TRF, Interact, and worldwide benchmarks."
+        "release_notes": "Version 1.1.0 of Rotaract Insights: 15 tools / 9 resources / 4 workflows, including list_baseline_outcomes for clubs terminated, resolved, or still open since July 1; find_compliance_risks since-July 1 riskTypes; clubs_by_member_growth vs July 1. MCP-first public docs at https://insights.rsamdio.org/docs. Terminated means no longer active for any reason and is never counted as resolution. Still free, public, read-only, and unauthenticated."
       }
     }
   }

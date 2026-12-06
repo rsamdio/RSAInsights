@@ -54,7 +54,7 @@ To test this connector in Claude:
    - *Verifies `get_leaderboards` category `clubs_by_member_growth`*
 
 - **Walkthrough Video:** `https://kommodo.ai/recordings/9MjZFB2CtgkObgU2u7WW`
-- **Interactive Documentation:** `https://insights.rsamdio.org/docs`
+- **Documentation:** `https://insights.rsamdio.org/docs` (MCP setup, tools, and FAQ)
 
 We appreciate your review and look forward to offering Rotaract Insights to Claude users worldwide.
 

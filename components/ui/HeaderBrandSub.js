@@ -8,7 +8,7 @@ import { useParams, usePathname } from 'next/navigation';
  */
 export function getBrandSubtitle(pathname = '/', params = {}) {
     if (pathname.startsWith('/worldwide')) return 'Worldwide';
-    if (pathname.startsWith('/docs')) return 'API & Docs';
+    if (pathname.startsWith('/docs')) return 'MCP';
     if (pathname.startsWith('/privacy') || pathname.startsWith('/terms') || pathname.startsWith('/contact')) {
         return null;
     }

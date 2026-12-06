@@ -169,8 +169,8 @@ Reviewers can verify functionality in Claude with these three standard verificat
    *Expected result:* Calls `get_leaderboards` with `category=clubs_by_member_growth` and returns clubs with `previousMembers` / `memberGrowthPct`.
 
 - **Demo Video Walkthrough:** `https://kommodo.ai/recordings/9MjZFB2CtgkObgU2u7WW`
-- **Interactive Documentation URL:** `https://insights.rsamdio.org/docs`
-- **OpenAPI 3.1.0 JSON:** `https://insights.rsamdio.org/openapi.json`
+- **Documentation URL:** `https://insights.rsamdio.org/docs` (MCP setup, tools, and FAQ)
+- **MCP Discovery Manifest:** `https://insights.rsamdio.org/.well-known/mcp-server.json`
 
 ---
 

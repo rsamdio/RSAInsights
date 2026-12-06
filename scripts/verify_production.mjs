@@ -65,20 +65,17 @@ async function run() {
         return `Version ${data.openapi}, Paths: ${pathCount}, Schemas: ${schemaCount}, Primary Server: ${data.servers?.[0]?.url}`;
     });
 
-    await test('DOCS', 'Developer Documentation Portal (/docs)', async () => {
+    await test('DOCS', 'MCP Documentation Portal (/docs)', async () => {
         const res = await fetchWithRetry(`${prodBase}/docs`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const text = await res.text();
-        if (!text.includes('Rotaract South Asia Analytics')) throw new Error('Missing dashboard title');
+        if (!text.includes('Rotaract South Asia') && !text.includes('Rotaract Insights')) {
+            throw new Error('Missing Rotaract branding on /docs');
+        }
+        if (!text.includes('MCP') && !text.includes('mcp')) {
+            throw new Error('MCP documentation portal missing MCP references');
+        }
         return `Status 200, Content-Type: ${res.headers.get('content-type')}`;
-    });
-
-    await test('DOCS', 'Scalar Standalone Documentation UI (/docs.html)', async () => {
-        const res = await fetchWithRetry(`${prodBase}/docs.html`);
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const text = await res.text();
-        if (!text.includes('@scalar/api-reference')) throw new Error('Missing Scalar bundle');
-        return `Status 200, Scalar Reference OK`;
     });
 
     await test('DOCS', 'OpenAI Apps Challenge Token (/.well-known/openai-apps-challenge)', async () => {

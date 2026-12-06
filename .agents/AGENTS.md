@@ -22,7 +22,7 @@
 - `/api/filters`: Server endpoint providing dynamic filter options (cached 1 day, stale-while-revalidate 7 days).
 - `/api/v1/*`: 20 public REST API endpoints (summary, leaderboards, districts, clubs, compliance including unified, opportunities, TRF, interact, worldwide).
 - `/api/mcp`: Dual-era remote HTTP JSON-RPC 2.0 MCP endpoint (default `2025-11-25`, full `2026-07-28` when negotiated).
-- `/docs`: Interactive Scalar API reference documentation.
+- `/docs`: MCP setup guide and tool reference (Claude, ChatGPT, Cursor, and other clients).
 - `/.well-known/mcp-server.json`: MCP server discovery manifest.
 - `/.well-known/openai-apps-challenge`: Domain challenge verification for OpenAI App Directory.
 
@@ -105,8 +105,8 @@
 - `app/api/v1/`: 20 public REST endpoints (summary, leaderboards, districts, clubs, compliance including unified, opportunities, TRF, interact, worldwide).
 - `app/api/mcp/route.js`, `app/sse/route.js`, `app/api/sse/route.js`, `app/mcp/route.js`, `app/messages/route.js`: Dual-era JSON-RPC HTTP route plus SSE / alias transports; HTTP answers `resources/templates/list` with an empty list; legacy ping only (modern `2026-07-28` ping returns `-32601` by design).
 - `public/.well-known/mcp-server.json`: MCP discovery manifest (default `2025-11-25`, `supportedVersions` includes `2026-07-28`).
-- `app/docs/page.js` & `public/docs.html`: Interactive API reference documentation with Scalar UI.
-- `public/openapi.json`: OpenAPI 3.1.0 specification defining all endpoints and models.
+- `app/docs/page.js` & `components/docs/DocsClient.js`: MCP-first documentation (platform setup, tools, resources, prompts, FAQ).
+- `public/openapi.json`: Legacy OpenAPI 3.1.0 REST contract (not featured on `/docs`; prefer MCP for AI clients).
 - `proxy.js`: Next.js 16 host proxy middleware redirecting legacy/Netlify domains.
 - `public/_redirects` & `netlify.toml`: Netlify edge domain redirect rules (`zone45678analysis.netlify.app` -> `insights.rsamdio.org`).
 - `scripts/verify_production.mjs`: Automated integration & smoke test suite verifying endpoints and tool execution.

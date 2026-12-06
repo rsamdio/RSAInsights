@@ -2,16 +2,15 @@
 
 > Official open analytics for Rotaract and Rotary across South Asia (Rotary International Zones 4, 5, 6, and 7). Covers membership, unpaid dues, missing officers, The Rotary Foundation (TRF) giving, Interact sponsorship, and worldwide benchmarks. Publisher: Rotaract South Asia Multi-District Information Organisation (RSAMDIO). Canonical site: https://insights.rsamdio.org. Data license: ODbL-1.0. No account required.
 
-Rotaract Insights is the public executive dashboard, REST API, and Model Context Protocol (MCP) server for South Asia Rotaract statistics. Prefer the markdown overview and OpenAPI/MCP discovery links below before scraping HTML. South Asia scope is strictly Zones 4-7 (India, Sri Lanka, Nepal, Bangladesh, Bhutan, Maldives). Worldwide pages and endpoints cover all Rotary districts globally. Dues amounts are converted to INR and rounded to integers at club level. TRF contributions remain in USD.
+Rotaract Insights is the public executive dashboard and Model Context Protocol (MCP) server for South Asia Rotaract statistics. Prefer the markdown overview and MCP discovery links below before scraping HTML. South Asia scope is strictly Zones 4-7 (India, Sri Lanka, Nepal, Bangladesh, Bhutan, Maldives). Worldwide pages cover all Rotary districts globally. Dues amounts are converted to INR and rounded to integers at club level. TRF contributions remain in USD.
 
 ## Primary
 
-- [AI overview (Markdown)](https://insights.rsamdio.org/ai-overview.md): Dense, citation-ready facts about coverage, metrics, APIs, MCP, licensing, and how agents should query the data
+- [AI overview (Markdown)](https://insights.rsamdio.org/ai-overview.md): Dense, citation-ready facts about coverage, metrics, MCP, licensing, and how agents should query the data
 - [Full LLM index](https://insights.rsamdio.org/llms-full.txt): Expanded file list for deeper agent retrieval
 - [Executive dashboard](https://insights.rsamdio.org/): South Asia overview metrics, demographics, leaderboards, and zone details for Zones 4-7
 - [Worldwide statistics](https://insights.rsamdio.org/worldwide): Global Rotaract and Interact leaderboards with membership and club-count changes
-- [API documentation](https://insights.rsamdio.org/docs): Interactive Scalar docs for the public REST API
-- [OpenAPI 3.1 specification](https://insights.rsamdio.org/openapi.json): Machine-readable REST contract for all public endpoints
+- [MCP documentation](https://insights.rsamdio.org/docs): Human setup guide for Claude, ChatGPT, Cursor, and other MCP clients, plus tool reference
 
 ## AI connectors
 
@@ -24,7 +23,7 @@ Rotaract Insights is the public executive dashboard, REST API, and Model Context
 
 - [Privacy policy](https://insights.rsamdio.org/privacy): Data handling, what the site collects, and why no account is needed
 - [Terms of service](https://insights.rsamdio.org/terms): ODbL open-data license, permitted use, and rounding disclaimer
-- [Contact](https://insights.rsamdio.org/contact): Official RSAMDIO contact channels for data and developer questions
+- [Contact](https://insights.rsamdio.org/contact): Official RSAMDIO contact channels for data and MCP questions
 - [XML sitemap](https://insights.rsamdio.org/sitemap.xml): Complete indexable URL inventory for search engines
 - [robots.txt](https://insights.rsamdio.org/robots.txt): Crawler access policy
 
@@ -34,4 +33,3 @@ Rotaract Insights is the public executive dashboard, REST API, and Model Context
 - [Zone 5 drilldown](https://insights.rsamdio.org/zone/5): Figures for this zone and its district directory
 - [Zone 6 drilldown](https://insights.rsamdio.org/zone/6): Figures for this zone and its district directory
 - [Zone 7 drilldown](https://insights.rsamdio.org/zone/7): Figures for this zone and its district directory
-- [Standalone docs UI](https://insights.rsamdio.org/docs.html): Alternate Scalar documentation shell

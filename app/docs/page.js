@@ -1,8 +1,9 @@
 import DocsClient from '@/components/docs/DocsClient';
 
 export const metadata = {
-    title: 'API & MCP Documentation | Rotaract South Asia Analytics',
-    description: 'Interactive REST API documentation and Model Context Protocol (MCP) server guide for Rotaract South Asia Analytics data.',
+    title: 'MCP',
+    description:
+        'Connect Claude, ChatGPT, Cursor, and other AI apps to live Rotaract South Asia analytics. Free public MCP server: membership since July 1, unpaid dues, districts, Foundation giving, and worldwide rankings.',
 };
 
 export default function DocsPage() {

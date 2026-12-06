@@ -17,11 +17,11 @@ An executive analytics and intelligence dashboard for **Rotaract South Asia MDIO
 - **Universal Club Report (`/club/[clubId]`)**: Dedicated profiles for Rotaract clubs across South Asia featuring membership standing, sponsorship details, TRF contributions, and compliance status.
 - **Worldwide Statistics (`/worldwide`)**: Global Rotaract & Interact club and membership leaderboards with quarter-over-quarter and baseline growth analysis.
 - **Youth Service & Interact Ecosystem**: Tracking Rotary clubs without Rotaract/Interact sponsorship, Interact club growth, and expansion opportunity metrics.
-- **Public REST API (`/api/v1/`)**: 20 high-performance JSON endpoints covering summary, leaderboards, districts, clubs, compliance (including unified issues), opportunities, TRF, interact, and worldwide rankings.
-- **Interactive API Documentation (`/docs`)**: Modern interactive API reference powered by Scalar and OpenAPI 3.1.0 (`/openapi.json`).
 - **Model Context Protocol (MCP) Server**: 15 analytical AI tools (including `list_baseline_outcomes`), 9 resources, and 4 prompts over local stdio (`npm run mcp`) and remote HTTP (`POST /api/mcp`). HTTP is dual-era: default `2025-11-25` (OpenAI-compatible legacy), full `2026-07-28` when requested (Claude modern connectors). Stdio stays on the MCP SDK `2025-11-25` path until upstream ships `2026-07-28`.
+- **MCP Documentation (`/docs`)**: Human-friendly setup guide for Claude, ChatGPT, Cursor, and other MCP clients, plus tool, resource, and workflow reference.
+- **Public REST API (`/api/v1/`)**: Internal/compatibility JSON endpoints (summary, leaderboards, districts, clubs, compliance, opportunities, TRF, interact, worldwide). Prefer MCP for AI assistants.
 - **Production Host Routing**: Canonical production routing at `https://insights.rsamdio.org/` with 301 edge redirects for Netlify subdomains and legacy addresses.
-- **SEO / GEO / AIO**: `/llms.txt` (llmstxt.org v2), `/llms-full.txt`, `/ai-overview.md`, enriched JSON-LD (Organization, WebSite, Dataset, WebAPI, SoftwareApplication), AI-crawler-aware `robots.txt`, and sitemap entries for discovery files.
+- **SEO / GEO / AIO**: `/llms.txt` (llmstxt.org v2), `/llms-full.txt`, `/ai-overview.md`, enriched JSON-LD (Organization, WebSite, Dataset, SoftwareApplication), AI-crawler-aware `robots.txt`, and sitemap entries for discovery files.
 
 ---
 
@@ -47,7 +47,7 @@ An executive analytics and intelligence dashboard for **Rotaract South Asia MDIO
 │   ├── district/[districtId]/# District deep dive pages
 │   ├── club/[clubId]/        # Universal club report pages
 │   ├── worldwide/            # Worldwide statistics page
-│   ├── docs/                 # Interactive API documentation
+│   ├── docs/                 # MCP setup & tool documentation
 │   ├── .well-known/          # Domain verification challenge
 │   └── api/                  # API endpoints
 │       ├── v1/               # 20 Public REST endpoints

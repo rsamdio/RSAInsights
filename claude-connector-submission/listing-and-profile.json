@@ -22,7 +22,6 @@
     "privacyPolicyURL": "https://insights.rsamdio.org/privacy",
     "termsOfServiceURL": "https://insights.rsamdio.org/terms",
     "documentationURL": "https://insights.rsamdio.org/docs",
-    "openApiSpecURL": "https://insights.rsamdio.org/openapi.json",
     "discoveryManifestURL": "https://insights.rsamdio.org/.well-known/mcp-server.json",
     "demoVideoURL": "https://kommodo.ai/recordings/9MjZFB2CtgkObgU2u7WW"
   },

@@ -22,7 +22,7 @@ export default async function sitemap() {
       url: `${baseUrl}/docs`,
       lastModified: now,
       changeFrequency: 'weekly',
-      priority: 0.8,
+      priority: 0.9,
     },
     {
       url: `${baseUrl}/llms.txt`,
@@ -41,12 +41,6 @@ export default async function sitemap() {
       lastModified: now,
       changeFrequency: 'weekly',
       priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/openapi.json`,
-      lastModified: now,
-      changeFrequency: 'weekly',
-      priority: 0.75,
     },
     {
       url: `${baseUrl}/privacy`,

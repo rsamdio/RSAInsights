@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 const NAV_ITEMS = [
     { href: '/', label: 'Home', match: (path) => path === '/' },
     { href: '/worldwide', label: 'Worldwide', match: (path) => path.startsWith('/worldwide') },
-    { href: '/docs', label: 'Docs', match: (path) => path.startsWith('/docs') }
+    { href: '/docs', label: 'MCP', match: (path) => path.startsWith('/docs') }
 ];
 
 export default function HeaderNav() {

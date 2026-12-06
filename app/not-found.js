@@ -31,7 +31,7 @@ export default function NotFound() {
                         href="/docs" 
                         style={{ background: '#f1f5f9', color: 'var(--text-main)', padding: '10px 22px', borderRadius: '6px', textDecoration: 'none', fontWeight: 600, fontSize: '14px' }}
                     >
-                        API Docs
+                        MCP
                     </Link>
                 </div>
             </div>

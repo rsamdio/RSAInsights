@@ -2,7 +2,7 @@ import Link from 'next/link';
 
 export const metadata = {
     title: 'Contact Us',
-    description: 'Contact information and communication channels for Rotaract South Asia Analytics, REST API, and Model Context Protocol (MCP) integrations.',
+    description: 'Contact information for Rotaract South Asia Analytics and Model Context Protocol (MCP) integrations with Claude, ChatGPT, and other AI assistants.',
     alternates: {
         canonical: 'https://insights.rsamdio.org/contact',
     },
@@ -109,20 +109,17 @@ export default function ContactPage() {
 
                 <div className="card" style={{ padding: '28px' }}>
                     <h3 style={{ margin: '0 0 12px 0', fontSize: '17px', fontWeight: 700, color: 'var(--text-main)' }}>
-                        🤖 AI & Developer Resources
+                        AI assistant setup
                     </h3>
                     <p style={{ margin: '0 0 14px 0', fontSize: '13.5px', lineHeight: '1.6', color: 'var(--text-muted)' }}>
-                        Connecting our Model Context Protocol (MCP) server or exploring public REST API endpoints? Access full interactive documentation and schemas:
+                        Connect Claude, ChatGPT, Cursor, or any MCP client to live Rotaract South Asia analytics. Setup steps, tools, and FAQs:
                     </p>
                     <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                         <Link href="/docs" style={{ fontSize: '13.5px', color: 'var(--primary, #0f4c81)', fontWeight: 600, textDecoration: 'none' }}>
-                            Interactive API Documentation (/docs) →
+                            MCP documentation (/docs) →
                         </Link>
-                        <a href="/openapi.json" target="_blank" rel="noopener noreferrer" style={{ fontSize: '13.5px', color: 'var(--primary, #0f4c81)', fontWeight: 600, textDecoration: 'none' }}>
-                            OpenAPI 3.1.0 Specification (/openapi.json) ↗
-                        </a>
                         <a href="/.well-known/mcp-server.json" target="_blank" rel="noopener noreferrer" style={{ fontSize: '13.5px', color: 'var(--primary, #0f4c81)', fontWeight: 600, textDecoration: 'none' }}>
-                            MCP Discovery Manifest (/.well-known/mcp-server.json) ↗
+                            MCP discovery manifest ↗
                         </a>
                     </div>
                 </div>

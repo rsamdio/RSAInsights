@@ -206,7 +206,7 @@ function buildGlobalSchemas(dataAsOfLabel) {
         {
           '@type': 'DataDownload',
           encodingFormat: 'application/json',
-          contentUrl: 'https://insights.rsamdio.org/openapi.json',
+          contentUrl: 'https://insights.rsamdio.org/.well-known/mcp-server.json',
         },
         {
           '@type': 'DataDownload',
@@ -222,27 +222,15 @@ function buildGlobalSchemas(dataAsOfLabel) {
     },
     {
       '@context': 'https://schema.org',
-      '@type': 'WebAPI',
-      '@id': 'https://insights.rsamdio.org/#rest-api',
-      name: 'Rotaract South Asia Analytics REST API',
-      description: 'Public unauthenticated REST API for Rotaract and Rotary analytics across South Asia Zones 4-7 and worldwide benchmarks.',
-      url: 'https://insights.rsamdio.org/docs',
-      documentation: 'https://insights.rsamdio.org/openapi.json',
-      provider: {
-        '@id': 'https://insights.rsamdio.org/#organization',
-      },
-      isAccessibleForFree: true,
-    },
-    {
-      '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
       '@id': 'https://insights.rsamdio.org/#mcp-server',
       name: 'Rotaract Insights MCP Server',
       applicationCategory: 'BusinessApplication',
       operatingSystem: 'Web',
       description: 'Model Context Protocol server exposing 15 analytical tools, 9 resources, and 4 prompts for Rotaract South Asia club and district statistics inside ChatGPT, Claude, and other MCP clients.',
-      url: 'https://insights.rsamdio.org/api/mcp',
+      url: 'https://insights.rsamdio.org/docs',
       downloadUrl: 'https://insights.rsamdio.org/.well-known/mcp-server.json',
+      softwareHelp: 'https://insights.rsamdio.org/docs',
       offers: {
         '@type': 'Offer',
         price: '0',
