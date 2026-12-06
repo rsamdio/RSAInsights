@@ -164,16 +164,17 @@ export default function PrivacyPolicyPage() {
                         7. Nature of Public Institutional Records Displayed
                     </h2>
                     <p style={{ margin: '0 0 12px 0', fontSize: '14px', lineHeight: '1.7', color: 'var(--text-main)' }}>
-                        The data published by Rotaract Insights consists of institutional, non-confidential public service records relating to Rotaract and Rotary clubs across South Asia (RI Zones 4, 5, 6, and 7):
+                        The data published by Rotaract Insights includes institutional public service records for Rotaract and Rotary clubs in South Asia (RI Zones 4, 5, 6, and 7), plus worldwide club and membership statistics available on the Worldwide views and related API endpoints:
                     </p>
                     <ul style={{ margin: '0 0 14px 0', paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li><strong>Club Rosters:</strong> Official club names, charter IDs, district alignments, community or university classifications, and sponsoring Rotary clubs.</li>
-                        <li><strong>Leadership Directories:</strong> Official public contact designations for District Governors (DG), District Rotaract Representatives (DRR), and District Rotaract Committee Chairs (DRCC).</li>
+                        <li><strong>Leadership Directories:</strong> Public leadership names and designations for District Governors (DG), District Rotaract Representatives (DRR), and District Rotaract Committee Chairs (DRCC / DRC).</li>
                         <li><strong>Compliance Indicators:</strong> Aggregate membership headcounts, semi-annual dues arrears balances, and officer reporting status as compiled by Rotary International.</li>
                         <li><strong>The Rotary Foundation (TRF):</strong> Voluntary club-level giving records to the Annual Fund and PolioPlus.</li>
+                        <li><strong>Worldwide Statistics:</strong> Global club, member, and country rankings published for benchmarking (outside the South Asia operational rollups).</li>
                     </ul>
                     <p style={{ margin: 0, fontSize: '13.5px', lineHeight: '1.6', color: 'var(--text-muted)', background: 'var(--bg-gradient, #f8f9fa)', padding: '14px', borderRadius: '8px', borderLeft: '4px solid var(--primary, #0f4c81)' }}>
-                        <strong>Notice:</strong> Individual Rotaract member personal data (such as personal phone numbers, home addresses, government identification, or personal emails) is never collected, processed, or displayed.
+                        <strong>Notice:</strong> Public leadership names for DG, DRR, and DRCC/DRC roles are displayed. Individual Rotaract member personal contact data (such as personal phone numbers, home addresses, government identification, or personal emails) is never collected, processed, or displayed.
                     </p>
                 </div>
 
@@ -188,7 +189,7 @@ export default function PrivacyPolicyPage() {
                     <ul style={{ margin: 0, paddingLeft: '20px', fontSize: '14px', lineHeight: '1.8', color: 'var(--text-muted)' }}>
                         <li><strong>TLS 1.3 Encryption:</strong> All web, API, and SSE streams require modern TLS encryption in transit.</li>
                         <li><strong>Read-Only Architecture:</strong> All MCP tools and public endpoints are strictly read-only (<code>readOnlyHint: true</code>, <code>destructiveHint: false</code>, <code>idempotentHint: true</code>, <code>x-openai-isConsequential: false</code>). No user queries can modify master records.</li>
-                        <li><strong>Edge CDN Protection:</strong> Distributed edge security with DDoS mitigation, automatic threat blocking, and strict Content Security Policies.</li>
+                        <li><strong>Edge CDN Protection:</strong> Distributed edge security with DDoS mitigation, automatic threat blocking, and standard browser security headers (such as frame and content-type protections) configured on the hosting platform.</li>
                     </ul>
                 </div>
 
