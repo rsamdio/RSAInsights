@@ -41,6 +41,13 @@ This document provides ready-to-test prompts for verifying the **Rotaract Insigh
 - **Expected Result:**
   Returns contributing Rotaract clubs in District 3220 (Sri Lanka) with giving broken down by Annual Fund and PolioPlus.
 
+### Test Case 6: July Baseline Terminated Clubs
+- **Prompt:**
+  `"Which Rotaract clubs in Zone 5 left the active roster since the July baseline? Do not treat termination as resolution."`
+- **Tool Invoked:** `list_baseline_outcomes({ outcome: "terminated", zone: "5" })`
+- **Expected Result:**
+  Returns named terminated clubs (left the active roster for any reason) from the July arrears/missing-officer cohort with totals. Distinguishes from live at-risk ($75+) and dual-risk lists.
+
 ---
 
 ## 2. Real-World Leadership Scenarios

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rotaract-insights",
-  "version": "1.0.0",
-  "description": "Institutional analytics, KPIs, and compliance tracking for Rotaract clubs and Rotary districts across South Asia (RI Zones 4, 5, 6, 7).",
+  "version": "1.1.0",
+  "description": "Institutional analytics, KPIs, live compliance, and July baseline terminated/resolved outcomes for Rotaract clubs and Rotary districts across South Asia (RI Zones 4, 5, 6, 7).",
   "author": {
     "name": "Rotaract South Asia MDIO",
     "email": "insights@rsamdio.org",
@@ -27,12 +27,13 @@
       "interface": {
         "displayName": "Rotaract Insights",
         "shortDescription": "South Asia Rotaract Analytics",
-        "longDescription": "Rotaract Insights delivers executive KPIs, district intelligence, membership demographics, and compliance monitoring for Rotaract clubs and Rotary districts across South Asia (RI Zones 4, 5, 6, and 7), covering India, Nepal, and Sri Lanka. Query financial arrears, missing officer reports, Foundation (TRF) contributions, Interact sponsorship, and worldwide benchmarks directly in ChatGPT.",
+        "longDescription": "Rotaract Insights delivers executive KPIs, district intelligence, membership demographics, live compliance monitoring, and July baseline cohort outcomes (terminated vs resolved vs still open) for Rotaract clubs and Rotary districts across South Asia (RI Zones 4, 5, 6, and 7), covering India, Nepal, and Sri Lanka. Query financial arrears, missing officer reports, clubs that left the active roster since the July baseline for any reason, Foundation (TRF) contributions, Interact sponsorship, and worldwide benchmarks directly in ChatGPT. Terminated means left the active roster (not only dues or missing-officer causes) and is never counted as resolution.",
         "developerName": "Rotaract South Asia MDIO",
         "category": "Data & Analytics",
         "capabilities": [
           "District KPIs",
           "Club Directory & Compliance",
+          "July Baseline Terminations",
           "Foundation Giving",
           "Interact Analytics"
         ],
@@ -43,7 +44,8 @@
         "defaultPrompt": [
           "Show Rotaract Insights executive summary KPIs",
           "Which districts have the highest membership in Zone 5?",
-          "Find Rotaract clubs at risk of termination in India"
+          "List Rotaract clubs terminated since the July baseline in Zone 5",
+          "Find live Rotaract clubs with dues of $75 USD or higher in India"
         ],
         "brandColor": "#D91B5C",
         "brandColorDark": "#E83A78",
@@ -78,16 +80,16 @@
               "expected_behavior": "Return comprehensive district metrics for District 3191 (Zone 7) with leadership contacts, top clubs, TRF giving, and compliance status."
             },
             {
-              "description": "Compliance and termination risk detection",
-              "prompt": "Which Rotaract clubs in South Asia have unpaid dues of $75 USD or higher placing them at risk?",
+              "description": "Live at-risk dues detection (not July leavers)",
+              "prompt": "Which Rotaract clubs in South Asia have unpaid dues of $75 USD or higher placing them at live charter risk?",
               "tools_triggered": "find_compliance_risks",
-              "expected_behavior": "Call find_compliance_risks with riskType at_risk_only (dues >= $75 USD). Return at-risk clubs with outstandingINR and outstandingUSD, plus district numbers. Do not use the default arrears riskType alone."
+              "expected_behavior": "Call find_compliance_risks with riskType at_risk_only (dues >= $75 USD). Return live at-risk clubs with outstandingINR and outstandingUSD. Do not treat this as the July terminated cohort."
             },
             {
-              "description": "Interact club sponsorship analytics",
-              "prompt": "Show Interact sponsorship statistics for Rotaract clubs in Sri Lanka.",
-              "tools_triggered": "get_interact_analytics",
-              "expected_behavior": "Return country-scoped Interact overview for Sri Lanka, including total/active/suspended Interact club counts and any Rotaract-sponsored Interact clubs."
+              "description": "July baseline terminated clubs discoverability",
+              "prompt": "Which Rotaract clubs in Zone 5 left the active roster since the July baseline? Do not treat termination as resolution.",
+              "tools_triggered": "list_baseline_outcomes",
+              "expected_behavior": "Call list_baseline_outcomes with outcome=terminated and zone=5 (or find_compliance_risks riskType=terminated). Return named terminated clubs (left active roster for any reason) and totals. Distinguish from live at_risk_only / dual_risk lists."
             }
           ],
           "negative": [
@@ -110,7 +112,7 @@
         "commerce_description": "This plugin does not sell products or process payments. All data is informational and read-only."
       },
       "publication": {
-        "release_notes": "Initial public release of Rotaract Insights: a read-only, unauthenticated MCP connector with 14 tools for South Asia (RI Zones 4-7) executive KPIs, district and club intelligence, dues/officer compliance, TRF giving, Interact sponsorship, Rotary extension opportunities, and worldwide benchmarks. No commerce or write actions."
+        "release_notes": "Version 1.1.0 of Rotaract Insights: adds list_baseline_outcomes (cohorts arrears/missing_officers/both/other) and expands find_compliance_risks with July baseline riskTypes (terminated, resolved, still_open). Adds clubs_by_member_growth leaderboards and previousMembers/memberGrowth fields on club search and profiles vs July 1. Clarifies that terminated means left the active roster for any reason and is never counted as resolution. Still read-only and unauthenticated; 15 tools covering South Asia KPIs, live compliance, TRF, Interact, and worldwide benchmarks."
       }
     }
   }

@@ -364,7 +364,7 @@ zoneSheet.forEach(row => {
 });
 
 // Baseline compliance deltas must exclude terminated clubs.
-// A July issue club that is no longer in today's active Rotaract roster did not
+// A July issue club that left today's active Rotaract roster (for any reason) did not
 // "resolve" arrears / missing officers; counting it as improvement inflates rates.
 const activeClubIds = new Set();
 allClubsSheet.forEach(row => {
@@ -375,6 +375,34 @@ allClubsSheet.forEach(row => {
     const id = (row['Rotaract Club ID'] || row['Club ID'] || '').toString().replace(/\.0$/, '').trim();
     if (id) activeClubIds.add(id);
 });
+
+// July 1 club-level roster (full SA universe for terminations + membership growth).
+const julyClubById = new Map();
+try {
+    const wbJulyClubs = xlsx.readFile('basedata/1julyClubs.csv');
+    const julyClubsSheet = xlsx.utils.sheet_to_json(wbJulyClubs.Sheets[wbJulyClubs.SheetNames[0]], { defval: '' });
+    julyClubsSheet.forEach(row => {
+        const clubId = (row['Club ID'] || '').toString().replace(/\.0$/, '').trim();
+        const dist = (row['District'] || '').toString().replace(/\.0$/, '').trim();
+        if (!clubId || !dist || !districtToZone[dist]) return;
+        const membersRaw = row['Members'];
+        const members = typeof membersRaw === 'string'
+            ? (parseInt(membersRaw.replace(/,/g, ''), 10) || 0)
+            : (parseInt(membersRaw, 10) || 0);
+        julyClubById.set(clubId, {
+            id: clubId,
+            name: (row['Club Name'] || '').toString().trim() || 'Unknown Club',
+            district: dist,
+            zone: districtToZone[dist],
+            members
+        });
+    });
+    console.log(`Loaded basedata/1julyClubs.csv (${julyClubById.size} South Asia clubs).`);
+} catch (e) {
+    console.error('Could not load basedata/1julyClubs.csv', e);
+}
+
+const julyIssueClubIds = new Set();
 
 const currentArrearsClubIds = new Set();
 arrearsSheet.forEach(row => {
@@ -416,6 +444,7 @@ try {
         const baseLabel = (row['Club Base'] || '').toString().trim() || 'Unknown';
         const clubName = (row['Club Name'] || row['Rotaract Club Name'] || '').toString().trim();
         const sponsorClubs = (row['Sponsor Clubs'] || row['Sponsor Club'] || '').toString().trim();
+        julyIssueClubIds.add(clubId);
 
         // Terminated clubs leave the active roster; that is not arrears resolution.
         if (!activeClubIds.has(clubId)) {
@@ -491,6 +520,7 @@ try {
         const baseLabel = (row['Club Base'] || row['Rotaract Club Base'] || '').toString().trim() || 'Unknown';
         const clubName = (row['Rotaract Club Name'] || row['Club Name'] || '').toString().trim();
         const sponsorClubs = (row['Sponsor Clubs'] || row['Sponsor Club'] || '').toString().trim();
+        julyIssueClubIds.add(clubId);
 
         // Terminated clubs leave the active roster; that is not officer-report resolution.
         if (!activeClubIds.has(clubId)) {
@@ -542,6 +572,36 @@ try {
 } catch (e) {
     console.error('Could not load Current_Officer_Not_Reported - 9July2026.xlsx', e);
 }
+
+// Full-roster leavers not on July arrears/missing-officer lists (Cohort Other).
+let otherTerminatedCount = 0;
+julyClubById.forEach((julyClub, clubId) => {
+    if (activeClubIds.has(clubId)) return;
+    if (julyIssueClubIds.has(clubId)) return;
+    otherTerminatedCount += 1;
+    baselineComplianceClubs.push({
+        id: clubId,
+        name: julyClub.name,
+        district: julyClub.district,
+        zone: julyClub.zone,
+        base: 'Unknown',
+        cohort: 'other',
+        outcome: 'terminated',
+        outstandingINR: 0,
+        outstandingUSD: 0,
+        previousMembers: julyClub.members,
+        sponsorClubs: ''
+    });
+});
+console.log(`Baseline other terminations (July-active, no prior issue): ${otherTerminatedCount}.`);
+
+// Attach July members onto issue-cohort terminated rows when available.
+baselineComplianceClubs.forEach(c => {
+    if (c.outcome !== 'terminated') return;
+    if (c.previousMembers != null) return;
+    const july = julyClubById.get(String(c.id));
+    if (july) c.previousMembers = july.members;
+});
 
 prevZoneSheet.forEach(row => {
     const dist = (row['RI District'] || '').toString().trim();
@@ -808,6 +868,12 @@ allClubsSheet = allClubsSheet.reduce((acc, row) => {
     const sponsoredInteract = interactByRotaract[clubId] || [];
 
     const members = parseInt(row['Total Reported Members']) || 0;
+    const julyClub = julyClubById.get(clubId);
+    const previousMembers = julyClub ? Number(julyClub.members || 0) : 0;
+    const memberGrowthAbs = members - previousMembers;
+    const memberGrowthPct = previousMembers > 0
+        ? Number(((memberGrowthAbs / previousMembers) * 100).toFixed(1))
+        : (members > 0 ? 100 : 0);
     const baseType = (row['Rotaract Club Base'] || 'Unknown').toString().trim();
     const name = row['Rotaract Club Name'] || row['Club Name'] || 'Unknown Club';
     const status = row['Rotaract Club Status'] || 'Active';
@@ -829,6 +895,9 @@ allClubsSheet = allClubsSheet.reduce((acc, row) => {
         'Zone': zone,
         'RI Zone': zone,
         'Total Reported Members': members,
+        previousMembers,
+        memberGrowthAbs,
+        memberGrowthPct,
 
         // Compliance
         'Arrears': arrInfo.isArrears ? 'Yes' : 'No',
@@ -1113,8 +1182,11 @@ const baselineComplianceTotals = {
     arrearsStillOpen: 0,
     noOfficersTerminated: 0,
     noOfficersResolved: 0,
-    noOfficersStillOpen: 0
+    noOfficersStillOpen: 0,
+    otherTerminated: 0,
+    uniqueTerminatedClubs: 0
 };
+const uniqueTerminatedIds = new Set();
 baselineComplianceClubs.forEach(c => {
     if (c.cohort === 'arrears') {
         if (c.outcome === 'terminated') baselineComplianceTotals.arrearsTerminated += 1;
@@ -1124,8 +1196,12 @@ baselineComplianceClubs.forEach(c => {
         if (c.outcome === 'terminated') baselineComplianceTotals.noOfficersTerminated += 1;
         else if (c.outcome === 'resolved') baselineComplianceTotals.noOfficersResolved += 1;
         else baselineComplianceTotals.noOfficersStillOpen += 1;
+    } else if (c.cohort === 'other' && c.outcome === 'terminated') {
+        baselineComplianceTotals.otherTerminated += 1;
     }
+    if (c.outcome === 'terminated' && c.id) uniqueTerminatedIds.add(String(c.id));
 });
+baselineComplianceTotals.uniqueTerminatedClubs = uniqueTerminatedIds.size;
 baselineComplianceClubs.sort((a, b) => {
     const d = String(a.district || '').localeCompare(String(b.district || ''), undefined, { numeric: true });
     if (d !== 0) return d;
@@ -1134,7 +1210,7 @@ baselineComplianceClubs.sort((a, b) => {
 const baselineCompliancePayload = {
     baselineDate: metadata.baselineDate || '1 July 2026',
     dataAsOf: DATA_AS_OF_DATE,
-    note: 'July arrears/missing-officer baseline clubs classified vs today active roster. Terminated means left active roster (not counted as resolution).',
+    note: 'Full-roster terminations = July club roster minus today active. Cohort Other = no July arrears/missing-officer issue. Arrears/officer resolved and still_open remain compliance-cohort only. Terminated means left active roster for any reason (not counted as resolution).',
     totals: baselineComplianceTotals,
     clubs: baselineComplianceClubs
 };

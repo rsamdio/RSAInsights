@@ -28,7 +28,7 @@ RSAMDIO is a recognized regional Rotary Multi-District Information Organisation 
 ---
 
 ## 3. Security, Safety, and Privacy Guarantees
-- **Strictly Read-Only:** All 14 tools are declared with `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, and `openWorldHint: false`. The connector cannot modify any records.
+- **Strictly Read-Only:** All 15 tools are declared with `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, and `openWorldHint: false`. The connector cannot modify any records.
 - **Zero Data Retention:** Query parameters are handled in-memory and discarded immediately upon JSON-RPC response delivery. No chat messages, prompt contents, or user parameters are ever persisted or stored.
 - **Zero PII Exposure:** The dataset consists solely of public institutional records (club names, charter IDs, district alignments, and official leadership directory titles like DG, DRR, DRC). Personal contact details of individual members (such as personal mobile numbers, home addresses, or private emails) are never collected or displayed.
 - **No Authentication Required:** The data is public under the Open Database License (ODbL). No OAuth credentials or API keys are required from Claude users.

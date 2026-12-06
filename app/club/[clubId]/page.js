@@ -200,7 +200,22 @@ export default async function ClubPage({ params }) {
                     <MetricCard 
                         title="Reported Members" 
                         value={club.members.toLocaleString()} 
-                        trend={club.members > 0 ? { text: 'Active Roster', type: 'positive' } : { text: 'Zero Reported', type: 'negative' }}
+                        trend={(() => {
+                            const abs = Number(club.memberGrowthAbs || 0);
+                            const pct = Number(club.memberGrowthPct || 0);
+                            const prev = Number(club.previousMembers || 0);
+                            if (club.members <= 0 && prev <= 0) {
+                                return { text: 'Zero Reported', type: 'negative' };
+                            }
+                            const absLabel = abs > 0 ? `+${abs}` : String(abs);
+                            const pctLabel = pct > 0 ? `+${pct}%` : `${pct}%`;
+                            const type = abs > 0 ? 'positive' : (abs < 0 ? 'negative' : 'neutral');
+                            return {
+                                text: `${absLabel} (${pctLabel})`,
+                                type,
+                                baseline: 'vs July 1'
+                            };
+                        })()}
                     />
                     <MetricCard 
                         title="Total TRF Giving" 

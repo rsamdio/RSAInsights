@@ -98,7 +98,7 @@
 
 ### API, MCP & Services
 - `lib/services/analyticsService.js`: Core domain service layer handling search, filtering, dual rankings, baselines, and aggregations.
-- `lib/mcp/tools.js`: MCP schemas for 14 tools, 8 resources, 4 prompts, output schemas, and tool execution dispatcher.
+- `lib/mcp/tools.js`: MCP schemas for 15 tools, 9 resources, 4 prompts, output schemas, and tool execution dispatcher.
 - `lib/mcp/sse.js`: Version policy hub (default `2025-11-25`, modern `2026-07-28`), dual-era `shapeMcpResult`, session protocol memory, CORS (`Mcp-Method` / `Mcp-Name`), and SSE stream dispatcher.
 - `lib/telemetry/axiom.js`: Axiom telemetry client with serverless `flushTelemetry`, client attribution (`ip`, `userAgent`, `sessionId`, `requestId`), dual metrics (`resultCount`, `totalMatches`), and dual-era fields (`protocolVersion`, `protocolEra`, `negotiationOutcome`, `resultType`, `errorCode`).
 - `scripts/mcp_server.js`: Standalone stdio MCP server for Cursor, Claude Desktop, Antigravity (`npm run mcp`); stays on MCP SDK `2025-11-25` (dual-era HTTP is separate); registers empty `resources/templates/list`; auto-loads `.env.local`.

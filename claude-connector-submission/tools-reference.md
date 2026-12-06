@@ -1,6 +1,8 @@
 # Rotaract Insights: Claude Connector Tools Reference
 
-The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All tools include human-readable execution titles (`title`), risk annotations (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`), and explicit JSON schemas.
+The **Rotaract Insights** MCP server exposes 15 read-only analytical tools. All tools include human-readable execution titles (`title`), risk annotations (`readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`), and explicit JSON schemas.
+
+**July baseline semantics:** `terminated` means a club left today's active roster for any reason (July club roster minus today active). Cohort may be Arrears, Missing Officers, Both, or Other (no July issue). Termination is never counted as resolution. Prefer `list_baseline_outcomes` for terminated/resolved/still_open lists. Club profiles and `clubs_by_member_growth` expose membership growth vs July.
 
 ---
 
@@ -17,9 +19,9 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ### 2. `get_leaderboards`
 - **Execution Title:** Ranked Performance Leaderboards
-- **Description:** Get ranked top-N lists for clubs and districts in South Asia. Answers: Who are the largest clubs? Which clubs have the highest unpaid dues? Which clubs face termination risk (dues >= $75 USD)? Which districts grew the fastest? Set scope="south_asia" (default) or "worldwide".
+- **Description:** Get ranked top-N lists for clubs and districts in South Asia. Includes `clubs_by_member_growth` (membership % vs July 1, South Asia only).
 - **Parameters:**
-  - `category` (string, optional): `"all"`, `"largest_clubs"`, `"top_trf_clubs"`, `"arrears_clubs"`, `"at_risk_clubs"`, `"districts_by_clubs"`, `"districts_by_members"`, `"districts_by_arrears"`, `"districts_by_growth"`, `"districts_by_member_growth"`, `"new_clubs"`.
+  - `category` (string, optional): `"all"`, `"largest_clubs"`, `"clubs_by_member_growth"`, `"community_clubs"`, `"university_clubs"`, `"trf_giving"`, `"highest_arrears"`, `"at_risk_clubs"`, `"districts_by_clubs"`, `"districts_by_members"`, `"districts_by_trf"`, `"districts_by_arrears"`, `"districts_by_no_officers"`, `"districts_by_growth"`, `"districts_by_member_growth"`, `"new_clubs"`.
   - `scope` (string, optional): `"south_asia"` (default) or `"worldwide"`.
   - `limit` (integer, optional): default `10`.
 
@@ -38,7 +40,7 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ### 4. `search_clubs`
 - **Execution Title:** Search & Filter Rotaract Clubs
-- **Description:** Search, filter, and paginate the full South Asia Rotaract club roster (2,800+ clubs). Supports full-text search across club name, ID, and sponsor Rotary club name. Filter by district, zone, country, base, arrears, risk status, missing officers, and member thresholds.
+- **Description:** Search, filter, and paginate the full South Asia Rotaract club roster. Each club includes `previousMembers`, `memberGrowthAbs`, and `memberGrowthPct` vs July 1. Sort by `member_growth_pct` / `member_growth_abs` for growth rankings.
 - **Parameters:**
   - `query` (string, optional): Search keyword.
   - `district` (string, optional): e.g. `"3000"`.
@@ -49,6 +51,7 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
   - `isAtRisk` (boolean, optional).
   - `isNoOfficers` (boolean, optional).
   - `sponsorsInteract` (boolean, optional).
+  - `sortBy` (string, optional): includes `"member_growth_pct"`, `"member_growth_abs"`.
   - `limit` (integer, optional): `1-100`, default `25`.
   - `offset` (integer, optional): default `0`.
 
@@ -70,7 +73,7 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ### 6. `get_club_profile`
 - **Execution Title:** Universal Club Profile Dossier
-- **Description:** Get the full dossier for one specific Rotaract club. Accepts a Rotary Club ID (numeric string like "8824847") OR a partial club name for lookup. Returns membership count, compliance status, dues in INR and USD, TRF giving breakdown, sponsored Interact clubs list, charter date, and sponsor Rotary club.
+- **Description:** Get the full dossier for one specific Rotaract club. Returns membership, July `previousMembers` / `memberGrowthAbs` / `memberGrowthPct`, compliance, dues, TRF, Interact sponsorships, and district leadership.
 - **Parameters:**
   - `clubId` (string, required): e.g. `"8824847"` or club name.
 
@@ -94,9 +97,10 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ### 9. `find_compliance_risks`
 - **Execution Title:** Single-Risk Compliance Monitor
-- **Description:** Find clubs with a SINGLE type of compliance issue: financial arrears, missing officer reports, or termination-level risk. Filter by district, zone, country, base, and minimum outstanding amount.
+- **Description:** Find clubs by live risk or July baseline outcome. Live: arrears, missing_officers, at_risk_only, dual_risk. July cohort: terminated, resolved, still_open. Prefer `list_baseline_outcomes` for dedicated July lists.
 - **Parameters:**
-  - `riskType` (string, required): `"arrears"`, `"missing_officers"`, or `"at_risk_only"`.
+  - `riskType` (string, required): `"arrears"`, `"missing_officers"`, `"at_risk_only"`, `"dual_risk"`, `"terminated"`, `"resolved"`, or `"still_open"`.
+  - `cohort` (string, optional): `"arrears"`, `"missing_officers"`, `"both"`, or `"other"` for baseline riskTypes.
   - `district` (string, optional).
   - `zone` (string, optional).
   - `country` (string, optional).
@@ -107,7 +111,7 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ### 10. `find_dual_risk_clubs`
 - **Execution Title:** Dual-Risk Compliance & Termination Risk
-- **Description:** Find Rotaract clubs that simultaneously have BOTH unpaid financial dues AND missing officer reports. These clubs are at immediate risk of charter termination and require urgent district leadership intervention.
+- **Description:** Find LIVE Rotaract clubs that simultaneously have BOTH unpaid financial dues AND missing officer reports. Also returns July `baselineOutcomes` sibling payload. For July leavers use `list_baseline_outcomes`.
 - **Parameters:**
   - `district` (string, optional).
   - `zone` (string, optional).
@@ -118,7 +122,19 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ---
 
-### 11. `get_interact_analytics`
+### 11. `list_baseline_outcomes`
+- **Execution Title:** July Baseline Compliance Outcomes
+- **Description:** List July baseline clubs by outcome. Use for "terminated since July" (full roster including Cohort Other), resolved clearances, or still_open. Mirrors REST `/api/v1/compliance/baseline-outcomes`.
+- **Parameters:**
+  - `outcome` (string, optional): `"terminated"` (default; left active roster for any reason), `"resolved"`, `"still_open"`.
+  - `cohort` (string, optional): `"arrears"`, `"missing_officers"`, `"both"`, or `"other"`.
+  - `district` / `zone` / `country` / `base` (optional filters).
+  - `dedupe` (boolean, optional): default true for terminated.
+  - `limit` / `offset` (optional pagination).
+
+---
+
+### 12. `get_interact_analytics`
 - **Execution Title:** Interact Club Analytics & Demographics
 - **Description:** Get Interact club statistics for South Asia: total Interact clubs, active vs suspended counts, and Interact clubs directly sponsored by Rotaract clubs. Returns zone and district breakdowns.
 - **Parameters:**
@@ -129,7 +145,7 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ---
 
-### 12. `find_rotary_opportunities`
+### 13. `find_rotary_opportunities`
 - **Execution Title:** Rotary Club Sponsorship Opportunities
 - **Description:** Identify Rotary clubs in South Asia that have NOT yet sponsored a Rotaract or Interact club - strategic extension targets for District Governors and Youth Service chairs.
 - **Parameters:**
@@ -141,7 +157,7 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ---
 
-### 13. `get_foundation_giving`
+### 14. `get_foundation_giving`
 - **Execution Title:** The Rotary Foundation Giving
 - **Description:** Get The Rotary Foundation (TRF) contribution records from Rotaract clubs in South Asia. Breaks down giving into Annual Fund, PolioPlus, and Other designations per club.
 - **Parameters:**
@@ -154,7 +170,7 @@ The **Rotaract Insights** MCP server exposes 14 read-only analytical tools. All 
 
 ---
 
-### 14. `get_worldwide_rankings`
+### 15. `get_worldwide_rankings`
 - **Execution Title:** Worldwide Growth & Benchmarks
 - **Description:** Get global Rotaract statistics across worldwide districts, countries, and clubs. Benchmarks South Asian districts against global peers with dual rankings (worldwideRank and southAsiaRank).
 - **Parameters:**

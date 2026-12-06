@@ -26,7 +26,10 @@ Extract:
 - Total reported members and member growth percentage.
 - Total dues in financial arrears in USD.
 - Regional compliance rate and reporting percentage.
+- July baselineCompliance: arrearsTerminated / arrearsResolved / noOfficersTerminated / noOfficersResolved / otherTerminated / uniqueTerminatedClubs (full roster leavers).
 - Rotary Foundation giving overview across contributing clubs.
+When the user asks which clubs terminated since July, call `list_baseline_outcomes` with `outcome: "terminated"`.
+When the user asks which clubs grew fastest, call `get_leaderboards` with `category: "clubs_by_member_growth"`.
 
 ### Step 2: 4-Zone Comparative Matrix
 Call `get_zone_summary` for Zone 4, Zone 5, Zone 6, and Zone 7.

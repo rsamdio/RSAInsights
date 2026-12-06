@@ -41,7 +41,7 @@ This index is the primary navigation layer for AI coding agents. It provides a d
 | `app/contact/page.js` | Official contact desk: directory emails, response SLAs, and developer resources | Contact & Inquiries tasks |
 | `public/openapi.json` | OpenAPI 3.1.0 specification covering all REST endpoints | API Spec tasks |
 | `lib/services/analyticsService.js` | Unified query, search, filtering, and pagination service layer | Service layer tasks |
-| `lib/mcp/tools.js` | MCP tool schemas (14 tools, 8 resources, 4 prompts) and execution dispatcher | MCP Tool definitions |
+| `lib/mcp/tools.js` | MCP tool schemas (15 tools, 9 resources, 4 prompts) and execution dispatcher | MCP Tool definitions |
 | `scripts/mcp_server.js` | Standalone stdio MCP server for Cursor, Claude Desktop, Antigravity (`npm run mcp`); SDK protocol `2025-11-25`; registers empty `resources/templates/list`; auto-loads `.env.local` | Stdio MCP tasks |
 | `lib/telemetry/axiom.js` | Axiom telemetry client: non-blocking ingest, `flushTelemetry(800)`, dual-era MCP fields (`protocolVersion`, `protocolEra`, `negotiationOutcome`, `resultType`), dual metrics | Telemetry / Observability tasks |
 | `app/globals.css` | Global styles, CSS variables, glassmorphism card classes, mobile breakpoints | Styling / Theme tasks |
@@ -58,7 +58,7 @@ This index is the primary navigation layer for AI coding agents. It provides a d
 | `openai-skills/` | Pre-packaged OpenAI agent skills (compliance audit, sponsorship pipeline, worldwide benchmark, south asia overview) | OpenAI skill packaging |
 | `claude-connector-submission/` | Anthropic Claude Connectors Directory submission package, step-by-step wizard guides, tools reference, and review notes | Claude connector submission |
 | `fulldata/` | Raw active master Excel workbooks (`MasterData.xlsx`) | Raw master data inputs |
-| `basedata/` | Historical baseline CSVs (`1july.csv`, `1julyCountries.csv`, `Zone45678 - 9July2026.xlsx`) | Baseline references |
+| `basedata/` | Historical baselines (`1july.csv`, `1julyCountries.csv`, `1julyClubs.csv`, July arrears/officers xlsx, `Zone45678 - 9July2026.xlsx`) | Baseline references |
 | `data/` | Pre-aggregated JSON and CSV files consumed by `lib/api.js` | Generated data artifacts |
 | `components/tables/` | TanStack DataTables (`DataTable.js`, `GlobalTables.js`, `DistrictTable.js`) | Table UI & CSV export |
 | `components/charts/` | Chart.js wrappers (`BarChart.js`, `DoughnutChart.js`) | Chart visualizations |
@@ -73,7 +73,7 @@ This index is the primary navigation layer for AI coding agents. It provides a d
 ## 3. Data Pipeline & Flow
 
 ```
-[fulldata/MasterData.xlsx] + [basedata/1july.csv, 1julyCountries.csv]
+[fulldata/MasterData.xlsx] + [basedata/1july.csv, 1julyCountries.csv, 1julyClubs.csv]
                          │
                          ▼
         [scripts/generate_dashboard_data.js]
@@ -86,7 +86,8 @@ This index is the primary navigation layer for AI coding agents. It provides a d
                      [data/]
         - metadata.json (release date & rates) - all_clubs.json (2,820+ clubs)
         - dashboard_summary.json  - arrears.json & no_officers.json
-        - baseline_compliance_outcomes.json (July terminated/resolved/still_open)
+        - baseline_compliance_outcomes.json (full-roster terminated + arrears/officer resolved/still_open; Cohort Other)
+        - all_clubs.json (includes previousMembers / memberGrowthAbs / memberGrowthPct)
         - zone_summary.json       - worldwide_clubs.json (9,820+ clubs)
         - worldwide_summary.json  - trf_contributions.json
         - unified_issues.json     - new_clubs.json (+ CSV equivalents)
@@ -157,7 +158,8 @@ When information sources conflict, agents must follow this strict precedence:
 
 1. **District as Primary Key:** Districts serve as the immutable primary key. Zones are dynamically mapped from district mappings (`districtToZone[dist]`). Never hardcode static zone-district associations.
 2. **Raw Sheet Prioritization:** Critical compliance metrics (arrears, dues, missing officers) are aggregated from raw club-level sheets (`All Rotaract Clubs`, `Rotaract clubs in arrears`, `No Rotaract club officers`), never from summary sheets.
-2b. **Baseline Compliance Cohort:** July arrears / missing-officer baseline deltas intersect the July issue roster with today's active Rotaract clubs only. Terminated clubs are excluded; termination is not treated as resolving the issue.
+2b. **Baseline Compliance Cohort:** July arrears / missing-officer baseline deltas intersect the July issue roster with today's active Rotaract clubs only. Terminated clubs (left the active roster for any reason) are excluded; termination is not treated as resolving the issue.
+2c. **Full-Roster Terminations + Club Growth:** `basedata/1julyClubs.csv` is the July club universe. `uniqueTerminatedClubs` = July IDs not in today's Active roster (Cohort Other when no July arrears/officer issue). Active clubs get `previousMembers` / `memberGrowthAbs` / `memberGrowthPct`.
 3. **Geographic Scoping & Dual Ranking:**
    - South Asia is strictly RI Zones 4, 5, 6, and 7 (44 districts across India, Sri Lanka, and Nepal).
    - Non-South Asian districts (e.g. 9510, 9560, 9620, 9675) are strictly excluded from South Asia aggregations.

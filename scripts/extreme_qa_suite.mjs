@@ -139,7 +139,7 @@ const wwSummary = readJson('data/worldwide_summary.json');
 const wwClubs = readJson('data/worldwide_clubs.json');
 
 const LEADERBOARD_CATEGORIES = [
-    'largest_clubs', 'community_clubs', 'university_clubs', 'trf_giving',
+    'largest_clubs', 'clubs_by_member_growth', 'community_clubs', 'university_clubs', 'trf_giving',
     'highest_arrears', 'at_risk_clubs', 'districts_by_clubs', 'districts_by_members',
     'districts_by_member_growth', 'districts_by_trf', 'districts_by_arrears',
     'districts_by_no_officers', 'districts_by_growth', 'new_clubs'
@@ -287,10 +287,11 @@ async function sectionProtocol() {
         return 'ok';
     });
 
-    await test('PROTO', 'tools/list count 14', async () => {
+    await test('PROTO', 'tools/list count 15', async () => {
         const res = await mcpRpc('tools/list', {});
-        expectEq(res.body?.result?.tools?.length, 14, 'tools');
+        expectEq(res.body?.result?.tools?.length, 15, 'tools');
         const names = res.body.result.tools.map((t) => t.name);
+        expectTrue(names.includes('list_baseline_outcomes'), 'list_baseline_outcomes');
         expectTrue(!res.body.result.tools.find((t) => t.name === 'get_club_profile')?.inputSchema?.properties?.query, 'query leaked');
         return names.join(',');
     });
@@ -298,13 +299,13 @@ async function sectionProtocol() {
     await test('PROTO', 'modern tools/list resultType', async () => {
         const res = await mcpRpc('tools/list', {}, { modern: true });
         expectEq(res.body?.result?.resultType, 'complete', 'resultType');
-        expectEq(res.body?.result?.tools?.length, 14, 'tools');
+        expectEq(res.body?.result?.tools?.length, 15, 'tools');
         return 'ok';
     });
 
-    await test('PROTO', 'resources/list count 8', async () => {
+    await test('PROTO', 'resources/list count 9', async () => {
         const res = await mcpRpc('resources/list', {});
-        expectEq(res.body?.result?.resources?.length, 8, 'resources');
+        expectEq(res.body?.result?.resources?.length, 9, 'resources');
         return res.body.result.resources.map((r) => r.uri).join(',');
     });
 
@@ -559,8 +560,10 @@ async function sectionClubs() {
         return r.data.name || r.data.clubName;
     });
     await test('MCP', 'get_club_profile by name', async () => {
-        const r = await mcpTool('get_club_profile', { clubName: 'MGR University' });
+        const r = await mcpTool('get_club_profile', { clubName: 'Dr. Mgr Janaki College for Women' });
         expectTrue(!r.isError, errText(r.data));
+        expectTrue(Number.isFinite(Number(r.data.previousMembers)), 'previousMembers');
+        expectTrue(Number.isFinite(Number(r.data.memberGrowthPct)), 'memberGrowthPct');
         return r.data.name || r.data.clubName;
     });
     for (const key of ['query', 'q', 'club', 'id', 'name']) {
@@ -636,6 +639,55 @@ async function sectionCompliance() {
         expectTrue(!!r.data.baselineCompliance, 'baselineCompliance');
         expectFinitePositive(r.data.baselineCompliance.totals?.arrearsTerminated, 'arrearsTerminated');
         return String(r.data.baselineCompliance.totals.arrearsTerminated);
+    });
+    await test('MCP', 'list_baseline_outcomes terminated Zone 5', async () => {
+        const r = await mcpTool('list_baseline_outcomes', { outcome: 'terminated', zone: '5', limit: 5 });
+        expectTrue(!r.isError, errText(r.data));
+        expectFinitePositive(r.data.total, 'total');
+        expectTrue(Array.isArray(r.data.clubs) && r.data.clubs.length > 0, 'clubs');
+        expectTrue(r.data.clubs.every(c => c.outcome === 'terminated'), 'all terminated');
+        return `total=${r.data.total}`;
+    });
+    await test('MCP', 'list_baseline_outcomes cohort=both deduped', async () => {
+        const r = await mcpTool('list_baseline_outcomes', {
+            outcome: 'terminated',
+            cohort: 'both',
+            dedupe: true,
+            limit: 20
+        });
+        expectTrue(!r.isError, errText(r.data));
+        expectFinitePositive(r.data.total, 'both total');
+        expectTrue(r.data.clubs.every(c => c.cohort === 'both' || String(c.cohortLabel || '').toLowerCase() === 'both'), 'all both');
+        return `total=${r.data.total}`;
+    });
+    await test('MCP', 'list_baseline_outcomes cohort=other', async () => {
+        const r = await mcpTool('list_baseline_outcomes', { outcome: 'terminated', cohort: 'other', limit: 10 });
+        expectTrue(!r.isError, errText(r.data));
+        expectEq(r.data.total, 6, 'otherTerminated');
+        expectTrue(r.data.clubs.every(c => c.cohort === 'other'), 'all other');
+        return `total=${r.data.total}`;
+    });
+    await test('MCP', 'get_leaderboards clubs_by_member_growth excludes prev=0', async () => {
+        const r = await mcpTool('get_leaderboards', { category: 'clubs_by_member_growth', limit: 15 });
+        expectTrue(!r.isError, errText(r.data));
+        const rows = r.data.data || r.data.clubs_by_member_growth || [];
+        expectTrue(rows.length > 0, 'growth rows');
+        expectTrue(rows.every(c => Number(c.previousMembers) > 0), 'july baseline required');
+        return `n=${rows.length} top=${rows[0]?.memberGrowthPct}`;
+    });
+    await test('MCP', 'search_clubs member_growth_pct prefers July baseline', async () => {
+        const r = await mcpTool('search_clubs', { sortBy: 'member_growth_pct', sortOrder: 'desc', limit: 5 });
+        expectTrue(!r.isError, errText(r.data));
+        expectTrue((r.data.clubs || []).length > 0, 'clubs');
+        expectTrue(r.data.clubs.every(c => Number(c.previousMembers) > 0), 'top growth has July members');
+        return r.data.clubs.map(c => c.memberGrowthPct).join(',');
+    });
+    await test('MCP', 'find_compliance_risks riskType=terminated', async () => {
+        const r = await mcpTool('find_compliance_risks', { riskType: 'terminated', district: '3000', limit: 5 });
+        expectTrue(!r.isError, errText(r.data));
+        expectFinitePositive(r.data.total, 'total');
+        expectTrue(Array.isArray(r.data.clubs), 'clubs');
+        return `total=${r.data.total}`;
     });
     await test('MCP', 'find_dual_risk_clubs default', async () => {
         const r = await mcpTool('find_dual_risk_clubs', { limit: 3 });
@@ -872,10 +924,34 @@ async function sectionRest() {
             expectTrue(Array.isArray(b.clubs) && b.clubs.length > 0, 'baseline clubs');
             expectTrue(b.clubs.every(c => c.outcome === 'terminated'), 'all terminated');
         }],
+        ['/api/v1/compliance/baseline-outcomes?outcome=terminated&cohort=both&dedupe=true&limit=10', (b) => {
+            expectFinitePositive(b.total, 'both total');
+            expectTrue(b.clubs.every(c => c.cohort === 'both' || String(c.cohortLabel || '').toLowerCase() === 'both'), 'both only');
+        }],
+        ['/api/v1/compliance/baseline-outcomes?outcome=terminated&cohort=other&limit=10', (b) => {
+            expectEq(b.total, 6, 'otherTerminated');
+            expectTrue(b.clubs.every(c => c.cohort === 'other'), 'other only');
+        }],
+        ['/api/v1/leaderboards?category=clubs_by_member_growth&limit=10', (b) => {
+            const rows = b.data || b.items || [];
+            expectTrue(rows.length > 0, 'growth lb');
+            expectTrue(rows.every(c => Number(c.previousMembers) > 0), 'july baseline');
+        }],
+        ['/api/v1/clubs?sortBy=member_growth_pct&sortOrder=desc&limit=5', (b) => {
+            expectTrue((b.clubs || []).length > 0, 'growth sort');
+            expectTrue(b.clubs.every(c => Number(c.previousMembers) > 0), 'july preferred');
+            expectTrue(Object.prototype.hasOwnProperty.call(b.clubs[0], 'memberGrowthPct'), 'growth field');
+        }],
         ['/api/table-data/terminated?district=3011', (b) => {
             const rows = Array.isArray(b) ? b : (b.data || []);
             expectFinitePositive(rows.length, 'terminated table');
             expectTrue(rows.every(r => String(r.District) === '3011'), 'district scoped');
+        }],
+        ['/api/table-data/all_clubs?district=3191', (b) => {
+            const rows = Array.isArray(b) ? b : (b.data || []);
+            expectFinitePositive(rows.length, 'all_clubs table');
+            expectTrue(Object.prototype.hasOwnProperty.call(rows[0], 'previousMembers'), 'prev members');
+            expectTrue(Object.prototype.hasOwnProperty.call(rows[0], 'memberGrowthPct'), 'growth pct');
         }],
         ['/api/v1/interact', (b) => expectEq(b.totalInteractClubs ?? b.total, overall.totalInteractClubs, 'int')],
         ['/api/v1/opportunities/rotary?type=no_rotaract&limit=2', (b) => expectEq(b.total, noSponsor.length, 'nr')],

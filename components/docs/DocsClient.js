@@ -18,11 +18,11 @@ const MCP_TOOLS = [
         name: 'get_leaderboards',
         label: 'Rankings & Leaderboards',
         badge: 'Top Charts',
-        description: 'Retrieve top rankings across South Asia or worldwide for largest clubs (by membership), top TRF donors, highest arrears dues, at-risk clubs, top districts (by clubs, members, member growth, TRF, arrears, or Interact growth), and new charters. Supports optional scoping to a district, zone, or country.',
-        exampleArgs: { category: 'largest_clubs', limit: 5 },
-        examplePrompt: 'What are the top 5 largest Rotaract clubs in South Asia by reported membership?',
+        description: 'Retrieve top rankings across South Asia or worldwide for largest clubs, fastest growers vs July 1 (clubs_by_member_growth), top TRF donors, highest arrears, at-risk clubs, top districts (by clubs, members, member growth, TRF, arrears, or Interact growth), and new charters. Supports optional scoping to a district, zone, or country.',
+        exampleArgs: { category: 'clubs_by_member_growth', limit: 5 },
+        examplePrompt: 'Which Rotaract clubs grew fastest in membership since July 1?',
         params: [
-            { name: 'category', type: 'string', required: false, desc: 'Category: "largest_clubs", "districts_by_member_growth", "community_clubs", "university_clubs", "trf_giving", "highest_arrears", "at_risk_clubs", "districts_by_clubs", "districts_by_members", "districts_by_trf", "districts_by_arrears", "districts_by_no_officers", "districts_by_growth", "new_clubs", or "all"' },
+            { name: 'category', type: 'string', required: false, desc: 'Category: "largest_clubs", "clubs_by_member_growth", "districts_by_member_growth", "community_clubs", "university_clubs", "trf_giving", "highest_arrears", "at_risk_clubs", "districts_by_clubs", "districts_by_members", "districts_by_trf", "districts_by_arrears", "districts_by_no_officers", "districts_by_growth", "new_clubs", or "all"' },
             { name: 'scope', type: 'string', required: false, desc: 'Geographic scope: "south_asia" (default, Zones 4, 5, 6, 7) or "worldwide" (across all 599 districts globally)' },
             { name: 'district', type: 'string', required: false, desc: 'Optional 4-digit district filter (e.g. "3000")' },
             { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter (e.g. "Zone 5" or "5")' },
@@ -49,7 +49,7 @@ const MCP_TOOLS = [
         name: 'search_clubs',
         label: 'Search & Filter Clubs',
         badge: 'Query Engine',
-        description: 'Search, filter, and sort across Rotaract clubs in South Asia. Use sortBy="members" to find largest clubs, or sortBy="outstanding" for highest dues. Supports filtering by country (India, Nepal, Sri Lanka) and Interact sponsorship.',
+        description: 'Search, filter, and sort across Rotaract clubs in South Asia. Use sortBy="members" for largest clubs, sortBy="member_growth_pct" for fastest growers vs July 1 (July baseline required; new clubs without July members rank after), or sortBy="outstanding" for highest dues. Supports filtering by country (India, Nepal, Sri Lanka) and Interact sponsorship.',
         exampleArgs: { query: 'Delhi', sortBy: 'members', sortOrder: 'desc', limit: 3 },
         examplePrompt: 'Find active university-based Rotaract clubs in Delhi sorted by membership.',
         params: [
@@ -59,7 +59,7 @@ const MCP_TOOLS = [
             { name: 'country', type: 'string', required: false, desc: 'Country: "India", "Nepal", or "Sri Lanka"' },
             { name: 'base', type: 'string', required: false, desc: 'Base type: "Community" or "University"' },
             { name: 'sponsorsInteract', type: 'boolean', required: false, desc: 'Filter clubs sponsoring Interact clubs' },
-            { name: 'sortBy', type: 'string', required: false, desc: 'Sort field: "members", "outstanding", "trf", "interact", "name", or "charterDate"' },
+            { name: 'sortBy', type: 'string', required: false, desc: 'Sort field: "members", "member_growth_pct" / "member_growth_abs" (vs July 1), "outstanding", "trf", "interact", "name", or "charterDate"' },
             { name: 'sortOrder', type: 'string', required: false, desc: 'Sort order: "desc" (highest first) or "asc"' },
             { name: 'minMembers', type: 'integer', required: false, desc: 'Minimum reported members filter' },
             { name: 'maxMembers', type: 'integer', required: false, desc: 'Maximum reported members filter' },
@@ -93,7 +93,7 @@ const MCP_TOOLS = [
         name: 'get_club_profile',
         label: 'Universal Club Profile',
         badge: 'O(1) Hash Map',
-        description: 'Retrieve the complete dossier for a single Rotaract club by its Rotary Club ID or club name, including membership, compliance status, dues outstanding, TRF giving, and sponsored Interact clubs.',
+        description: 'Retrieve the complete dossier for a single Rotaract club by its Rotary Club ID or club name, including membership, July previousMembers / memberGrowthAbs / memberGrowthPct, compliance status, dues outstanding, TRF giving, and sponsored Interact clubs.',
         exampleArgs: { clubId: '8824847' },
         examplePrompt: 'Get the full profile and compliance standing for club ID 8824847.',
         params: [
@@ -126,11 +126,12 @@ const MCP_TOOLS = [
         name: 'find_compliance_risks',
         label: 'Compliance & Arrears Risks',
         badge: 'Risk Monitor',
-        description: 'Identify Rotaract clubs at risk of termination or non-compliance due to unpaid financial dues (arrears) or missing officer reporting. Supports dual-risk queries.',
+        description: 'Identify live roster risks (arrears, missing officers, at_risk_only, dual_risk) or July baseline outcomes (terminated, resolved, still_open). Prefer list_baseline_outcomes for dedicated July terminated/resolved lists.',
         exampleArgs: { riskType: 'at_risk_only', limit: 5 },
         examplePrompt: 'Which clubs have outstanding dues of $75 USD or more and are at immediate risk of termination?',
         params: [
-            { name: 'riskType', type: 'string', required: false, desc: 'Type: "arrears", "missing_officers", "at_risk_only", or "dual_risk"' },
+            { name: 'riskType', type: 'string', required: false, desc: 'Live: "arrears", "missing_officers", "at_risk_only", "dual_risk". July: "terminated", "resolved", "still_open"' },
+            { name: 'cohort', type: 'string', required: false, desc: 'For July riskTypes: "arrears", "missing_officers", "both", or "other"' },
             { name: 'district', type: 'string', required: false, desc: 'Optional district number filter' },
             { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter' },
             { name: 'country', type: 'string', required: false, desc: 'Filter by country: "India", "Nepal", "Sri Lanka"' },
@@ -149,6 +150,24 @@ const MCP_TOOLS = [
             { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter' },
             { name: 'country', type: 'string', required: false, desc: 'Filter by country: "India", "Nepal", "Sri Lanka"' },
             { name: 'limit', type: 'integer', required: false, desc: 'Maximum clubs to return (1-100, default 25)' }
+        ]
+    },
+    {
+        name: 'list_baseline_outcomes',
+        label: 'July Baseline Outcomes',
+        badge: 'July Cohort',
+        description: 'List July baseline clubs by outcome: terminated (left active roster for any reason, including Cohort Other), resolved, or still_open. Filter by cohort arrears, missing_officers, both, or other.',
+        exampleArgs: { outcome: 'terminated', cohort: 'other', limit: 10 },
+        examplePrompt: 'Which July clubs left the active roster for reasons other than arrears or missing officers?',
+        params: [
+            { name: 'outcome', type: 'string', required: false, desc: '"terminated" (default), "resolved", or "still_open"' },
+            { name: 'cohort', type: 'string', required: false, desc: '"arrears", "missing_officers", "both", or "other"' },
+            { name: 'district', type: 'string', required: false, desc: 'Optional district number filter' },
+            { name: 'zone', type: 'string', required: false, desc: 'Optional zone filter' },
+            { name: 'country', type: 'string', required: false, desc: 'Filter by country: "India", "Nepal", "Sri Lanka"' },
+            { name: 'dedupe', type: 'boolean', required: false, desc: 'Dedupe terminated clubs (default true); labels Cohort Both when dual' },
+            { name: 'limit', type: 'integer', required: false, desc: 'Maximum clubs to return (default 25)' },
+            { name: 'offset', type: 'integer', required: false, desc: 'Pagination offset (default 0)' }
         ]
     },
     {
@@ -852,13 +871,14 @@ export default function DocsClient() {
                         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '16px' }}>
                             {[
                                 { uri: 'rotaract://summary', name: 'South Asia Executive Summary', desc: 'Executive summary metrics and macro KPIs across Zones 4, 5, 6, and 7' },
-                                { uri: 'rotaract://leaderboards', name: 'South Asia Top Rankings & Leaderboards', desc: 'Master leaderboards for largest clubs, top TRF donors, highest arrears, and top districts' },
+                                { uri: 'rotaract://leaderboards', name: 'South Asia Top Rankings & Leaderboards', desc: 'Master leaderboards for largest clubs, fastest growers vs July 1, top TRF donors, highest arrears, and top districts' },
                                 { uri: 'rotaract://new-clubs', name: 'Newly Chartered Clubs Roster', desc: 'Roster of newly chartered clubs in South Asia with charter dates and sponsor clubs' },
                                 { uri: 'rotaract://interact', name: 'Interact Analytics & Rotaract Sponsorships', desc: 'Overview of Interact clubs and clubs sponsored by Rotaract clubs in South Asia' },
                                 { uri: 'rotaract://worldwide', name: 'Worldwide Statistics & Country Standings', desc: 'Global statistics, country growth leaderboards, and district rankings across the world' },
                                 { uri: 'rotaract://zones', name: 'All 4 RI Zones Roster', desc: 'Macro demographics and district lists for Zones 4, 5, 6, and 7' },
                                 { uri: 'rotaract://districts', name: 'Districts Summary', desc: 'Complete roster of districts across South Asia with key performance indicators and leadership contacts' },
-                                { uri: 'rotaract://dual-risk', name: 'High Risk Dual Non-Compliance Roster', desc: 'Roster of Rotaract clubs having both unpaid financial arrears and missing officer reports' }
+                                { uri: 'rotaract://dual-risk', name: 'High Risk Dual Non-Compliance Roster', desc: 'Roster of Rotaract clubs having both unpaid financial arrears and missing officer reports' },
+                                { uri: 'rotaract://baseline-outcomes', name: 'July Baseline Terminated Roster', desc: 'First page of full-roster July leavers (Arrears, Missing Officers, Both, Other)' }
                             ].map(res => (
                                 <div
                                     key={res.uri}

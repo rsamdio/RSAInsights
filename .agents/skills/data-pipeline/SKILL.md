@@ -15,13 +15,14 @@ This skill guides the data ingestion, aggregation, and export pipeline for the R
 2. **Historical Baseline Files:**
    - `basedata/1july.csv`: District-level Interact baseline for calculating growth.
    - `basedata/1julyCountries.csv`: Country-level Rotaract & Interact baseline (`Country,Clubs,Members,InteractClubs`).
+   - `basedata/1julyClubs.csv`: Club-level July roster (`Zone,District,Club ID,Club Name,Members`) for full-roster terminations and per-club membership growth.
    - `basedata/Zone45678 - 9July2026.xlsx`: Zone 4 to 7 baseline for deltas.
 3. **Generated Data Payloads (`data/`):**
    - `data/dashboard_summary.json` & `data/worldwide_summary.json`: Top-level pre-aggregated metrics.
-   - `data/all_clubs.json`: Master roster for all 2,820+ South Asian clubs.
+   - `data/all_clubs.json`: Master roster for all 2,820+ South Asian clubs (includes `previousMembers`, `memberGrowthAbs`, `memberGrowthPct`).
    - `data/rotary_no_sponsor.json` & `data/rotary_no_interact.json`: Rotary clubs without Rotaract / Interact sponsorship.
    - `data/arrears.json` & `data/no_officers.json`: Compliance records.
-  - `data/baseline_compliance_outcomes.json`: July arrears/missing-officer cohort rows with outcome `terminated` | `resolved` | `still_open` (club-level; termination is not resolution).
+  - `data/baseline_compliance_outcomes.json`: Club-level outcomes `terminated` | `resolved` | `still_open`. Terminated = July club roster minus today active (cohorts `arrears`, `missing_officers`, `other`). Resolved/still_open are arrears/officer compliance-cohort only.
    - `data/trf_contributions.json` & `data/new_clubs.json`: TRF and new club records.
    - `data/district_officers.json` & `data/zone_summary.json`: Officer & district summaries.
    - Matching `.csv` exports for all tabular datasets.
@@ -30,7 +31,9 @@ This skill guides the data ingestion, aggregation, and export pipeline for the R
 
 - **District-First Structural Fidelity:** Districts serve as the immutable primary key. Zones are dynamically mapped from the master district list (`districtToZone[dist]`). Never hardcode static zone arrays.
 - **Raw Club-Level Aggregation:** Never rely on summary sheets for critical compliance metrics (arrears, dues, missing officers). The pipeline aggregates raw club-level sheets (`All Rotaract Clubs`, `Rotaract clubs in arrears`, `No Rotaract club officers`, `ClubsTRFContribution`, `New Rotaract Clubs`) to guarantee data purity.
-- **Baseline Compliance Cohort (Active-Only):** July baseline arrears and missing-officer counts used for deltas must intersect the July issue roster with today's active Rotaract clubs (`All Rotaract Clubs` / `Rotaract Club ID`). Terminated clubs are excluded from the baseline denominator; termination is not treated as resolving dues or officer reporting.
+- **Baseline Compliance Cohort (Active-Only):** July baseline arrears and missing-officer counts used for deltas must intersect the July issue roster with today's active Rotaract clubs (`All Rotaract Clubs` / `Rotaract Club ID`). Terminated clubs (left the active roster for any reason) are excluded from the baseline denominator; termination is not treated as resolving dues or officer reporting.
+- **Full-Roster Terminations:** `uniqueTerminatedClubs` = July `1julyClubs.csv` IDs absent from today's Active roster, plus any issue-list terminated IDs missing from that file. Cohort `other` = July-active leavers with no July arrears/missing-officer issue.
+- **Club Membership Growth:** Join `1julyClubs.csv` Members onto each active club as `previousMembers`; `memberGrowthAbs = current - previous`; `memberGrowthPct` uses the district convention (`prev > 0 ? abs/prev*100 : curr > 0 ? 100 : 0`).
 - **Currency Conversion & Integer Rounding:**
   - Exchange rates are configured in `scripts/generate_dashboard_data.js` via `CURRENT_EXCHANGE_RATE` (e.g. `95` INR/USD for current data) and `BASELINE_EXCHANGE_RATE` (`95` INR/USD for July 1st baseline).
   - All club dues and rollups (district, zone, overall) must be converted to whole-number INR using `Math.round(amtUSD * RATE)`. No decimals are stored for INR dues.

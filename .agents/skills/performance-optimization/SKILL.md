@@ -13,12 +13,13 @@ This skill outlines optimization patterns and analytics standards for the dashbo
 - **Tab-on-Demand Data Loading:** Secondary tabs in `GlobalTables.js` (Arrears, Officers, Rotary w/o Rotaract, Rotary w/o Interact, New Clubs, TRF, All Clubs Roster) fetch on demand via `/api/table-data/[tab]` with client-side caching.
   - Keeps initial HTML payload under 600 KB (down from 5.8 MB), a 90% reduction.
   - Initial gzipped transfer drops to ~45 KB.
-- **TopCharts Leaderboard Slicing:** Top charts UI limit selector supports up to 100 items. Server components pass pre-sorted top 100 slices rather than full rosters.
+- **TopCharts Leaderboard Slicing:** Top charts UI limit selector supports up to 100 items. Server components pass pre-sorted top 100 slices rather than full rosters (size boards plus growth % / growth abs boards). Trimmed club payloads must include `previousMembers`, `memberGrowthAbs`, and `memberGrowthPct`.
+- **All Clubs table trim:** `/api/table-data/all_clubs` must include the same July growth fields so Deep Data columns are not zeroed.
 - **O(1) Hash Map Lookups:** Use `getClubMap()` in `lib/api.js` for instant hash map lookups on `/club/[clubId]` instead of scanning `all_clubs.json`.
 
 ## Cloudflare Proxy & Netlify Edge Caching
 
-- **Edge Cache Headers:** API routes and table data endpoints serve `Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800` with `Netlify-Vary: query`.
+- **Edge Cache Headers:** API routes and table data endpoints serve `Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800` with `Netlify-Vary: query`. Client tab cache uses `schemaVersion` (e.g. `v2` for all_clubs/terminated growth fields) so field additions invalidate without shortening CDN TTL.
 - **Cloudflare Synergy:** Cloudflare proxy caches responses across 300+ global edge nodes, serving repeat requests in under 25ms and reducing serverless function invocations by over 90%.
 
 ## Lazy Tab & Table Mounting

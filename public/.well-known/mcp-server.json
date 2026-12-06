@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "mcpEndpoint": "https://insights.rsamdio.org/api/mcp",
   "sseEndpoint": "https://insights.rsamdio.org/sse",
   "protocolVersion": "2025-11-25",
@@ -12,9 +12,9 @@
     "2026-07-28"
   ],
   "name": "Rotaract Insights",
-  "description": "Open analytics API for Rotaract and Rotary across South Asia (RI Zones 4, 5, 6, and 7). Covers Rotary districts, Rotaract clubs, financial compliance, TRF giving, Interact statistics, and worldwide rankings.",
-  "tools": 14,
-  "resources": 8,
+  "description": "Open analytics API for Rotaract and Rotary across South Asia (RI Zones 4, 5, 6, and 7). Covers Rotary districts, Rotaract clubs, membership growth vs July 1, live financial compliance, full-roster July terminations (including Cohort Other), TRF giving, Interact statistics, and worldwide rankings.",
+  "tools": 15,
+  "resources": 9,
   "prompts": 4,
   "capabilities": {
     "tools": true,

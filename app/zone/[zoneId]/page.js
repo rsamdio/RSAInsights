@@ -512,7 +512,7 @@ export default async function ZonePage({ params, searchParams }) {
         reportPct: d.total > 0 ? (d.reported / d.total) * 100 : 0
     })).filter(d => d.total > 0);
 
-    // Build optimized club payload for member leaderboards (Overall, Community, University)
+    // Build optimized club payload for member + growth leaderboards (Top Charts limit selector up to 100)
     const topOverall = [...filteredAllClubsData]
         .sort((a, b) => Number(b['Total Reported Members'] || 0) - Number(a['Total Reported Members'] || 0))
         .slice(0, 100);
@@ -524,20 +524,31 @@ export default async function ZonePage({ params, searchParams }) {
         .filter(c => (c['Rotaract Club Base'] || '').toString().toLowerCase().includes('university'))
         .sort((a, b) => Number(b['Total Reported Members'] || 0) - Number(a['Total Reported Members'] || 0))
         .slice(0, 100);
+    const withJulyMembers = filteredAllClubsData.filter(c => Number(c.previousMembers || 0) > 0);
+    const topGrowthPct = [...withJulyMembers]
+        .sort((a, b) => Number(b.memberGrowthPct || 0) - Number(a.memberGrowthPct || 0))
+        .slice(0, 100);
+    const topGrowthAbs = [...withJulyMembers]
+        .sort((a, b) => Number(b.memberGrowthAbs || 0) - Number(a.memberGrowthAbs || 0))
+        .slice(0, 100);
 
     const leaderboardClubsMap = new Map();
-    [...topOverall, ...topComm, ...topUniv].forEach(c => {
+    const upsertLeaderboardClub = (c) => {
         const id = c['Club ID'] || c['Rotaract Club ID'];
-        if (id && !leaderboardClubsMap.has(id)) {
-            leaderboardClubsMap.set(id, {
-                'Club ID': id,
-                'Club Name': c['Club Name'] || c['Rotaract Club Name'],
-                'District': c['District'],
-                'Rotaract Club Base': c['Rotaract Club Base'],
-                'Total Reported Members': c['Total Reported Members'] || 0
-            });
-        }
-    });
+        if (!id) return;
+        if (leaderboardClubsMap.has(id)) return;
+        leaderboardClubsMap.set(id, {
+            'Club ID': id,
+            'Club Name': c['Club Name'] || c['Rotaract Club Name'],
+            'District': c['District'],
+            'Rotaract Club Base': c['Rotaract Club Base'],
+            'Total Reported Members': c['Total Reported Members'] || 0,
+            previousMembers: Number(c.previousMembers ?? 0),
+            memberGrowthAbs: Number(c.memberGrowthAbs ?? 0),
+            memberGrowthPct: Number(c.memberGrowthPct ?? 0)
+        });
+    };
+    [...topOverall, ...topComm, ...topUniv, ...topGrowthPct, ...topGrowthAbs].forEach(upsertLeaderboardClub);
     const leaderboardClubsData = Array.from(leaderboardClubsMap.values());
 
     const jumpItems = [

@@ -1,0 +1,2752 @@
+Zone,District,Club ID,Club Name,Members
+4,3011,5141,New Delhi,58
+4,3011,5211,Delhi South,27
+4,3011,84694,N.S.I.T. Regency,24
+4,3011,88674,Galgotia Educational Institute,12
+4,3011,88900,Sri Guru Gobind Singh College of Commerce,22
+4,3011,89542,DTU Regency,33
+4,3011,91072,Shri Aurobindo College,12
+4,3011,212618,Delhi Rajdhani,24
+4,3011,212955,Indira Gandhi Delhi Technical University for Women,32
+4,3011,212976,Delhi Janak,12
+4,3011,213097,Young Visionaries,3
+4,3011,214806,The North'Cap University,26
+4,3011,215103,Visioners League,19
+4,3011,215193,Davim Faridabad,22
+4,3011,215722,Saksham,15
+4,3011,216041,College of Vocational Studies,17
+4,3011,216061,Maharaja Agarsain,5
+4,3011,216303,N D I M,7
+4,3011,217240,Delhi Elite,18
+4,3011,217446,Delhi Philanthropists,8
+4,3011,217456,Young Souvenirs,13
+4,3011,217457,DPSRU,57
+4,3011,217706,Ramanujan College,34
+4,3011,218073,DUSC,25
+4,3011,218201,Ingenious Minds,37
+4,3011,218427,Faridabad Aravalli,40
+4,3011,218552,Rever,15
+4,3011,218560,Sushant University,31
+4,3011,8823269,Unified Spirits,16
+4,3011,8823523,Apeejay Stya University-Gurugram,15
+4,3011,8823652,Delhi South Central,30
+4,3011,8823679,Meraki,18
+4,3011,8823740,Guru Tegh Bahadur Institute of Technology,4
+4,3011,8824348,Delhi-Pankh,14
+4,3011,8824372,Resilience,18
+4,3011,8824525,Trinity Institute Dwarka,6
+4,3011,8825068,Virasat,2
+4,3011,8825072,Delhi Ehsaas,20
+4,3011,8825116,Delhi MAIMS,40
+4,3011,8825160,Delhi Yuva,23
+4,3011,8825852,Delhi Dynamic Leaders,27
+4,3011,8826105,Delhi Midtown Maitreyi,22
+4,3011,8826151,Shaheed Bhagat Singh College,25
+4,3011,8826153,Delhi South East,29
+4,3011,8826199,Delhi Genesis Midwest,11
+4,3011,8826337,Sri Guru Tegh Bahadur Khalsa College,11
+4,3011,8826360,Don Bosco Institute of Technology (Sankalp),2
+4,3011,8826403,"Lady Shri Ram College, New Delhi",18
+4,3011,8826443,Delhi Phoenix Midwest,1
+4,3011,8826450,Delhi Valiant Midwest,26
+4,3011,8826451,KR Manglam University,2
+4,3011,8826452,Delhi Allure Midwest,16
+4,3011,8826477,Starex University,9
+4,3011,8826543,Activa Delhi IHE,45
+4,3011,8826601,Delhi Heights,28
+4,3011,8826620,World Without Childhood Blindness,13
+4,3011,8826646,Lakshmibai College,33
+4,3011,8826684,IILM University Gurugram,8
+4,3011,8826750,"GD Goenka University, Sohna",26
+4,3011,8826826,Dronacharya Govt. College (Gurugram),12
+4,3011,8826848,Indraprastha College For Women (DU),12
+4,3011,8826897,Jagannath Institute of Management Sciences,23
+4,3011,8827485,National Association for Blind,17
+4,3011,8827498,Delhi Genesis,15
+4,3011,8827666,Delhi Nexus,10
+4,3011,8827668,SGT University,27
+4,3011,8827675,Shri Ram College of Commerce,16
+4,3011,8828087,Galgotias University,21
+4,3011,8828216,Kirori Mal College,16
+4,3011,8828423,Delhi Capital Circle,17
+4,3012,89636,Delhi School of Professional Study & Research,6
+4,3012,91079,O.P. Jindal Global University,14
+4,3012,212235,G.I. Bajaj Institute of Technology & Management,15
+4,3012,213222,Noida Youth,27
+4,3012,213233,Capital City New Delhi,13
+4,3012,214267,DRISHTI' Bhagwan Parshuram Institute of Technology,6
+4,3012,214944,PGDAV (Eve) College,13
+4,3012,215308,ABES Sapphire,2
+4,3012,215327,USME,18
+4,3012,215549,Ram Eesh Institute,1
+4,3012,216062,"Jagannath International Management School, Vasant Kunj",2
+4,3012,216147,Physiotherapy Scholars,3
+4,3012,216150,Verve,7
+4,3012,216304,Shaheed Sukhdev College of Business,7
+4,3012,216961,Ashoka Artisans,11
+4,3012,217052,Hansraj College,8
+4,3012,218044,GVM ITM,5
+4,3012,218274,Sonepat,5
+4,3012,218612,Delhi Royals,1
+4,3012,222263,Ghaziabad Prime,1
+4,3012,222285,Delhi Achievers,1
+4,3012,8823168,Shatabdi Elite,1
+4,3012,8823169,Dyal Singh College,10
+4,3012,8823174,Ghaziabad Metro,1
+4,3012,8823176,Ardent Creators,10
+4,3012,8823178,Delhi Regals,1
+4,3012,8823185,Delhi Capitol,2
+4,3012,8823373,Delhi Vibrance,8
+4,3012,8823374,Delhi Pegasus,10
+4,3012,8823738,Delhi Ananta,1
+4,3012,8823777,O.P. Jindal Global University Alumnus,1
+4,3012,8824011,Rishihood University,1
+4,3012,8824093,Vaishali Excellence,1
+4,3012,8824849,Ghaziabad Golf Links,1
+4,3012,8824852,Noida Gen Z,2
+4,3012,8824892,Ghaziabad Ideal Umang,11
+4,3012,8824922,Ganaur,1
+4,3012,8825114,Delhi North,13
+4,3012,8825455,Shaheed Bhagat Singh Evening College,4
+4,3012,8825931,Ideal Institute of Management and Technology,6
+4,3012,8826904,Ashoka University Youth,4
+4,3012,8827082,Delhi Institute of Higher Education,27
+4,3012,8827379,IPEM Group of Institutions Ghaziabad,22
+4,3012,8827464,Noida Institute of Engineering and Technology,12
+4,3012,8827649,Delhi Metropolitan Education,26
+4,3012,8827656,Delhi Shahadra,12
+4,3012,8827670,Gita Vidya Mandir Girls College,19
+4,3012,8827801,Delhi Rohini Saanjh,2
+4,3012,8827880,Delhi City Nirvana,5
+4,3012,8827895,Miranda House,12
+4,3012,8827915,Sri Ramaswamy Memorial University,12
+4,3012,8827939,Delhi Mayur Vihar,16
+4,3012,8828188,Delhi,4
+4,3053,5809,Bikaner,27
+4,3053,215692,IIT Jodhpur,2
+4,3053,215911,Gwalior Youth,11
+4,3053,215918,Gwalior City,12
+4,3053,217296,Alwar Hope,15
+4,3053,217715,Prestige Gwalior,25
+4,3053,217718,III TM GWALIOR,3
+4,3053,217776,Bikaner Marudhara,12
+4,3053,218242,Datia,7
+4,3053,8823242,Achiever Point Morena,3
+4,3053,8823340,Gwalior Shine,17
+4,3053,8823917,Bhiwadi Falcons,22
+4,3053,8824019,Vyas Dental College and Hospital,1
+4,3053,8824252,Gwalior Mahanagar,13
+4,3053,8824877,RNB Global University,19
+4,3053,8825811,Jodhana,20
+4,3053,8826137,"Aryan College, Ajmer",19
+4,3053,8826146,Bikaner Thar,18
+4,3053,8826545,Jodhpur Jagrati,15
+4,3053,8827719,Ajmer Force,15
+4,3053,8827761,Swami Keshwanand Rajasthan Agricultural University,21
+4,3053,8828069,Bharatpur Beats,30
+4,3053,8828086,Morena Mavericks,9
+4,3055,5671,Visnagar,23
+4,3055,5699,Patan,19
+4,3055,5705,Palanpur,22
+4,3055,5747,Kankaria,15
+4,3055,5829,Anjar,19
+4,3055,42417,Gandhidham,21
+4,3055,60137,Midtown Bhuj,15
+4,3055,67365,Vijapur,6
+4,3055,74890,Ahmedabad Zankar,1
+4,3055,91134,Sabarmati,14
+4,3055,91339,Pandit Deendayal Energy University,26
+4,3055,92173,Mundra,44
+4,3055,213279,Ahmedabad Prahladnagar,20
+4,3055,213985,Ahmedabad Midtown,38
+4,3055,213987,Ahmedabad Supreme,14
+4,3055,214130,Ahmedabad Emerald,13
+4,3055,215326,L.D.C.E.,16
+4,3055,215511,Ahmedabad Suryoday,1
+4,3055,216034,Aadarsh Ahmedabad,3
+4,3055,216107,Kadi,17
+4,3055,216309,"DNP Arts and Commerce College, Deesa",3
+4,3055,217174,G I T (Gandhinagar Institute of Technology),1
+4,3055,217372,Indus University,18
+4,3055,217802,GLS Institute of Design,1
+4,3055,218141,Ahmedabad Asmita,10
+4,3055,218251,Deesa,8
+4,3055,218344,Palanpur Youth Town,3
+4,3055,218424,Ahmedabad Transcend,14
+4,3055,218476,Abu Road,3
+4,3055,8823490,Balotra,1
+4,3055,8824147,Ahmedabad West Blind,13
+4,3055,8824233,Divine Samarpan,1
+4,3055,8824345,Ahmedabad Metro,8
+4,3055,8824795,Radhanpur,1
+4,3055,8825060,Ahmedabad Eleos,9
+4,3055,8825129,Unjha,15
+4,3055,8825131,New L.J.I.E.T.,16
+4,3055,8825796,Ahmedabad Elysium,18
+4,3055,8826101,Gandhidham Yuvas,19
+4,3055,8826242,Gandhinagar Gift City,4
+4,3055,8826453,Jalore Yuva,10
+4,3055,8826748,Ahmedabad Zen,4
+4,3055,8826753,Ahmedabad Bopal,5
+4,3055,8827138,Sarvam Ahmedabad,17
+4,3055,8827431,B J Medical College and Civil hospital (Ahmedabad),17
+4,3055,8827436,Ahmedabad Skyline Stars,18
+4,3055,8827440,Ahmedabad Harmony,25
+4,3055,8827712,Ahmedabad Vasna Young,19
+4,3055,8828109,Barmer Youth,18
+4,3055,8828218,Ahmedabad Majestic,13
+4,3055,8828234,Ahmedabad NextGen,15
+4,3055,8828255,Deesa Divine Youth,12
+4,3055,8828294,Ahmedabad Majesty Stars,12
+4,3056,5771,Jaipur,3
+4,3056,92012,Yuva Bhardwaj Foundation,4
+4,3056,214765,Ignite Pali,12
+4,3056,218423,Bundi Veer Kumbha,2
+4,3056,218514,Brij Nagar Jhalawar,1
+4,3056,218579,Ahan,1
+4,3056,218714,Dudu,1
+4,3056,8823270,Jaipur Bapu Nagar,3
+4,3056,8823491,Rajasthan Dental College,10
+4,3056,8824024,Aravali Institute of Technical Studies,1
+4,3056,8825035,Aishwarya Udaipur,8
+4,3056,8825834,Rising Stars Pali,9
+4,3056,8825907,"Swami Keshvanand Institute of Technology, Management and Gramothan",5
+4,3056,8826294,Aayojan School of Architecture-Jaipur,15
+4,3056,8826747,Udaipur Aishwarya Drishty,12
+4,3056,8827009,Doomshell Academy of Advance Computing,13
+4,3056,8827193,Manipal University Jaipur,10
+4,3056,8827750,Bhilwara,20
+4,3056,8827881,Shri Mahaveer College,18
+4,3056,8828049,Pali,14
+4,3056,8828307,Kota North Gen Z,12
+4,3056,8828483,Jaipur Royal,12
+4,3056,8828529,Citizen GenZ,33
+4,3070,6147,Gujranwala Guru Nanak Khalsa College,10
+4,3070,84723,Jammu City,3
+4,3070,88469,Apeejay College of Fine Arts,4
+4,3070,91290,Dronacharya College,3
+4,3070,215082,Ludhiana North,14
+4,3070,216556,"Govt. College for Girls, Ludhiana",3
+4,3070,216574,Amritsar-Nectar,21
+4,3070,217559,"Khalsa College for Women, Ghumar Mandi",2
+4,3070,217560,"Swami Ganga Giri Janta Girls College, Raikot",4
+4,3070,218271,Kapurthala Heritage,5
+4,3070,222319,Bilaspur,1
+4,3070,8823285,Sunder Nagar,1
+4,3070,8823392,Mandi,1
+4,3070,8823443,MLSM College Sunder Nagar,1
+4,3070,8823989,Amritsar West,9
+4,3070,8823995,Dharamshala Central,1
+4,3070,8824099,S.S.S.S. College Of Commerce For Women,25
+4,3070,8824152,AIMETC,1
+4,3070,8824195,Akhnoor Supreme,19
+4,3070,8824259,"Medicos RPGMC Tanda, Kangra",1
+4,3070,8824275,Adampur City,6
+4,3070,8824287,"Khalsa College, Amritsar",19
+4,3070,8824322,Mount Himalayas,8
+4,3070,8824325,Vallabhian,1
+4,3070,8824403,Pt. Mohan Lal S.D. College,3
+4,3070,8824955,Khalsa College for Women Amritsar,22
+4,3070,8825721,Lovely Professional University,21
+4,3070,8826790,Chief Khalsa Diwan International Nursing College,12
+4,3070,8826889,Prem Chand Markanda SD College,12
+4,3070,8826909,Kanhya Lal Butail Dayanand Anglo Vedic College for Girls (Palampur),12
+4,3070,8827136,"CSK Himachal Pradesh Krishi Vishvavidyalaya, Palampur",53
+4,3070,8828105,Ludhiana Supporter,9
+4,3070,8828296,Arya Girls College Pathankot,21
+4,3070,8828375,Hindu College Amritsar,12
+4,3080,6231,Chandigarh,61
+4,3080,6305,Ladwa,26
+4,3080,6357,Chandigarh Midtown,36
+4,3080,43141,Chandigarh Shivalik,55
+4,3080,82399,Chandigarh Himalayan,31
+4,3080,87328,Waknaghat,30
+4,3080,88990,S.D. College Ambala Cantt.,25
+4,3080,89525,Guru Nanak Khalsa College,17
+4,3080,89633,Soaring Monks Chandigarh,25
+4,3080,90878,DAV College Ambala City,5
+4,3080,212375,Yamuna Nagar Riviera,14
+4,3080,213191,Shimla Midtown,19
+4,3080,213193,Yamunanagar,40
+4,3080,214395,S D College Chandigarh,216
+4,3080,216059,Punjab Engineering College,38
+4,3080,216132,Guru Nanak Institutes (GNITM),11
+4,3080,216403,"D.A.V. (C) Dental, Yamuna Nagar",39
+4,3080,218134,Guru Gobind Singh College for Women,17
+4,3080,218443,Bhakra Nangal,17
+4,3080,218463,Panchkula Beautiful,181
+4,3080,218610,TIET,33
+4,3080,218740,Law College Dehradun U U,6
+4,3080,8823200,"Avyanna, Roorkee",16
+4,3080,8823358,DAV College for Girls Yamuna Nagar,17
+4,3080,8823498,"Govt. Dental College, Shimla",15
+4,3080,8823778,Positive Abilities,6
+4,3080,8824189,Legis Social,68
+4,3080,8824396,Sri Guru Gobind Singh College,21
+4,3080,8824883,Doon Shivalik Hills,1
+4,3080,8825136,Mohali City,10
+4,3080,8825274,HPNLU Shimla,48
+4,3080,8825600,Rayat College of Law,35
+4,3080,8825997,"Dev Samaj College for Women, Sector 45, Chandigarh",9
+4,3080,8826040,Chandigarh University Central,56
+4,3080,8826107,Chandigarh University,15
+4,3080,8826254,Panipat Institute of Engineering and Technology (PIET),12
+4,3080,8826331,University College of Business Studies,12
+4,3080,8826489,Panjab University Champions,13
+4,3080,8826494,Global Research Group of Institutions Radaur,12
+4,3080,8826498,Noble Nexus,9
+4,3080,8826616,Medserve Rotaract Chandigarh,34
+4,3080,8826691,Kurukshetra,18
+4,3080,8826722,AIMS Mohali,89
+4,3080,8826767,Kalka Heritage,2
+4,3080,8826813,Amity University Mohali,95
+4,3080,8826941,Government College Ropar,36
+4,3080,8827206,IMS Unison University Dehradun,12
+4,3080,8827250,Chandigarh Group of College Jhanjeri,73
+4,3080,8827277,Chandigarh Group of College Landran (Mohali),92
+4,3080,8827285,Himachal Institute of Dental Sciences (Paonta Sahib),17
+4,3080,8827310,"College Of Pharmacy, Bela (Ropar)",2
+4,3080,8827314,Maharaja Agrasen College (Jagadhri North),26
+4,3080,8827463,Tricity Social,9
+4,3080,8827465,Pehowa,14
+4,3080,8827466,Roorkee Waves,12
+4,3080,8827484,University Institute of Applied Management Sciences,56
+4,3080,8827496,Ignite Panchkula Greens,46
+4,3080,8827576,Indira Gandhi National College Ladwa,12
+4,3080,8827592,Karnal,13
+4,3080,8827619,Ladwa City,12
+4,3080,8827621,Youth Ambala Central,20
+4,3080,8827637,Doon Ganga Chidderwala,12
+4,3080,8827646,Matu Ram College Ladwa,20
+4,3080,8827657,Rishikesh Queens,12
+4,3080,8827660,Alaknanda Valley,13
+4,3080,8827661,Rishikesh Young Central,12
+4,3080,8827662,Bajrang Institute Rishikesh,12
+4,3080,8827680,JMIT Radaur,14
+4,3080,8827681,Rishikesh Royal,12
+4,3080,8827684,Government College Sanjauli,22
+4,3080,8827776,Arya Kanya Mahavidyalya Shahbad,14
+4,3080,8827896,Chandigarh College of Architecture,16
+4,3080,8828102,B S Negi Mahila Pravidhik Prashikshan Sansthan,21
+4,3080,8828132,Himachal Pradesh University of Legal Studies Nyayapath,31
+4,3080,8828172,Jind Institute of Engineering & Technology (JIET),22
+4,3080,8828297,Guru Nanak Girls College,12
+4,3080,8828298,Narsee Monjee Institute of Management Studies - Chandigarh Campus,20
+4,3080,8828300,D.A.V Institute of Physiotherapy & Rehabilitation,21
+4,3080,8828327,University Institute of Engineering and Technology,12
+4,3080,8828330,Indian Institute of Management – Sirmaur,14
+4,3080,8828333,Open Hands,6
+4,3080,8828522,Sardar Bhagwan Singh University,14
+4,3090,6473,Rajpura,4
+4,3090,90925,Thapar University,107
+4,3090,91088,Nabha Greater,15
+4,3090,91968,Sunam,20
+4,3090,213301,Sriganganagar East,4
+4,3090,213465,Mansa City Royal,14
+4,3090,218346,Hanumangarh,19
+4,3090,218358,City Ganga Nagar Royals,9
+4,3090,218367,Sunam Main,1
+4,3090,218370,Rajpura Greater,1
+4,3090,8823932,Shine-Sunam,2
+4,3090,8824037,Moga City,4
+4,3090,8824401,"Government Bikram College of Commerce, Patiala",5
+4,3090,8824887,Uklana Mandi,8
+4,3090,8825838,Ganganagar Youth,5
+4,3090,8825914,Hanumangarh Pink,14
+4,3090,8826118,Sri Ganganagar Visionaries,6
+4,3090,8826202,Nabha,16
+4,3090,8826709,Midtown Patiala,12
+4,3090,8826809,Surendra Dental College,12
+4,3090,8826879,"District Institute of Education & Training (DIET), Nabha",13
+4,3090,8827007,Nabha Vibrant,2
+4,3090,8827064,Bhiwani Vibrant,4
+4,3090,8827469,Tibbi Pioneering,12
+4,3090,8827473,Pilibanga Pioneering,12
+4,3090,8827534,Sunam Star,14
+4,3090,8827633,Mansa Star Pioneering,12
+4,3090,8828308,Fatehabad Champions,12
+4,3090,8828319,Behbalpur Champions,12
+4,3090,8828322,Hissar Pioneering,12
+4,3090,8828324,Hissar Star Pioneering,12
+4,3090,8828476,Patiala Handicraft,12
+4,3040,71344,Indore Professionals,29
+4,3040,88715,Young Uptown,16
+4,3040,212382,Sheshshayi College,8
+4,3040,212669,IEHE Bhopal,32
+4,3040,212912,College of Veterinary Science,28
+4,3040,213762,Bhopal Shahpura,6
+4,3040,213780,Acropolis Professionals,9
+4,3040,215728,TIT & Science Bhopal,9
+4,3040,215778,Indore Dynamic,1
+4,3040,216153,S V V V,2
+4,3040,217630,Mhow Community,9
+4,3040,217732,Chhindwara,9
+4,3040,218356,E-Club of Indore Royals,26
+4,3040,218416,Indore United,7
+4,3040,218435,E-Club of Indore North,15
+4,3040,8823921,Acropolis Royals,33
+4,3040,8823998,Bhopal Marvels,2
+4,3040,8824098,Indore City-Young Leaders,23
+4,3040,8824425,Prashanti,18
+4,3040,8825107,Manovikas Adarsh Special Educators,8
+4,3040,8825285,Ujjain Greater,5
+4,3040,8825807,Acropolis Civil,8
+4,3040,8825816,Indore Activists,14
+4,3040,8825876,Lake City Bhopal,7
+4,3040,8825896,AcroBusiness Royals,4
+4,3040,8825995,Meghdoot Symbiosis Indore,31
+4,3040,8826333,Madhyanchal Professional University Bhopal,3
+4,3040,8826775,Indore Adarsh Tarang,14
+4,3040,8827443,Ratlam Legacy,12
+4,3040,8827696,Everest Hills Bhopal,14
+4,3040,8827697,Nilgiri Hills Bhopal,12
+4,3040,8827705,"People's College Of Dental Sciences, Bhopal",12
+4,3040,8827717,Vindhyachal Hills Bhopal,12
+4,3040,8827718,Sahyadri Hills Bhopal,12
+4,3040,8827720,Trikuta Hills Bhopal,13
+4,3040,8827721,Satpura Hills Bhopal,12
+4,3040,8827722,Shivalik Hills Bhopal,12
+4,3040,8827723,Eastern Hills Bhopal,12
+4,3040,8827724,Himalaya Hills Bhopal,11
+4,3040,8827876,Chhindwara City,15
+4,3040,8827996,Government College of Dentistry (Indore),31
+4,3060,5857,Vapi,23
+4,3060,5869,Umbergaom,20
+4,3060,5881,Surat Community,11
+4,3060,5963,Dhulia,29
+4,3060,5981,Valsad,28
+4,3060,5993,Bharuch,24
+4,3060,43098,Bhavnagar (Youth),69
+4,3060,49489,Surat East,256
+4,3060,80072,Shindkheda,2
+4,3060,86526,Wadhwan City,12
+4,3060,89451,Vadodara,11
+4,3060,89948,Jamnagar,50
+4,3060,89957,Bhavnagar Royal,31
+4,3060,91199,Surat Diamond City,25
+4,3060,91857,Vadodara Sayajinagari,16
+4,3060,212234,Anand Round Town,56
+4,3060,212381,Mahemdabad,30
+4,3060,212862,Vapi Riverside`,18
+4,3060,213281,Halvad,7
+4,3060,213392,GCET College,2
+4,3060,213467,Narmada Nagari  (Community Based),9
+4,3060,214057,Dhule Cross Road,32
+4,3060,214090,Junagadh,72
+4,3060,214369,Navsari Young Turks,32
+4,3060,214370,Harijyot,16
+4,3060,214583,Swami Vivekanand Homoeopathic Medical College,15
+4,3060,215199,Tarsadi Kosamba,27
+4,3060,215263,Rajkot,38
+4,3060,215372,Jamnagar Smile,12
+4,3060,215922,Bardoli,21
+4,3060,217188,Amreli Gir,21
+4,3060,217712,NANDNAGARI,8
+4,3060,217851,Surendranagar,42
+4,3060,218248,TNRAO College,3
+4,3060,218548,Amreli,1
+4,3060,8823225,Ankleshwar,9
+4,3060,8823549,Surat,1
+4,3060,8823936,Karnabhumi Metro,130
+4,3060,8825032,Charusat University,6
+4,3060,8825701,Jamnagar Hope,5
+4,3060,8826458,Bharuch Next,15
+4,3060,8826593,Wadhwan Metro,69
+4,3060,8826599,Vapi Phoenix Beacons,21
+4,3060,8827321,Navapur,15
+4,3060,8827341,Marwadi University,20
+4,3060,8827446,Mahemdabad Femina,16
+4,3060,8827482,Rajkot Legacy,24
+4,3060,8827518,RNG Patel Institute of Technology,13
+4,3060,8827709,Daman,10
+4,3060,8827875,Gujarat Institute of Hotel Management,16
+4,3060,8828523,Nadiad Next,12
+4,3141,7365,Mumbai Mulund South,17
+4,3141,7373,K.C. College,39
+4,3141,7415,Sathaye College,7
+4,3141,7435,Hassaram Rijhumal College of Commerce And Economic,50
+4,3141,7439,Government Dental College,6
+4,3141,7451,Deonar,14
+4,3141,7455,Dahisar Coast,4
+4,3141,7459,Churchgate,14
+4,3141,7465,Bombay West,3
+4,3141,7503,Mumbai Ghatkopar,24
+4,3141,7505,Mumbai Downtown,2
+4,3141,7513,Bombay,6
+4,3141,7517,Andheri,11
+4,3141,42321,Jaihind College,33
+4,3141,42889,R.J. College,13
+4,3141,43378,Narsee Monjee College,14
+4,3141,43442,Parle Tilak Vidyalaya Association's M.L.Dahanukar College of Commerce,31
+4,3141,47609,Bombay Chembur West,14
+4,3141,48641,Hinduja College,8
+4,3141,69205,Mumbai Shivaji Park,25
+4,3141,69323,"Usha Pravin Gandhi College of Arts, Science and Commerce",9
+4,3141,83636,DTSS College of Commerce,2
+4,3141,84117,Bombay Hills South,3
+4,3141,88252,Lala Lajpat Rai College of Commerce,34
+4,3141,88864,Fr. Conceicao Rodrigues College of Engineering,8
+4,3141,88876,Bombay Juhu Beach,5
+4,3141,89259,SIES College Sion (W),9
+4,3141,90067,S.P.I.T.,1
+4,3141,90344,Ramnarain Ruia College,9
+4,3141,90351,Mumbai Bandra Kurla Complex,15
+4,3141,90444,Maniben Nanavati Women's College,65
+4,3141,90680,Palghar,21
+4,3141,90867,Khandwala College,12
+4,3141,90868,Bombay Northwest-Malad,3
+4,3141,90917,Adv. Balasaheb Apte College of Law,1
+4,3141,91040,Bombay Uptown,18
+4,3141,91260,G.N. Khalsa College,10
+4,3141,91371,Wilson College,22
+4,3141,91947,Mumbai Anchors,15
+4,3141,92132,NMIMS' Anil Surendra Modi School of Commerce,22
+4,3141,92272,Mulund Hill View,10
+4,3141,212512,S.P.N. Doshi Womens College,23
+4,3141,212558,Lotus College of Optometry,8
+4,3141,212610,Bombay Queens Town,7
+4,3141,212623,Bombay Hanging Garden,58
+4,3141,213037,Mulund Hills,25
+4,3141,213174,King's Circle Matunga,8
+4,3141,213245,Mumbai Salt City,8
+4,3141,213286,Ghanshyamdas Saraf College,13
+4,3141,213377,Thadomal Shahani Engineering College,5
+4,3141,213470,Bombay Kandivli,12
+4,3141,213632,VES College of Pharmacy,19
+4,3141,213639,Mumbai Western Elite,54
+4,3141,213901,Vikhroli,5
+4,3141,214378,St. Mathew's Jr. College,3
+4,3141,214435,Sophia College for Women,18
+4,3141,214699,Borivali Heights,27
+4,3141,214812,Bombay Airport,21
+4,3141,215091,IBS Mumbai,24
+4,3141,215156,Prabhavati Padamshi Soni International Jr. College,15
+4,3141,215309,TCET,17
+4,3141,215349,Sinhgad College,27
+4,3141,215365,Nirmala Niketan,7
+4,3141,215384,Worli Lalbaug,5
+4,3141,215636,Northern Suburbs,9
+4,3141,215988,K.E.S College of Commerce and Economics,3
+4,3141,216121,SIES Sion (East),14
+4,3141,216900,Mumbai Sky City,5
+4,3141,217247,Pearl Mumbai,14
+4,3141,217272,S P C E,2
+4,3141,217533,SNDT College,3
+4,3141,217563,Bombay Mid-Town,30
+4,3141,217638,"Universal College of Engineering, Vasai",38
+4,3141,218120,Mumbai Wadala East,5
+4,3141,218293,Mumbai Nariman Point,45
+4,3141,218326,Indian Institute of Management Mumbai,4
+4,3141,218327,Bombay Pier,53
+4,3141,218330,Medicrew,16
+4,3141,218430,M V Mandali's Colleges of Commerce and Science,17
+4,3141,218484,Anjuman Islam Saiftaybji,3
+4,3141,218485,Sydenham College,8
+4,3141,218512,Mumbai Ghatkopar West,9
+4,3141,218546,DGMC/Deviprasad Goenka Management College of Media Studies,13
+4,3141,222307,Mumbai Jewels,13
+4,3141,8823184,Singapore International School,3
+4,3141,8823214,Vivek College of Commerce,12
+4,3141,8823527,Bombay Mulund Valley,1
+4,3141,8823586,ISME,34
+4,3141,8823706,Mumbai Marvels,6
+4,3141,8823750,MMK College,3
+4,3141,8823869,Amity Global Business School,3
+4,3141,8823907,Mumbai Elegant,5
+4,3141,8824026,Bombay Teachers Training College,1
+4,3141,8824122,SOBO,2
+4,3141,8824179,Jalan College,10
+4,3141,8824218,Parleshwar GenZ,14
+4,3141,8824428,Kapol Vidyanidhi College,1
+4,3141,8824998,Mumbai Nova,8
+4,3141,8825090,Valia C L College of Commerce and Valia L C College of Arts,15
+4,3141,8825352,NSS College Tardeo,8
+4,3141,8825353,Mumbai Lakers,19
+4,3141,8825387,Mithibai College,10
+4,3141,8825854,Podar World College,27
+4,3141,8825948,Thakur College of Science and Commerce,18
+4,3141,8826054,Chandivali Mumbai,17
+4,3141,8826354,DY Patil International School,16
+4,3141,8826490,Mumbai Greens,15
+4,3141,8826678,LS Raheja School of Architecture,39
+4,3141,8826739,Mumbai Medico Marvels,41
+4,3141,8826741,Virar,18
+4,3141,8826792,Bhavna Trust Degree College,3
+4,3141,8826859,Bhavan's College,15
+4,3141,8827100,Principal K. M. Kundnani College of Pharmacy,18
+4,3141,8827127,JES College - Parivartan,20
+4,3141,8827159,Mumbai JVPD,20
+4,3141,8827497,Mumbai Southern Empire,9
+4,3141,8827651,IHM Mumbai,6
+4,3141,8827742,"Gokhale Education Society’s Arts, Commerce & Science College",12
+4,3141,8827983,Navneet College,27
+4,3141,8827998,Bombay Film City,9
+4,3141,8828011,Mulund College of Commerce,4
+4,3141,8828042,Mumbai Versova,17
+4,3141,8828263,Shri MD Shah Mahila College of Arts and Commerce,14
+4,3141,8828515,Laxmichand Golwala College of Commerce & Economics,14
+4,3142,7391,Thane Hills,26
+4,3142,7399,Thane North,29
+4,3142,7417,Navi Mumbai,27
+4,3142,7449,Dombivli,12
+4,3142,7519,Ambarnath,7
+4,3142,42507,"S.I.E.S. (Nerul) College of Arts, Science, & Commerce",22
+4,3142,71343,Hiranandani Estate,5
+4,3142,77079,Bharati Vidyapeeth Belapur,12
+4,3142,80490,Navi Mumbai Hillside,8
+4,3142,83413,B. K. Birla College,27
+4,3142,85652,Dombivli Midtown Youth,7
+4,3142,89153,Saraswati College,31
+4,3142,89852,Thane Suburban,27
+4,3142,90266,Ulhasnagar Sapna Garden,24
+4,3142,90349,Dombivli East,18
+4,3142,90376,Thane North End,11
+4,3142,91070,Ambarnath East,15
+4,3142,91529,Dombivli Sun City,12
+4,3142,91652,Thane Downtown,31
+4,3142,91727,Navi Mumbai Industrial Area (RONMID),6
+4,3142,213296,Smart City Navi Mumbai,16
+4,3142,213341,Bharati Vidyapeeth Sunrise,12
+4,3142,213983,New Bombay Seaside,31
+4,3142,214443,Singhania School,6
+4,3142,215136,Thane East,13
+4,3142,215455,K.C. College of Engineering and Management Studies and Research,23
+4,3142,216273,NMIMS Sunrise,226
+4,3142,216651,DYPSBB Satellite City,28
+4,3142,216993,Ambernath Smart City,6
+4,3142,217042,"CHM College, Ulhasnagar",5
+4,3142,217109,Thane Creekside,7
+4,3142,218632,Thane,13
+4,3142,218662,Navi Mumbai Sunrise,19
+4,3142,8823355,D Y Patil University School of Pharmacy,6
+4,3142,8823945,Achievers College,15
+4,3142,8824182,Thane Greenspans,9
+4,3142,8824563,Navi Mumbai Samaritans,5
+4,3142,8824583,Amaara Thane,8
+4,3142,8824627,NRI Complex,1
+4,3142,8825127,Dombivli Downtown,12
+4,3142,8825217,New Kalyan,12
+4,3142,8825257,S. K. College Millennium City,39
+4,3142,8825626,Thane Titans,14
+4,3142,8825851,New Bombees,5
+4,3142,8825966,New Dombivli,7
+4,3142,8826653,Tilak College Navi Mumbai,15
+4,3142,8826812,Navi Mumbai Nexus,15
+4,3142,8826836,Badlapur Smart City,18
+4,3142,8827232,Thane Royales,11
+4,3142,8827239,Kalyan Heritage City,13
+4,3142,8827597,Indala Group of Institutions,20
+4,3142,8827803,Lekarz (DY Patil School of Medicine),15
+4,3142,8827810,Hiranandani Legends,5
+4,3142,8827841,Kalyan West,20
+4,3142,8827868,Shivajirao S. Jondhale College of Engineering,21
+4,3142,8828114,Dnyan Ganga College of Pharmacy,20
+4,3142,8828377,SIES Graduate School of Technology,27
+5,2981,91146,A.V.C. Polytechnic College,3
+5,2981,213168,M.R.G. Arts College Mannargudi,2
+5,2981,215940,Vaigarai Community College,1
+5,2981,217173,Avvaiyar Govt. College for Women,1
+5,2981,217306,SJCET Thanjavur,1
+5,2981,217307,Thanjavur AVASC,1
+5,2981,217466,STET Women's College,1
+5,2981,217505,Engineering and Technology Annamalai Nagar,1
+5,2981,217623,PRPOLY,1
+5,2981,217629,PRIST,1
+5,2981,217698,PERUNTHALAIVAR KAMARAJAR COLLEGE OF EDUCATION,1
+5,2981,217872,"Dr. Kalam Polytechnic College, Avanam",1
+5,2981,218035,CSM College of Arts & Science,1
+5,2981,218166,Venkateswara Educational Institutions,1
+5,2981,218694,Meyyathur,1
+5,2981,218701,Bhuvanagiri Ragavendhra,1
+5,2981,8823534,"Bharathidasan Government College for Women, Puducherry",1
+5,2981,8823721,Sri Venkateshwara College of Engineering & Technology,1
+5,2981,8823811,Idhaya College of Arts & Science for Women,1
+5,2981,8823823,"Bon Secours Arts & Science College For Women, Mannargudi",1
+5,2981,8823979,Pondicherry Beachtown,1
+5,2981,8823990,Pondicherry River,1
+5,2981,8824022,Arvindar Arts and Science College,1
+5,2981,8824108,Mother Teresa Nursing College,1
+5,2981,8824119,Pondicherry Engineering College,1
+5,2981,8824121,Saradha Gangadharan College,1
+5,2981,8824167,Konagarnadu Sakthi,1
+5,2981,8824168,Pattukkottai,1
+5,2981,8824169,Pondicherry Cosmos,1
+5,2981,8824268,"PS.PT MGR Govt Arts and Science College, Puthur",1
+5,2981,8824269,Best Arts and Science College,1
+5,2981,8824272,Srinivasa Subbaraya Government Polytechnic College,1
+5,2981,8824273,Vasanthamurugu Polytechnic College,1
+5,2981,8824298,Physiotherapy SBV University,2
+5,2981,8824315,Vivekanandha Arts & Science College for Women,1
+5,2981,8824468,Marutu Pandiyar College,1
+5,2981,8824471,Sri Venkateshwaraa Medical College Hospital & Research Centre,1
+5,2981,8824582,Sri Raghavendra School of Nursing,1
+5,2981,8824590,B.P.J College of Arts & Science,1
+5,2981,8824648,Bharath College of Science & Management,1
+5,2981,8824653,Kurinjipadi,1
+5,2981,8824654,Sir Issac Newton College of Engineering and Technology,1
+5,2981,8824656,A.D.M. College for Women,1
+5,2981,8824780,Indirani College Of Nursing,1
+5,2981,8824787,Prime College of Architecture and Planning,1
+5,2981,8824847,Aarupadai Veedu Medical College & Hospital,1
+5,2981,8824848,Pondicherry Celebrities,3
+5,2981,8824874,Bon Secours-Literati,1
+5,2981,8825000,National Institute of Technology Puducherry,1
+5,2981,8825010,M R K Arts and Science College,1
+5,2981,8825011,Vadalur Poosalikuppam,1
+5,2981,8825038,Dhamapuram Adhinam Arts College,1
+5,2981,8826662,God City Kumbakonam,15
+5,2981,8827706,Indira Gandhi Medical College & Research Institute,26
+5,2981,8827767,Cuddalore Waves,17
+5,2981,8827972,St. Joseph College of Arts and Science Cuddalore,20
+5,2981,8827976,MVIT (MBA) Pondicherry,12
+5,2981,8827978,Kasturba Gandhi Nursing College,21
+5,2981,8828003,A.V.V.M. Sri Pushpam College,19
+5,2981,8828028,Bon Secours College for Women Thanjavur,20
+5,2981,8828177,Dr. M.S. Swaminathan Agricultural College and Research Institute Thanjavur,20
+5,2981,8828361,Pope John Paul II College of Education,12
+5,2981,8828473,Pondicherry Alpha League,21
+5,2981,8828499,Idhaya College for Women Kumbakonam,13
+5,2981,8828530,A. G. Padmavathi College of Nursing,20
+5,2982,68825,Dr. Hahnemann Homeopathy Medical College & Research C.,12
+5,2982,89704,Thiruvalluvar Govt. Arts College,11
+5,2982,92193,Knowledge Institute of Technology,11
+5,2982,215368,Dhirajlal Gandhi College of Technology,3
+5,2982,217206,Jalakandapuram,15
+5,2982,217328,Sri Ayyappa Polytechnic,1
+5,2982,222275,Salem Gugai,19
+5,2982,8824120,Salem Gems,13
+5,2982,8825242,Phoenix Vizhigal,24
+5,2982,8825576,Vinayaka Missions College of Pharmacy,14
+5,2982,8825577,Theivanai Ammal College for Women,12
+5,2982,8825619,Salem Royals,19
+5,2982,8826179,K. S. R. College of Arts and Science for Women,12
+5,2982,8826180,K. S. R. College of Nursing and Allied Health Science,12
+5,2982,8826181,K. S. R. Institute of Dental Science and Research,12
+5,2982,8826183,K. S. Rangasamy College of Technology,12
+5,2982,8826184,K. S. R. College of Engineering,12
+5,2982,8826185,K. S. Rangasamy College of Arts and Science,12
+5,2982,8826186,K. S. Rangasamy Institute of Technology,12
+5,2982,8826204,K. S. R. Institute for Engineering and Technology,13
+5,2982,8826388,Government Arts and Science College Sendamangalam,15
+5,2982,8826466,Hosur Midtown Youngsters,14
+5,2982,8826589,Namakkal,12
+5,2982,8826590,"St. Peter's Medical College, Hospital & Research Institute",75
+5,2982,8826592,Salem Metropolis,11
+5,2982,8826649,Salem Polytechnic College,12
+5,2982,8826803,Salem Midtown,9
+5,2982,8827055,Salem,14
+5,2982,8827068,Salem Central,18
+5,2982,8827145,Jayarani Arts and Science College for Women,32
+5,2982,8827241,Sri Vijay Vidyalaya College of Nursing,20
+5,2982,8827242,Angels College of Education,20
+5,2982,8827246,NKR Government Arts College for Women,21
+5,2982,8827476,Vanavasi,21
+5,2982,8827493,Mettur Grand,12
+5,2982,8827524,Idappadi,17
+5,2982,8827527,Mettur Dam City,15
+5,2982,8827548,SKS College of Nursing,22
+5,2982,8827570,The Kaavery Paramedical Institutions,12
+5,2982,8827624,Kailash Women's College,16
+5,2982,8827700,The Kavery Engineering College,15
+5,2982,8827765,Salem Vysya College,13
+5,2982,8827859,Shri Sowdesvari Women’s College Salem,12
+5,2982,8828031,Mettur Government Arts and Science College,25
+5,2982,8828128,Muruga Polytechnic College,12
+5,2982,8828171,Bharathi Women's College,12
+5,2982,8828432,Hosur,22
+5,3000,5019,National College,9
+5,3000,5057,Karur,26
+5,3000,5061,Jamal Mohamed College,4
+5,3000,5063,Holy Cross College,7
+5,3000,5081,Fatima College,6
+5,3000,47480,Madurai North,24
+5,3000,50296,Bishop Heber College,9
+5,3000,55980,Cauvery College for Women,9
+5,3000,83779,Annai Women's College,3
+5,3000,83898,Chettinad College of Engineering & Tech.,10
+5,3000,86373,Madurai Sivakasi Nadars Pioneer Meenakshi Wom. Coll.,5
+5,3000,86531,Jamal Mohamed College for Women,8
+5,3000,89035,Agriculture College Madurai,20
+5,3000,89500,Government Arts College-Karur,10
+5,3000,90543,Dindigul Rock Fort,9
+5,3000,90984,RC Institution,4
+5,3000,91277,Mahalakshmi Engineering College,3
+5,3000,91278,Lady Doak College Madurai,15
+5,3000,91279,Anna University,15
+5,3000,91605,Thiagarajar College,11
+5,3000,91714,Pandian Saraswathy Yadav Engineering College,4
+5,3000,91794,Arulmurugan Polytechnic College,3
+5,3000,91798,Valluvar College of Science & Management,5
+5,3000,91800,Arulmurugan College of Engineering,3
+5,3000,212346,Madurai Gandhi NMR Subbaraman College for Women,3
+5,3000,212787,J.R. Polytechnic College-Alundur,4
+5,3000,212871,Karur Valalar College of Arts and Science for Women,4
+5,3000,212873,Servite B. Ed,7
+5,3000,212960,Arasu College of Education for Women,3
+5,3000,213044,Sethu Institute of Technology,11
+5,3000,214136,Raja College of Engineering and Technology,5
+5,3000,214597,Kongu College of Arts & Science (women),4
+5,3000,214644,M.S Polytechnic,6
+5,3000,214848,Boiler City Trichy,18
+5,3000,214971,Anna Nagar (OFT),2
+5,3000,215181,Karur Ilanthalir,15
+5,3000,215568,Madurai Elite,4
+5,3000,215928,Mannar Thirumalai Naicker College,3
+5,3000,217254,Sri Amaravathi College of Arts & Science,4
+5,3000,217587,Vijay Institute of Management,13
+5,3000,217904,Arul Anandar College,1
+5,3000,217934,RVS Kumaran Arts & Science College,3
+5,3000,8823943,Madurai Preceptors,24
+5,3000,8824426,"Velammal College Of Engineering & Technology, Madurai",24
+5,3000,8824958,Aranthangi,15
+5,3000,8825175,Agri-Horti Trichy,3
+5,3000,8825306,Sri Bharathi Arts & Science College for Women,10
+5,3000,8825381,Venkateswara College of Education Pudukkottai,4
+5,3000,8825432,Srinivasan College of Arts and Science,12
+5,3000,8825632,Karur Aram,9
+5,3000,8825890,PSNA College of Engg. and Technology,34
+5,3000,8825897,Madurai Medical College,14
+5,3000,8825919,Parvathy's Arts and Science College,7
+5,3000,8825924,Mannar Thirumalai Naicker College (SF),7
+5,3000,8825940,Kongu College,8
+5,3000,8825998,M.A.M. Business School,20
+5,3000,8826092,Servite Arts and Science College for Women,30
+5,3000,8826095,Venkateswara Polytechnic College,8
+5,3000,8826231,Care College of Engineering,29
+5,3000,8826257,Seethalakshmi Ramasamy College,24
+5,3000,8826470,Tiruchirapalli Yara,12
+5,3000,8826499,The Yadava College,15
+5,3000,8826704,Subramanian Polytechnic College,15
+5,3000,8826712,Agricultural Engineering College Kumulur,21
+5,3000,8826721,Perambalur,13
+5,3000,8826737,K.L.N. College of Engineering,3
+5,3000,8826744,Madurai Pandyas,7
+5,3000,8826745,St. Antony's College,15
+5,3000,8826756,Government Arts and Science College for Women Kodaikanal,15
+5,3000,8826761,Mother Teresa Women's University,15
+5,3000,8826764,Trichy Diamonds,13
+5,3000,8826765,Sri Bharathi Engineering College for Women,15
+5,3000,8826776,Pudukkottai Agal,18
+5,3000,8826794,Arulmigu Palaniandavar Arts College for Women,15
+5,3000,8826798,Arulmigu Palaniandavar Polytechnic College,15
+5,3000,8826860,Horticultural College and Research Institute Periyakulam,79
+5,3000,8826902,Pudukkottai Yugan,14
+5,3000,8826919,MSS Wakf Board College,14
+5,3000,8826926,Government Arts and Science College Kappalur,12
+5,3000,8827036,E.M.G. Yadava Women's College,12
+5,3000,8827050,Government Polytechnic College Gandarvakottai,14
+5,3000,8827090,Queens College of Arts and Science for Women,15
+5,3000,8827092,N.M.S S. Vellaichamy Nadar College,15
+5,3000,8827095,N.M.S. Sermathai Vasan College For Women,15
+5,3000,8827101,Glanis,15
+5,3000,8827165,Thiagarajar College of Engineering,3
+5,3000,8827221,Madurai Institute of Social Sciences,14
+5,3000,8827254,SACS MAVMM Engineering College,15
+5,3000,8827360,Trichy Celestial,14
+5,3000,8827361,SSM College of Arts and Science,19
+5,3000,8827391,Sri Solamalai Polytechnic College,14
+5,3000,8827398,Solamalai College of Engineering,15
+5,3000,8827404,Vidiyal Aranthangi,17
+5,3000,8827407,Saraswathi Narayanan College,15
+5,3000,8827501,Karur Kings,25
+5,3000,8827544,NRT Educational Institutions,15
+5,3000,8827563,Madurai Kalasam,12
+5,3000,8827564,Mookambigai College of Engineering,21
+5,3000,8827572,NR IAS Academy,17
+5,3000,8827582,Kongunadu College of Engineering and Technology,15
+5,3000,8827663,Government ITI Pudukkottai,12
+5,3000,8827667,Bharathidasan University,28
+5,3000,8827674,Government Arts & Science College Kurumbalur,15
+5,3000,8827676,KMC College of Nursing,25
+5,3000,8827688,Vikas College of Arts & Science,556
+5,3000,8827735,PSV Polytechnic College,15
+5,3000,8827736,Arputha Arts & Science College,14
+5,3000,8827779,Shrimati Indira Gandhi College,15
+5,3000,8827835,SLS MAVMM Ayira Vaisyar College,20
+5,3000,8827894,KDM Agri Crown,20
+5,3000,8827902,KDM NATRIVA,29
+5,3000,8827922,NPR Arts and Science College,21
+5,3000,8827924,GTN Medical College of Naturopathy and Yogic Science Research Centre,33
+5,3000,8827925,KAPV Govt. Medical College,20
+5,3000,8827929,NPR College of Engineering and Technology,25
+5,3000,8827974,Karur Royals,15
+5,3000,8828052,Urumu Dhanalakshmi College,40
+5,3000,8828054,Srimad Andavan Arts and Science College,14
+5,3000,8828055,Sourashtra College for Women,20
+5,3000,8828059,Sourashtra College,21
+5,3000,8828074,Malligai,24
+5,3000,8828078,G.T.N. Arts and Science College,24
+5,3000,8828089,Naina Mohamed College,15
+5,3000,8828203,Seshasayee Institute of Technology,19
+5,3000,8828205,Bharathidasan Institute of Management,14
+5,3000,8828209,Popular College,12
+5,3000,8828256,BHC Midtown Sprinklers,12
+5,3000,8828314,Sourashtra College Self Finance Wing,20
+5,3000,8828318,Karur Thullal Elite,15
+5,3000,8828328,Karur United,12
+5,3000,8828341,Government College of Education Pudukkottai,25
+5,3000,8828343,Sri Vinayaga College of Education,36
+5,3000,8828388,Shanmuganathan Engineering College,226
+5,3000,8828398,Madurai Kamaraj University Evening College Dindigul,15
+5,3000,8828403,Mount Zion College of Nursing,48
+5,3000,8828425,Trichy SRM Arts & Science College,51
+5,3000,8828427,SRM Trichy College of Nursing,50
+5,3000,8828435,Allied Health Sciences TSRMMCHRC,50
+5,3000,8828450,Chendur Institute of Hotel Management and Health Science Pudukkottai,13
+5,3000,8828452,Trichy SRM Medical College Hospital and Research Centre,1854
+5,3000,8828463,Doctor's College of Nursing Pudukkottai,21
+5,3000,8828465,Meenakshi Arts and Science College Dindigul,15
+5,3000,8828467,Ramasmay Chellapapu ITI Eragudi,15
+5,3000,8828468,RC Institute of Hotel Management Eragudi,12
+5,3000,8828528,K.P. National College of Arts & Science,547
+5,3000,8828540,Jayaraj Annapackiam College for Women (Autonomous),1389
+5,3000,8828546,M.A.M College of Engineering and Technology,18
+5,3203,8211,Udamalpet Gandhi Nagar,7
+5,3203,42389,Vidhyasagar College of Arts & Science,6
+5,3203,52125,Sree Saraswathi Thyagaraja College,1
+5,3203,53811,Greenfield Vidyasagar College of Arts & Science,3
+5,3203,63181,Velalar College of Engineering and Technology,14
+5,3203,77961,Erode Central,16
+5,3203,89722,NGM College,10
+5,3203,90197,Udumalpet Yuvas,15
+5,3203,212203,Kamalam College,9
+5,3203,212277,Tirupur Young Generation,10
+5,3203,212424,Pollachi Varnas,6
+5,3203,214041,AVP College of Arts and Science,18
+5,3203,217564,KEC(Erode),12
+5,3203,217635,Akshaya Institute of Management Studies,1
+5,3203,218111,Avinashi East,14
+5,3203,218162,Erode North,14
+5,3203,218375,Adaiyalam,11
+5,3203,8823253,SIIMS,20
+5,3203,8823594,Pollachi Green Paradise,15
+5,3203,8825553,Kongu Arts and Science College,16
+5,3203,8825627,Yermunai Ilaingarkal,15
+5,3203,8825631,Erode Kalam,15
+5,3203,8825697,Tirupur Royals,5
+5,3203,8825893,Erode Sengunthar Engineering College,12
+5,3203,8825941,Kangeyam Institute of Commerce,14
+5,3203,8825944,Builders Engineering College,22
+5,3203,8826023,Bannari Amman Institute of Technology,25
+5,3203,8826024,Kaamadhenu Arts and Science College,25
+5,3203,8826528,Yadhoom Pollachi,11
+5,3203,8826650,Ootacamund Odyssey,1
+5,3203,8826705,Erode Turmeric City,8
+5,3203,8826850,Park's College,19
+5,3203,8826856,Government Arts and Science College Sathyamangalam,22
+5,3203,8826876,Sasurie College of Arts and Science,21
+5,3203,8826931,Theeran Chinnamalai College of Arts and Science for Women,8
+5,3203,8827054,VET Institute of Arts and Science,12
+5,3203,8827198,Forest College and Research Institute,18
+5,3203,8827202,Dharapuram Pride,12
+5,3203,8827268,Tirupur Nexus,12
+5,3203,8827311,Shree Venkateshwara Arts and Science (Co-education) College,24
+5,3203,8827322,Shree Venkateshwara Hi-Tech Engineering College,40
+5,3203,8827533,P K R Arts College for Women,15
+5,3203,8827566,Erode College of Law,31
+5,3203,8827579,Dr. R.A.N.M. Arts and Science College,27
+5,3203,8827581,Bishop Thorp College,30
+5,3203,8827583,Government Erode Medical College,15
+5,3203,8827593,Tirupur Redeemers,11
+5,3203,8827602,Vellalar College of Pharmacy,5
+5,3203,8827631,Dr. RV Arts and Science College,34
+5,3203,8827730,Nandha Dental College and Hospital,77
+5,3203,8827747,Bharathidasan College of Arts & Science,17
+5,3203,8827757,Government Arts and Science College Thittamalai,15
+5,3203,8827806,Tirupur Kumaran College for Women,30
+5,3203,8827815,JSS AHER,22
+5,3203,8827826,Sri Guru Sarva,33
+5,3203,8827936,KMC College of Law,59
+5,3203,8827971,Shri Kumaran College of Arts and Science,47
+5,3203,8828030,IRT School of Nursing,30
+5,3203,8828061,Government Arts and Science College Anthiyur,30
+5,3203,8828077,Government Medical College The Nilgiris,44
+5,3203,8828079,Providence College for Women (Autonomous),6
+5,3203,8828148,Erode Arts and Science College,38
+5,3203,8828222,Tirupur Celebration,17
+5,3203,8828325,Nandha Engineering College,52
+5,3203,8828336,Ooty Maatram,15
+5,3203,8828355,Gandhi Arts and Science College,29
+5,3203,8828359,Kumaraguru Institute of Agriculture,37
+5,3203,8828363,Revathi Institutions,36
+5,3203,8828364,St. Joseph's College for Women Amarpana,30
+5,3203,8828374,St. Joseph's College for Women Smarpana,38
+5,3203,8828379,Christ The King Engineering College Karamadai Youth,20
+5,3206,8247,Saibaba Colony,5
+5,3206,8249,Sri Ramakrishna College of Arts and Science,4
+5,3206,8255,PSGR Krishnammal College for Women,7
+5,3206,8277,Kumaraguru College of Technology,6
+5,3206,8315,Coimbatore Comito,25
+5,3206,8319,Coimbatore Texcity,36
+5,3206,8329,Coimbatore Majestic,12
+5,3206,8331,Coimbatore Institute Of Technology,19
+5,3206,42238,Coimbatore Cosmos,25
+5,3206,42240,Coimbatore Symphony,14
+5,3206,42291,Karunya University,14
+5,3206,50295,Coimbatore Unique,15
+5,3206,52802,Coimbatore Millennium,14
+5,3206,61218,PSG CAS,12
+5,3206,74476,Sri Krishna Arts & Science College,4
+5,3206,76581,Sri Ramalinga Sowdambigai College,10
+5,3206,77966,Coimbatore Main,12
+5,3206,84140,Cug (Covai User Group),23
+5,3206,87596,Coimbatore Gaalaxy,41
+5,3206,87598,Coimbatore Sparks,7
+5,3206,87600,UIT,7
+5,3206,89603,Info Institute of Engineering,26
+5,3206,90062,LIA (Lead India Ahead),7
+5,3206,90502,"Lead College of Management, Dhoni",26
+5,3206,90938,Coimbatore Ikons,28
+5,3206,91518,Nehru College of Aeronautics and Applied Sciences,3
+5,3206,91594,Coimbatore Unity,17
+5,3206,91843,Coimbatore Cosmopolitan,29
+5,3206,91901,Coimbatore Uptown,15
+5,3206,92108,HICAS,17
+5,3206,92157,Kovai Knights,1
+5,3206,92267,Sri Krishna college of Technology,7
+5,3206,92268,Coimbatore Spectrum,32
+5,3206,92358,Akshaya College of Engineering & Technology,17
+5,3206,212470,Sankara College of Science and Commerce,4
+5,3206,212477,Coimbatore Royals,22
+5,3206,214199,Western Valley,25
+5,3206,214318,Coimbatore-Vadavalli,16
+5,3206,214602,Karunya School of Management,24
+5,3206,215194,Young Vibrants,12
+5,3206,215195,Coimbatore Crystals,18
+5,3206,215399,JSS Institute of Naturopathy & Yogic Sciences,21
+5,3206,215499,Nehru Institute of Engineering and Technology,10
+5,3206,215683,RVS Technical Campus,25
+5,3206,215845,Martin Homeopathy Medical College,55
+5,3206,215901,Yuvakshetra,3
+5,3206,216420,Monarks IIVM,17
+5,3206,216522,AIHSHEW,24
+5,3206,216632,KSG College of Arts and Science,3
+5,3206,217565,Ahalia ASM,1
+5,3206,217566,Ahalia ASO,2
+5,3206,217622,Nehru Academy of Law,3
+5,3206,217835,Dr. N.G.P Arts & Science College,4
+5,3206,218054,Happy Valley,14
+5,3206,218056,Adithya,12
+5,3206,218638,Hindusthan College of Engineering and Technology,21
+5,3206,8823645,Coimbatore Smart City,26
+5,3206,8823771,PSG iTech,19
+5,3206,8823913,KPRCAS,9
+5,3206,8823931,Coimbatore City,23
+5,3206,8824046,Sai Ramakrishna NC,16
+5,3206,8824212,United College of Pharmacy,1
+5,3206,8824228,Sri Shakti Institute of Engineering & Technology,22
+5,3206,8824388,Nirmala College for Women,2
+5,3206,8824390,United College of Arts and Science,16
+5,3206,8824395,Kumaraguru College of Liberal Arts & Science,21
+5,3206,8824398,PPG Institute Of Technology,20
+5,3206,8824416,Rathinam College of Arts and Science,8
+5,3206,8824429,Karpagam College of Pharmacy,1
+5,3206,8824445,United College of Nursing,13
+5,3206,8824529,Karpagam College of Engineering,10
+5,3206,8824649,Vadakkencherry,20
+5,3206,8824668,Karpagam Institute of Technology,22
+5,3206,8824843,Karpagam Academy of Higher Education,16
+5,3206,8824844,Lakshmi Narayana Arts and Science College,1
+5,3206,8825316,Dr. N.G.P. Institute of Technology,25
+5,3206,8825486,TNAU (Tamil Nadu Agricultural University),11
+5,3206,8825524,KPR Institute of Engineering and Technology,9
+5,3206,8825936,Coimbatore New Gen,26
+5,3206,8825947,SNS College of Technology,23
+5,3206,8826061,Kathir College of Engineering,11
+5,3206,8826134,Coimbatore Unicorns,15
+5,3206,8826467,Coimbatore RS Puram,13
+5,3206,8826821,Atlanta College,20
+5,3206,8826933,Sri Ramakrishna Institute of Technology,29
+5,3206,8826991,JCT College of Engineering and Technology,15
+5,3206,8826997,JCT Polytechnic College,18
+5,3206,8827000,JCT College of Arts and Science,20
+5,3206,8827225,Dhaanish Ahmed Institute of Technology,51
+5,3206,8827255,KGiSL Institute of Technology,20
+5,3206,8827316,Coimbatore Smartcity Umeed,12
+5,3206,8827345,Coimbatore Infra,17
+5,3206,8827472,Coimbatore Changemakers,15
+5,3206,8827477,Coimbatore Green City,16
+5,3206,8827595,Coimbatore Ignite,17
+5,3206,8827699,Royal Care Institute of Nursing,26
+5,3206,8827828,Coimbatore Central,13
+5,3206,8827856,Akshaya College of Arts and Science,23
+5,3206,8827967,VLB Janakiammal College of Arts and Science,60
+5,3206,8828150,AJK College of Arts and Science,22
+5,3206,8828315,Coimbatore Nexus,21
+5,3206,8828376,KG College of Arts and Science,30
+5,3206,8828394,United College of Physiotherapy,30
+5,3212,80936,"SRI SRNM College, Sattur",4
+5,3212,90621,SPIC Nagar,7
+5,3212,91826,"Jayamatha Engineering College, Aralvaimozhi",2
+5,3212,212479,Francis Xavier Engineering College,3
+5,3212,212666,Universal College of Engineering & Technology Valliyur,2
+5,3212,212827,"Cape Institute of Techonology, Tirunelveli",2
+5,3212,212830,Syed Ammal Arts and Science College,3
+5,3212,212831,"PSN College of Engineering & Technology, Tirunelveli",2
+5,3212,212833,"PSN Engineering College, Tirunelveli",3
+5,3212,212834,"Vivek Institute, Kanyakumari",3
+5,3212,212837,"PSN Institute of Technology, Kanyakumari",2
+5,3212,212888,Ponjesly Engineering College,3
+5,3212,212891,PSN Polytechnic College,1
+5,3212,212896,"Pioneer Kumaraswamy College, Vetturnimadam",8
+5,3212,212898,James College of Nursing,3
+5,3212,212914,James College of Engineering,3
+5,3212,212919,"Arignar Anna College, Aralvaimozhi",2
+5,3212,213115,Annamalai Nursing College,1
+5,3212,213199,The Standard Fireworks Rajaratnam College for Women,5
+5,3212,213207,Arasan Ganesan Polytechnic College,8
+5,3212,213221,"Sri Kaliswari College, Sivakasi",9
+5,3212,213339,Sri Raaja Raajan College of Engg. & Technology,2
+5,3212,213577,"Vins College of Engineering For Women, Kanyakumari",1
+5,3212,213580,Bejan Singh Institute of Opthmology,3
+5,3212,213581,White Memorial College of Nursing,2
+5,3212,213582,PSN College of Education,3
+5,3212,213583,"PSN Institute of Technology and Science, Tirunelveli",2
+5,3212,213613,"Universal College of Education, Valliyoor",2
+5,3212,213978,Sivakasi Bell Institute,12
+5,3212,214077,Maria College of Engineering and Technology,2
+5,3212,214728,Sri Vidya College of Engineering & Technology,2
+5,3212,216906,St. John's College of Arts and Science,1
+5,3212,217176,Salvation Army Catherene Booth College of Nursing,1
+5,3212,217177,Arunachala College of Engineering for Women,1
+5,3212,217179,Malankara Catholic College,3
+5,3212,217285,Sri Vidya Arts and Science College,1
+5,3212,217320,Rojavanam Paramedical College,1
+5,3212,217546,Amrita College of Engineering and Technology,1
+5,3212,217552,St. Jerome's College,1
+5,3212,217553,Sun College of Education,1
+5,3212,217584,Bishop Agniswamy College of Education,1
+5,3212,217738,Mohamed Sathak Hamid College Of Arts And Science For Women,1
+5,3212,218127,"Annai Velankanni College of Engineering, Pottalkulam",1
+5,3212,218392,Elite Angels,3
+5,3212,8823304,Sri Parasakthi Womens College,3
+5,3212,8823455,Kumarapuram Thoppur Elite,1
+5,3212,8823459,"Sundareshwari Institutions, Srivilliputtur",1
+5,3212,8824305,Hitech Polytechnic College,3
+5,3212,8824439,Moderator Gnanadason Polytechnic College,1
+5,3212,8824651,Government Arts and Science College Sivakasi,4
+5,3212,8824659,Thamirabharani Engineering College Tirunelveli,1
+5,3212,8824713,Annammal College and School of Nursing,1
+5,3212,8824725,Paul Antony Community College,1
+5,3212,8824729,AAA College of Engineering & Technology,1
+5,3212,8824960,Manonmaniam Sundaranar University College Govindaperi,3
+5,3212,8826166,Rajapalayam Rajus’ College Elite,12
+5,3212,8826278,Alagappa Chettiar Government College of Engineering and Technology Karaikudi,9
+5,3212,8826357,Government Law College Ramanathapuram,12
+5,3212,8826527,KPATDR-SMPA's Sivakasi Institute of Printing Technology,12
+5,3212,8826695,Ramco Institute of Technology,12
+5,3212,8826724,St. Ignatious College of Education Palayamkottai,12
+5,3212,8826807,Virudhunagar Kamaraj College of Engineering and Technology,30
+5,3212,8826853,Arasan Ganesan College of Preceptors,24
+5,3212,8826903,SSDM College Kovilpatti,20
+5,3212,8826918,Mohamed Sathak Dasthagir College of Education Ramnad,17
+5,3212,8826960,Virudhunagar Village Kings,18
+5,3212,8826995,"A.K.D. Dharma Raja Women's College, Rajapalayam",11
+5,3212,8827348,Rajas Dental College,12
+5,3212,8827362,Dr. Jeyasekharan Medical Trust College,13
+5,3212,8827368,Government Nursing School-TVMC,12
+5,3212,8827411,Sardar Rajas Nursing College,12
+5,3212,8827471,Virudhunagar,17
+5,3212,8827479,Government Arts & Science College Srivilliputhur,15
+5,3212,8827494,Kanyakumari Government Medical College and Hospital,12
+5,3212,8827529,Syed Ammal School of Nursing,40
+5,3212,8827596,Literary Wing of Mohamed Sathak Hamid College,12
+5,3212,8827612,Ramnad Corallites,15
+5,3212,8827746,Holy Cross College (Autonomous) Nagercoil,12
+5,3212,8827814,AKDD Liora,12
+5,3212,8827973,Versatile Wing of Thassim Beevi Abdul Kader College for Women,18
+5,3212,8828013,SFR College for Women Sivakasi,12
+5,3212,8828017,VHNSN College,11
+5,3212,8828167,Govt Law College Tirunelveli,21
+5,3212,8828251,Kamaraj College,20
+5,3212,8828299,V.V.Vanniaperumal College for Women Youth Force,15
+5,3212,8828498,East Coast Ramnad,14
+5,3220,8569,Colombo North,74
+5,3220,8573,Wellawatte,29
+5,3220,8575,Trincomalee,22
+5,3220,8591,Kandy,42
+5,3220,8599,Colombo West,67
+5,3220,8601,Colombo Mid-Town,41
+5,3220,8603,Colombo Mid-City,14
+5,3220,8609,Colombo East,33
+5,3220,8613,Colombo,22
+5,3220,42519,Chunnakam,23
+5,3220,42564,Jaffna Mid-Town,14
+5,3220,42577,Colombo Up-Town,40
+5,3220,42613,Colombo Regent,12
+5,3220,42733,University of Moratuwa,100
+5,3220,44751,Cinnamon Gardens,67
+5,3220,47135,Kelaniya,3
+5,3220,55709,Peradeniya University,43
+5,3220,64918,Pamunugama,13
+5,3220,67964,American National College,37
+5,3220,72293,Battaramulla,19
+5,3220,74274,"Faculty of Science, University of Colombo",38
+5,3220,84520,Panadura,36
+5,3220,85447,Centennial United,2
+5,3220,88675,Achievers Lanka Business School,23
+5,3220,88705,"University of Colombo, Arts Faculty",46
+5,3220,88758,Informatics Institute of Technology,104
+5,3220,88865,University of Kelaniya,499
+5,3220,89105,"University of Colombo, Faculty of Management & Finance",144
+5,3220,89653,University of Sri Jayewardenepura,30
+5,3220,89963,"Faculty of Law, University of Colombo",74
+5,3220,90435,College of Chemical Sciences,28
+5,3220,90577,Negombo,30
+5,3220,90872,Uva Wellassa University-Badulla,46
+5,3220,91071,Sri Lanka Institute of Information Technology (SLIIT),164
+5,3220,91117,General Sir John Kotelawala Defence,98
+5,3220,91220,Alumni of University of Moratuwa,51
+5,3220,91233,National School of Business Management,62
+5,3220,91634,Singer Sri Lanka,38
+5,3220,91868,Jaffna Peninsula,3
+5,3220,91894,University Alumni,19
+5,3220,91932,Edith Cowan University,73
+5,3220,92276,Excellence,28
+5,3220,212329,Chulipuram,3
+5,3220,213599,Kurunegala,85
+5,3220,213876,Colombo Fort,45
+5,3220,213975,C F P S,16
+5,3220,214142,Nallur Heritage,7
+5,3220,215233,Katugastota Region,31
+5,3220,215957,CINEC,83
+5,3220,216028,Ratnapura,21
+5,3220,216053,ICBT,32
+5,3220,216165,Saegis Campus,36
+5,3220,216481,Faculty of Medicine University of Colombo,37
+5,3220,216669,Wayamba University,28
+5,3220,217094,APIIT,102
+5,3220,217172,PanColombo,18
+5,3220,217664,NIBM,84
+5,3220,217832,Matale,50
+5,3220,217914,Athugalpura,46
+5,3220,218249,Royal Institute of Colombo,30
+5,3220,218404,Imperial College of Business and Studies,33
+5,3220,8823186,Colombo Heritage,53
+5,3220,8823202,Kandy Metropolitan,49
+5,3220,8823261,Moratuwa,23
+5,3220,8823460,Colombo Regency,5
+5,3220,8823624,Kilinochchi Town,13
+5,3220,8823817,"Faculty of Medicine, Sabaragamuwa Univesity of Sri Lanka",15
+5,3220,8824330,Kandy Hill Capital,18
+5,3220,8824712,University of Ruhuna,32
+5,3220,8824798,Sri Lanka Technological Campus,34
+5,3220,8824925,Mannar Town,19
+5,3220,8824929,University of Colombo School of Computing,49
+5,3220,8825008,Horizon Campus,88
+5,3220,8825180,Colombo Metropolitan,32
+5,3220,8825223,Colombo Port City,18
+5,3220,8825314,Rajarata University,41
+5,3220,8826468,Gampaha,42
+5,3220,8826877,National Institute of Business Management Kandy,22
+5,3220,8826883,Sabaragamuwa University of Sri Lanka,35
+5,3220,8826917,Colombo Citadel,29
+5,3220,8826934,Batticaloa,16
+5,3220,8827060,Ratmalana,27
+5,3220,8827204,Management & Science University (MSU),2
+5,3220,8827207,Colombo Infinity,41
+5,3220,8827591,KIU,26
+5,3220,8827805,Colombo South,25
+5,3220,8828173,University of Vavuniya,49
+5,3220,8828176,Vavuniya Heritage,13
+5,3220,8828210,Seethawaka Regent,32
+5,3220,8828225,ECU ECC Kandy,26
+5,3220,8828235,Galle,24
+5,3220,8828239,Gampaha Wickramarachchi University of Indigenous Medicine - FISSMS,31
+5,3220,8828348,General Sir John Kotelawala Defence University South,33
+5,3220,8828405,Aegis Nexus,19
+5,3220,8828426,Esoft University,25
+5,3231,76060,"Arunai Engg. College, Thiruvannamalai",3
+5,3231,92113,"Sri Venkateswara Polytechnic College, Vellore",9
+5,3231,92257,"Sun Arts and Science College, Tiruvannamalai",4
+5,3231,92258,"Rajalakshmi Polytechnic College, Tiruvannamalai",2
+5,3231,213850,Srikrishna College of Engineering,1
+5,3231,214165,Shanmuga Arts & Science College,1
+5,3231,215737,Addon Institute of Medical Mission & Research Centre,3
+5,3231,216113,Worth Trust,1
+5,3231,216114,Thiruvalluvar University,1
+5,3231,216294,Kingston Engineering College,3
+5,3231,216761,Voorhees College Women,3
+5,3231,216846,Voorhees College,1
+5,3231,216950,DKM College for Women Autonomous,6
+5,3231,217636,Best Paramedical College,1
+5,3231,217740,Vishwakasena Angels,1
+5,3231,217936,CAHCET,1
+5,3231,8824383,Nethra College of Optometry,1
+5,3231,8824619,Pallavan Pharmacy College,1
+5,3231,8824675,Noble Medical Academy,1
+5,3231,8824767,Government Thiruvannamalai Medical College,1
+5,3231,8824857,Prathyusha Engineering College,14
+5,3231,8825005,Meenakshi Ammal Arts and Science College Uthiramerur,1
+5,3231,8826430,Kamban College of Arts and Science,20
+5,3231,8826603,Sri Ramaswamy Memorial Valliammai Engineering College,70
+5,3231,8826675,Imayam Arts and Science College,15
+5,3231,8826922,Auxilium College,12
+5,3231,8826962,HIMT Presea College,42
+5,3231,8827033,Government Medical College Thiruvallur,13
+5,3231,8827104,C. M. Annamalai Polytechnic College,13
+5,3231,8827117,Dharapadavedu,12
+5,3231,8827178,Sri Venkateswara Institute of Science & Technology,12
+5,3231,8827352,RICT Paramedical Institution,32
+5,3231,8827356,Arunai Medical College and Hospital,15
+5,3231,8827366,Tiruvannamalai,15
+5,3231,8827420,Bhakthavatsalam Polytechnic College,21
+5,3231,8827425,Vellore Accord,12
+5,3231,8827447,Sri Sankara Arts and Science College,20
+5,3231,8827513,Vellore Institute of Technology,12
+5,3231,8827514,Wisdom Women’s College of Arts and Science,18
+5,3231,8828096,DKM College for Women (Evening),12
+5,3231,8828098,Arni Industrial Training Institute,16
+5,3231,8828099,SRM Institute of Hotel Management,477
+5,3231,8828326,Ranippettai Arts Sciences and Management College,25
+5,3231,8828462,Pravaham Community College,15
+5,3233,8637,Madras Institute of Technology,3
+5,3233,43149,Zenith,12
+5,3233,43283,Akash,15
+5,3233,54239,R.K.M. Vivekananda College,70
+5,3233,61097,M.N.M. Jain Engg.,25
+5,3233,79175,Madras Mount,18
+5,3233,83600,Shree Chandraprabhu Jain College,15
+5,3233,88931,Green Galaxy,39
+5,3233,89368,Rajalakshmi Engineering College,49
+5,3233,90693,Madras Cosmos,25
+5,3233,90990,Shri Krishnaswamy College For Women,27
+5,3233,91550,Chennai Towers,48
+5,3233,91893,Dexterous,46
+5,3233,212310,Anand Institute of Higher Technology,50
+5,3233,213070,Sathyabama University,32
+5,3233,213308,Hindustan University,52
+5,3233,213826,Sahas,31
+5,3233,214761,Saveetha Medical College,24
+5,3233,215126,Saveetha College of Physiotherapy,49
+5,3233,215141,Rajalakshmi Institute of Technology,51
+5,3233,215310,LICET,23
+5,3233,215608,Hindustan College of Arts & Science,22
+5,3233,215610,KCG College of Technology,14
+5,3233,216547,Loyola Institute of Technology,35
+5,3233,216828,East Coast Chennai,123
+5,3233,217279,Guindy,18
+5,3233,217321,Presidency College,15
+5,3233,217437,Phoenix,15
+5,3233,218365,Kandasamy Naidu College,3
+5,3233,8823247,Prince Shri Venkateshwara Padmavathy Engineering College,20
+5,3233,8823616,Chennai Capital,21
+5,3233,8824334,SRIHER,598
+5,3233,8824339,Alandur Incredibles,19
+5,3233,8824646,Prince Shri Balaji Arts & Science College,9
+5,3233,8824804,Chennai Comrades,30
+5,3233,8824839,Stanley Medical College,54
+5,3233,8824907,Alpha Arts and Science College,8
+5,3233,8824953,Sri Kannika Parameswari College of Arts & Science,21
+5,3233,8825786,MGR University,2988
+5,3233,8825902,Chennai Celebrities,8
+5,3233,8826203,Chennai Angels,15
+5,3233,8826218,Chennai ANVI,17
+5,3233,8826335,Tagore College of Arts and Science,14
+5,3233,8826614,Chennai Radiance Raisers,53
+5,3233,8826617,Patrician College of Arts and Science,20
+5,3233,8826738,Billroth College of Nursing,49
+5,3233,8826854,Government Arts and Science College Dr. R.K. Nagar,20
+5,3233,8826855,Saveetha College of Nursing,59
+5,3233,8826867,Crescent,137
+5,3233,8826925,Madras School of Social Work,2
+5,3233,8826994,SRM IST FSH Vadapalani,9
+5,3233,8826999,Chennai Amethyst,28
+5,3233,8827005,Mar Gregorios College of Arts & Science,65
+5,3233,8827016,Saveetha College of Allied Health Sciences,16
+5,3233,8827143,Soka Ikeda College of Arts and Science for Women,37
+5,3233,8827166,Don Bosco Arts and Science College,3
+5,3233,8827175,Chellammal Women's College,13
+5,3233,8827201,Madras Institute of Hotel Management and Catering Technology,61
+5,3233,8827226,Government Yoga and Naturopathy Medical College,20
+5,3233,8827244,Saveetha School of Law,35
+5,3233,8827357,Meenakshi College of Nursing,21
+5,3233,8827363,Sri Lalithambigai Medical College & Hospital,190
+5,3233,8827374,Chennai Asgard,20
+5,3233,8827470,Madras T. Nagar,32
+5,3233,8827739,St. Peter's Institute of Higher Education and Research,22
+5,3233,8828221,MEASI Institute of Management,20
+5,3233,8828223,Dhanraj Baid Jain College,34
+5,3233,8828224,SIMATS Engineering,51
+5,3233,8828238,SRM IST FSH Ramapuram,25
+5,3233,8828242,Sree Balaji Dental College and Hospital,22
+5,3234,8633,Ambattur,58
+5,3234,8703,New College,28
+5,3234,8795,A.M. Jain College,11
+5,3234,42574,Womens Christian College,24
+5,3234,42575,Bhakthavatslam Memorial College for Women,8
+5,3234,43250,A.C. Tech,57
+5,3234,43828,Ethiraj College for Women,28
+5,3234,46323,Vishwahita,27
+5,3234,47185,M.O.P. Vaishnav College for Women,15
+5,3234,47223,S.R.M. Easwari Engineering College,21
+5,3234,47967,Asan Memorial College,15
+5,3234,68156,Chennai,39
+5,3234,72847,S.S. Jain College for Women,16
+5,3234,75856,Madras Central,46
+5,3234,76069,"College of Engineering, Guindy (CEG)",13
+5,3234,81291,Dr. Mgr Janaki College for Women,20
+5,3234,82330,Dhanalakshmi College of Engineering,36
+5,3234,89009,"D.R.B.C.C.C. Hindu College, Pittabiram",25
+5,3234,89353,Spectrum,10
+5,3234,91054,Stella Maris Chennai,22
+5,3234,91154,Coastal Legacy,32
+5,3234,212297,Drishti,14
+5,3234,212849,A.M. Jain College - Shift II,69
+5,3234,215143,Jerusalem College of Engineering,141
+5,3234,215818,SDNB Vaishnav College,40
+5,3234,215819,Jeppiaar Engineering College,27
+5,3234,215829,Madras,35
+5,3234,216757,Saveetha School of Management,15
+5,3234,217044,"VELS Institute of Science, Technology & Advanced Studies",31
+5,3234,217073,Mahalakshmi College of Arts and Science,3
+5,3234,217223,VIT (Chennai Campus),7
+5,3234,217500,SRMKTR,38
+5,3234,217925,GSS Jain College,18
+5,3234,217926,Vinayaka Missions Research Foundations Chennai,7
+5,3234,218396,Chennai Gems,21
+5,3234,218487,Sri Venkateswara College of Engineering,7
+5,3234,218488,S.I.V.E.T. College,13
+5,3234,8823302,Anna Adarsh College for Women,22
+5,3234,8823322,Panimalar Medical College,2
+5,3234,8823909,Dream Home,15
+5,3234,8824029,Madras Millennia,19
+5,3234,8824066,SAGAA,19
+5,3234,8824100,D.G. Vaishnav College,11
+5,3234,8824498,S.A. College of Arts & Science,46
+5,3234,8824845,Loyola College,16
+5,3234,8825641,Madras Knights,11
+5,3234,8825677,Jeppiaar University,18
+5,3234,8825732,Tamil Nadu Dr. Ambedkar Law University,13
+5,3234,8825884,Chennai Genesis,15
+5,3234,8826045,Chennai Bliss,15
+5,3234,8826109,Prince Shri Venkateshwara Arts and Science College,33
+5,3234,8826169,Chennai Dynamic Entrepreneurs,15
+5,3234,8826219,Kings Cornerstone International,21
+5,3234,8826220,Tagore Dental College and Hospital,30
+5,3234,8826472,St. Anne’s Arts and Science College,35
+5,3234,8826475,Chennai Legends,22
+5,3234,8826635,YMCA College of Physical Education,15
+5,3234,8826872,Mohamed Sathak College of Arts and Science,27
+5,3234,8826900,Chennai Premier,15
+5,3234,8826989,Youth Organ Donation Awareness (YODA),13
+5,3234,8827030,Kumararani Meena Muthiah College of Arts and Science Adyar,14
+5,3234,8827320,Madras East,35
+5,3234,8827456,TJS College of Arts and Science,51
+5,3234,8827474,Madras Steps,16
+5,3234,8827546,Madras Rhythms,20
+5,3234,8827549,Vepery,18
+5,3234,8827554,Nanganallur Elite,13
+5,3234,8827737,Sree Muthukumaraswamy College,30
+5,3234,8827837,AMET University,50
+5,3234,8827839,Madras Gold Coast,32
+5,3234,8827949,Asan Memorial College of Engineering and Technology,63
+5,3234,8827997,Agni College of Technology Chennai,22
+5,3234,8828544,Chennai Bullionaires,27
+5,3204,215554,Payyanur Mid Town,2
+5,3204,216695,Madayi Co-operative Arts & Science College,14
+5,3204,216747,Gurudev College,1
+5,3204,217856,Manjeri,1
+5,3204,217975,CALICUT CENTRAL,13
+5,3204,217978,"Calicut Central SDSMW College, Vellannur",1
+5,3204,218036,"NSS Unit Women's Polytechnic College, Muthathi, Payyanur",1
+5,3204,8823415,Rajive Gandhi Institute of Speech & Hearing,1
+5,3204,8824155,Calicut City,1
+5,3204,8824316,Calicut Cybercity Youth,1
+5,3204,8824336,Calicut Cybercity Future,1
+5,3204,8824826,SNES IMSAR,1
+5,3204,8826508,CSWA Kaloor Road,12
+5,3204,8826512,CSWA Cybercity,12
+5,3204,8826707,Sir Syed College Thaliparamba,22
+5,3204,8826796,Government College Kasaragod,25
+5,3204,8826818,Calicut Eyes Institute of Ophthalmology Mukkam,16
+5,3204,8826841,Eminent Nilambur,22
+5,3204,8826920,Mahe Institute of Dental Sciences,20
+5,3204,8826958,Airborne College of Aviation and Management Studies,20
+5,3204,8827031,St. Joseph's College Pilathara,1
+5,3204,8827035,Sunrise College of Advanced Studies Kuttur,1
+5,3204,8827118,Calicut East,16
+5,3204,8827317,KUFOS College of Fisheries Payyanur,15
+5,3204,8827359,NTTF Tellicherry,15
+5,3204,8828179,Maharajas College Badagara,17
+5,3205,79173,Rajagiri College of Social Sciences,7
+5,3205,214548,Prayaga Vypin Island,2
+5,3205,215316,Cochin East,12
+5,3205,217600,St. Teresa's College Cochin,16
+5,3205,218263,Cochin Airport,2
+5,3205,8823824,Cochin Lords,2
+5,3205,8823951,TIST,1
+5,3205,8824204,Little Flower College,1
+5,3205,8824205,Vimala College,1
+5,3205,8824509,Sacred Heart College,9
+5,3205,8824770,KMEA,13
+5,3205,8824951,Nirmala Arts & Science College,1
+5,3205,8825370,Muthoot Institute of Technology and Science,20
+5,3205,8825825,De Paul Institute of Technology,7
+5,3205,8826901,St. Mary's College (Autonomous) Thrissur,20
+5,3205,8827318,Synergy,20
+5,3205,8827455,Kerala University of Fisheries and Ocean Studies,29
+5,3205,8827511,Indira Gandhi Institute of Dental Sciences Kothamangalam,35
+5,3205,8827831,St. Joseph's College Irinjalakkuda,23
+5,3205,8827882,Prajyoti Niketan College,20
+5,3205,8827891,Sahrdaya College of Advanced Studies Autonomous,21
+5,3205,8827952,Cochin Arts and Science College,29
+5,3205,8827999,Christ College (Autonomous) Irinjalakuda,20
+5,3205,8828000,Christ College of Engineering (Autonomous),29
+5,3205,8828002,St. Thomas College (Autonomous) Thrissur,19
+5,3205,8828014,FISAT Business School,20
+5,3205,8828016,Sahrdaya Institute of Management Studies (SIMS),25
+5,3205,8828020,Sahrdaya College of Engineering and Technology Autonomous,20
+5,3205,8828043,Naipunnya Institute of Management and Information Technology Pongam,20
+5,3205,8828056,IES College of Engineering,16
+5,3205,8828057,Don Bosco College Mannuthy Thrissur,33
+5,3205,8828058,Sacred Heart College (Autonomous) Chalakudy,19
+5,3205,8828080,St. Aloysius College Elthuruth Thrissur,22
+5,3205,8828121,SCMS Cochin School of Business,20
+5,3205,8828125,SCMS School of Technology and Management,15
+5,3205,8828126,Holy Grace Academy of Management Studies,26
+5,3205,8828253,Government Model Engineering College Kochi,17
+5,3205,8828321,Kochi United,18
+5,3211,218635,Udiyankulangara,1
+5,3211,8823859,Trivandrum Residency,1
+5,3211,8823874,Kovalam,1
+5,3211,8824150,Loyola College Trivandrum,1
+5,3211,8825693,St. Joseph College of Communication,12
+5,3211,8825938,Little Lourdes College of Nursing Kidangoor,26
+5,3211,8826503,Trivandrum Phoenix,17
+5,3211,8826870,KICMA Business School,27
+5,3211,8826923,Puthuppally,18
+5,3211,8827058,Chrisanta at The Dale View,1
+5,3211,8827205,Paippad,7
+5,3211,8827437,Quilon East,12
+5,3211,8827539,Trivandrum Central,12
+5,3211,8827540,Girideepam Institute of Advanced Learning,27
+5,3211,8827541,Greater Changanassery,10
+5,3211,8827559,PMS College of Dental Science & Research,20
+5,3211,8827568,Manarcad,15
+5,3211,8827695,The Dale View College of Pharmacy and Research Centre,20
+5,3211,8827704,BCM College,22
+5,3211,8827741,Punalal,16
+5,3211,8827743,Karode,15
+5,3211,8827749,The Dale View College of Paramedical Sciences,15
+5,3211,8827777,Mylechal,20
+5,3211,8827811,Quilon Heritage,19
+5,3211,8827816,Kollam City,13
+5,3211,8827822,Aryanadu,18
+5,3211,8827864,Saraswathy College of Nursing,20
+5,3211,8827883,IHRD College of Applied Science Puthuppally,20
+5,3211,8827886,Providence College of Engineering,15
+5,3211,8827890,Kuriakose Gregorios College,15
+5,3211,8827920,Venjaramoodu,14
+5,3211,8827938,Trivandrum Suburban NSSA,41
+5,3211,8828496,Quilon Heritage Mythri,16
+6,3100,216103,Moradabad Achievers,2
+6,3100,216392,Hindu College Moradabad Achievers,3
+6,3100,217882,Moradabad Achievers Pride,2
+6,3100,218360,Meerut Umang,2
+6,3100,222308,Shamli Midtown,1
+6,3100,8823403,Shamli,1
+6,3100,8823433,Jain College,1
+6,3100,8824039,Bulandshahr City,5
+6,3100,8824357,Moradabad Central,9
+6,3100,8824555,Meerut Mahan,6
+6,3100,8824906,Vijay Singh Pathik Govt. P.G. College Kairana,10
+6,3100,8826731,Chandausi Optometry,9
+6,3100,8826779,Meerut Udaan,13
+6,3100,8826928,Muzaffarnagar Sanyam,14
+6,3100,8826949,Bulandshahr Youth,12
+6,3100,8827505,Chandausi Sunrise,13
+6,3100,8827753,Bulandshahar Baran,12
+6,3100,8827755,Moradabad ImpactHub,13
+6,3100,8827760,Moradabad Samarpan Vibe,12
+6,3100,8828418,Gyanoday Meerut,12
+6,3100,8828419,IFTM University,35
+6,3100,8828454,Bulandshahr Sewaa Path,12
+6,3100,8828455,Khurja City,15
+6,3100,8828456,Bulandshahr Awaaz,15
+6,3100,8828459,Bulandshahr Sitaara,14
+6,3100,8828479,Moradabad Private ITI,15
+6,3100,8828480,KDM Private ITI,15
+6,3100,8828482,Khurja Shorya,15
+6,3110,49180,Kasganj City,12
+6,3110,89206,Kanpur,8
+6,3110,214134,SC Guria IMT,3
+6,3110,214980,Baans Bareilly,3
+6,3110,217689,Kanpur West,1
+6,3110,218052,Sky Academy,3
+6,3110,8823449,Rudrapur,8
+6,3110,8823744,Kanpur Youth,1
+6,3110,8823755,Kanpur Star,9
+6,3110,8823760,Aligarh Smart City,1
+6,3110,8824020,Pilibhit Greater,1
+6,3110,8824123,Agra,7
+6,3110,8824154,Aligarh Panther,1
+6,3110,8826641,Pilibhit Bansuri,10
+6,3110,8826645,Puranpur Tiger,15
+6,3110,8826651,Avyukta Kanpur,15
+6,3110,8826657,Kanpur Grand,12
+6,3110,8827093,"Ascent College, Unnao",15
+6,3110,8827158,Kanpur North Udaan,13
+6,3110,8827577,Rudrapur United,6
+6,3110,8827650,Manu Jhansi,18
+6,3110,8827800,Aligarh Wisdom,14
+6,3120,7021,Satna,20
+6,3120,7143,Deoria,14
+6,3120,45909,Ghazipur 'Ganga',14
+6,3120,88091,Allahabad Midtown,13
+6,3120,89150,Gola Youth,22
+6,3120,91709,Mahatma Gandhi P.G. College Gorakhpur,12
+6,3120,91715,Barabanki,12
+6,3120,212155,United Allahabad,14
+6,3120,216310,Jaitwara,12
+6,3120,216330,Gorakhpur,12
+6,3120,216395,Varanasi South,3
+6,3120,218101,Mirzapur Gaurav,15
+6,3120,218109,Uday Veer,12
+6,3120,218402,Gorakhpur Yuva,12
+6,3120,218411,Vindhyachal,49
+6,3120,8823224,Rae Bareli,12
+6,3120,8823812,Inspiring India,12
+6,3120,8823925,Gorakpur Warriors,12
+6,3120,8824033,Prayagraj Platinum,12
+6,3120,8824949,Jaunpur,12
+6,3120,8825205,Heritage IMS Varanasi,12
+6,3120,8825621,Banaras,12
+6,3120,8825844,Gorakhpur Sunrisers,15
+6,3120,8825870,Chaudhary Mahadeo Prasad College,12
+6,3120,8825960,Pride Mau,20
+6,3120,8825990,Gorakhpur Galaxy,6
+6,3120,8826332,Devipatan Tulsipur,12
+6,3120,8826396,Sardar Bhagat Singh College of Higher Education,12
+6,3120,8826600,Prayagraj Sangam City,15
+6,3120,8826619,Balrampur Greater,12
+6,3120,8826758,(UG) Arya Mahila PG College Varanasi,16
+6,3120,8827503,Panini Kanya Mahavidyalay,12
+6,3120,8827508,Lucknow Phoenix,86
+6,3120,8827622,Kashi Mridul,12
+6,3120,8827625,Chunar,12
+6,3120,8827626,Varanasi Veera,12
+6,3120,8827627,Chandauli,13
+6,3120,8827628,Varanasi Jai Gange,12
+6,3120,8827629,Varanasi Vishwanath,12
+6,3120,8827630,Prayagraj Kumbh,12
+6,3120,8827632,Varanasi Shakti,12
+6,3120,8827635,Varanasi Varuna,12
+6,3120,8827636,Mughalsarai,12
+6,3120,8827652,Lucknow School of Management Science (SMS),38
+6,3120,8827664,Gonda Gaurav,12
+6,3120,8827716,Raebareli Elite,15
+6,3120,8827773,Gola Chhoti Kashi,12
+6,3120,8827780,Allahabad Academia,12
+6,3120,8828524,Sant Kabir Nagar,12
+6,3240,8819,Naharkatia,12
+6,3240,8845,Dimapur,11
+6,3240,54627,Silchar,39
+6,3240,89870,Greater Tezpur,19
+6,3240,212299,Asansol,14
+6,3240,212386,Rongali Guwahati,5
+6,3240,212844,Gangtok Hills,12
+6,3240,213179,Digboi Oil Town,5
+6,3240,214129,SRM University Sikkim,12
+6,3240,215698,Agnigarh,10
+6,3240,215807,"G C College, Silchar",9
+6,3240,216296,Silchar Medical College & Hospital,5
+6,3240,216607,Dharmanagar,27
+6,3240,216693,Ukhra,14
+6,3240,217260,Southfield College,4
+6,3240,217624,DSMS College,33
+6,3240,218325,Bolpur-Santiniketan,18
+6,3240,218331,Tinsukia,10
+6,3240,218341,Namsai,7
+6,3240,218462,Greater Tezpur City,21
+6,3240,218465,Agartala Central,26
+6,3240,218554,Dibrugarh,13
+6,3240,218656,Silchar Royals,5
+6,3240,218729,Bongaigaon,8
+6,3240,8823905,Burdwan,9
+6,3240,8824340,Imphal,12
+6,3240,8824901,Agartala City,29
+6,3240,8825096,Hailakandi Green City,25
+6,3240,8825915,North Tripura,12
+6,3240,8825991,Durgapur Central Presidency,10
+6,3240,8826074,"D R College, Golaghat",20
+6,3240,8826075,Malda Central,12
+6,3240,8826728,Raniganj Institute of Information Technology,20
+6,3240,8826773,Mandir Nagari Udaipur,12
+6,3240,8827056,Greater Silchar,18
+6,3240,8827209,Kalabhumi Tezpur,7
+6,3240,8827235,NSHM Knowledge Campus (Durgapur),7
+6,3240,8827319,Nehru College,11
+6,3240,8827326,Aerocity Durgapur,6
+6,3240,8827517,Parbati Teacher's Training Institute (B.Ed. College),12
+6,3240,8827658,Shillong,13
+6,3240,8827686,AK Chanda Law College Silchar,24
+6,3240,8827690,Silchar Med Visionaries,12
+6,3240,8827785,Govt. Model College Borkhola,15
+6,3240,8827788,Tezpur,14
+6,3240,8827910,Agartala Nexus,12
+6,3240,8827942,Cotton University,16
+6,3240,8827955,Greater Silchar Royals,16
+6,3240,8827959,Cachar College Silchar,20
+6,3240,8828073,Silchar Harmony and Heritage,12
+6,3240,8828197,Agartala,18
+6,3240,8828293,Agartala Medics,28
+6,3240,8828373,Eastern Highlands,14
+6,3240,8828396,Aspiring Agartala,20
+6,3240,8828460,E-Club of Northeast Catalyst,12
+6,3240,8828485,Patkai,16
+6,3250,8991,Chaibasa,24
+6,3250,90326,Ranchi ICWAI,9
+6,3250,90505,Karim City College,2
+6,3250,90712,Buxar,9
+6,3250,91211,Muzaffarpur,15
+6,3250,91569,St. Xavier's College,21
+6,3250,214603,Social Revolution,17
+6,3250,214782,Kalimati Jamshedpur,9
+6,3250,214802,Mrs. KMPM Vocational College,10
+6,3250,215146,Amrapali,5
+6,3250,215178,Saran City,13
+6,3250,215494,Patna Mid-Town,5
+6,3250,216248,BIT Sindri,4
+6,3250,216250,United Ranchi,16
+6,3250,216638,R.B. Memorial School of Nursing,1
+6,3250,216748,"B.ed Jamshedpur Co-operative College, Jsr",4
+6,3250,216880,DBMS College of Education,7
+6,3250,217659,Netaji Subhas University,5
+6,3250,217786,Narkatiaganj,13
+6,3250,218138,Steel City,17
+6,3250,218419,Dhanbad Midtown,3
+6,3250,8826001,MGM Medical College,37
+6,3250,8826460,RK Mahila College,14
+6,3250,8826495,Jamshedpur Green City,9
+6,3250,8826655,Vaishali,8
+6,3250,8826666,Rising Ranchi,13
+6,3250,8826717,Arka Jain University (School of Commerce and Management),5
+6,3250,8826862,Jamshedpur Humanitarians,4
+6,3250,8826967,Patna Millennium,13
+6,3250,8826983,Patna City,8
+6,3250,8827098,Jamshedpur Srinath University,25
+6,3250,8827274,Koderma Yuwa,21
+6,3250,8827302,Birla Institute of Technology Ranchi,13
+6,3250,8827351,Sarala Birla University Ranchi,15
+6,3250,8827364,Usha Martin University Ranchi,8
+6,3250,8827502,Bettiah Town,14
+6,3250,8827545,Jamshedpur Sevarthah,15
+6,3250,8827766,Bodhgaya Heritage,66
+6,3250,8828428,Srinath College of Education,21
+6,3250,8828525,"Dr. Shyama Prasad Mukherjee University,",28
+6,3261,216270,G.S. College,1
+6,3261,216379,Navyug College,1
+6,3261,216475,Rourkela Municipal College,1
+6,3261,216874,"Gandhi Mahavidyalaya, Rourkela",10
+6,3261,217367,Jabalpur City,1
+6,3261,217368,Ranjhi Jabalpur,1
+6,3261,218105,Atoma,2
+6,3261,218110,NIT Rourkela,1
+6,3261,218142,Vedic Degree College,1
+6,3261,218176,Cogent College,1
+6,3261,8824288,Millennium Bilaspur,1
+6,3261,8824860,Hrushikesh Ray Degree Mahavidyalaya Rourkela,1
+6,3261,8824868,Rourkela Institute of Management Studies,12
+6,3261,8826271,Sai Valley World Institute of Management & Technology (SVWIMT),15
+6,3261,8826673,Rourkela Titans,22
+6,3261,8827763,Gayatri College of Pharmacy Sambalpur,15
+6,3261,8828441,Raipur Royal,12
+6,3262,9187,Balasore,15
+6,3262,42852,Pumas,1
+6,3262,49049,Jaleswar,15
+6,3262,80138,Balasore-On-Sea,5
+6,3262,88635,Cuttack Greater,6
+6,3262,90548,Bhubaneswar,4
+6,3262,91476,Bhubaneswar Friends,15
+6,3262,91597,Bhubaneswar Capital,34
+6,3262,213394,Bhubaneswar Royal,33
+6,3262,215196,KSOM Bhubaneswar North,37
+6,3262,215279,Byasabhoomi,1
+6,3262,215336,Jatni,5
+6,3262,215715,Cuttack Central,11
+6,3262,215762,Barabati,13
+6,3262,217059,Bhubaneswar Toshali,25
+6,3262,217442,Salandi Nursing School,1
+6,3262,217508,Millenium Royal,13
+6,3262,217632,"Keonjhar School of Engineering, Keonjhar",1
+6,3262,217883,Dhenkanal,11
+6,3262,218218,Byasabhoomi Jajpur Road,25
+6,3262,218400,Berhmpur Achivers,4
+6,3262,218403,Bhubaneswar Neeladri,1
+6,3262,218586,Bhubaneswar Utkal Impetus,10
+6,3262,218593,IHM Bhubaneswar,2
+6,3262,218677,Cuttack Golden Star,4
+6,3262,218683,Aikyam Bhubaneswar,1
+6,3262,218737,Cuttack Cantonment,4
+6,3262,222325,Basanta Academy Berhampur,2
+6,3262,8823194,Khurda,3
+6,3262,8823268,Bhubaneswar Ekamra Kshetra Ananya,1
+6,3262,8823276,Cuttack Mahanagar,1
+6,3262,8823277,Bhubaneswar Smile,7
+6,3262,8823278,Mission Public School,5
+6,3262,8823279,C I T Bhadrak,5
+6,3262,8823391,Bhubaneswar Meadows,1
+6,3262,8823394,Academic International School,5
+6,3262,8823510,Birupa,10
+6,3262,8823621,ODM Business School (OBS),1
+6,3262,8823647,CPS Mohuda,1
+6,3262,8823866,Angul Royal,1
+6,3262,8823872,Bhubaneswar Changemakers,8
+6,3262,8824032,Vedbyash Brahmapur,3
+6,3262,8824038,Bhubaneswar Utkal Sakha,1
+6,3262,8824044,Bhubaneswar Sunshine,14
+6,3262,8824196,Bhubaneswar Excellence,4
+6,3262,8824241,Jeypore,1
+6,3262,8824250,Bhubaneswar Utkal Ollywood,1
+6,3262,8824342,Chilika-Balugaon,2
+6,3262,8824466,Bhubaneswar Harmony,1
+6,3262,8824489,Cuttack Barabati Fort,3
+6,3262,8824528,ITER Bhubaneswar,3
+6,3262,8824547,Cuttack East,1
+6,3262,8824676,Baripada Mayur,13
+6,3262,8825033,Nayagarh,1
+6,3262,8826267,Berhampur Central,9
+6,3262,8826308,Berhampur University,16
+6,3262,8826428,Atal Incubation Centre Nalanda Innovators,12
+6,3262,8826436,Indian Institute of Tourism and Travel Management,12
+6,3262,8826551,Bhubaneswar Smart City,2
+6,3262,8826579,Link Eye Hospital & Research Institute,12
+6,3262,8826676,"Jan Shikshan Sansthan, Cuttack",20
+6,3262,8827013,Fakir Mohan University,28
+6,3262,8827075,Bhayarpur,12
+6,3262,8827526,MITS School of Biotechnology Bhubaneswar,14
+6,3262,8827574,Cuttack,12
+6,3262,8827645,Brahmapur,20
+6,3262,8827655,Odisha,2
+6,3262,8827768,E-Club of Bhubaneswar,11
+6,3262,8827772,Synergy Institute of Engineering and Technology,13
+6,3262,8827818,UNIITECH Degree College (Nayagarh),14
+6,3262,8827975,Cuttack Silver City,12
+6,3262,8828399,Biswa Bharati Dhenkanal,14
+6,3262,8828436,Bhubaneswar Icons,15
+6,3292,9539,Chitwan,43
+6,3292,9591,Kathmandu,50
+6,3292,9655,Birganj,21
+6,3292,43221,Patan,22
+6,3292,43427,Yala,19
+6,3292,43654,Dharan,25
+6,3292,44168,Kathmandu Mid-Town,45
+6,3292,44951,Butwal,19
+6,3292,46026,Lalitpur,12
+6,3292,46877,Pashupati-Kathmandu,24
+6,3292,47049,Kathmandu North,32
+6,3292,48154,Patan West,30
+6,3292,52653,Dillibazar-Kathmandu,44
+6,3292,53092,Ratnanagar,38
+6,3292,54240,Pokhara,21
+6,3292,56450,Butwal Down Town,58
+6,3292,57147,Kantipur,25
+6,3292,58049,Thames International College,18
+6,3292,59803,Damauli,32
+6,3292,61432,Tripureswor,28
+6,3292,61643,Rajdhani,30
+6,3292,62117,Pokhara Midtown,28
+6,3292,63178,Butwal South,39
+6,3292,63997,Dharan Ghopa,14
+6,3292,64638,New Road City Kathmandu,15
+6,3292,65283,Kathmandu Metro,11
+6,3292,65597,Bharatpur,31
+6,3292,66517,Biratnagar,29
+6,3292,67987,Himalaya Patan,23
+6,3292,67996,Patan Durbar Square,27
+6,3292,68744,Kathmandu North East,20
+6,3292,70789,Rudramati,21
+6,3292,72475,Bhaktapur,29
+6,3292,72774,Bagmati,20
+6,3292,72775,Budhanilkanatha,16
+6,3292,72801,Jawalakhel,5
+6,3292,72816,Mahabouddha,23
+6,3292,75237,Narayani Mid Town,33
+6,3292,75397,Charumati,19
+6,3292,76282,Kasthamandap Kathmandu,14
+6,3292,76283,Kopundol,15
+6,3292,77220,Lamjung,11
+6,3292,77223,Pokhara Fishtail,34
+6,3292,77963,Kathmandu West,19
+6,3292,78425,Reliance College,29
+6,3292,78432,Kathmandu Medical College,11
+6,3292,80113,Dhulikhel,18
+6,3292,81544,Itahari,34
+6,3292,81870,Jawalakhel Manjushree,14
+6,3292,86487,Swoyambhu,41
+6,3292,86937,Chandragiri,29
+6,3292,87601,Kantipur Dental College,72
+6,3292,88815,Manohara,23
+6,3292,88879,Annapurna,19
+6,3292,88996,Durbarmarg,14
+6,3292,89156,Sainbu Bhainsepati,39
+6,3292,89287,Balaju,24
+6,3292,89341,People's Campus,21
+6,3292,89485,Palpa Tansen,15
+6,3292,89536,Biratnagar Down Town,18
+6,3292,89551,Baneshwor Royal,15
+6,3292,89600,Parbat,20
+6,3292,89712,Madhyapur,36
+6,3292,89716,Baglung,24
+6,3292,89717,Banepa,44
+6,3292,89721,Lumbini Banijya Campus,8
+6,3292,89802,Narayangarh,37
+6,3292,90042,Lekhnath,22
+6,3292,90045,Manipal College of Medical Sciences,55
+6,3292,90153,Metro City,16
+6,3292,90200,Liberty College,21
+6,3292,90321,Kathmandu University Medical School (KUMS),135
+6,3292,90367,Rudramati-Babarmahal-Kathmandu,30
+6,3292,90406,Rupandehi,19
+6,3292,90407,Patan South,14
+6,3292,90587,Hemja,14
+6,3292,90676,Lumbini Siddharthanagar,20
+6,3292,91075,Tilottama Devdaha,35
+6,3292,91413,Newroad Pokhara,27
+6,3292,91637,Birtamode,32
+6,3292,91648,Kshitiz International College,13
+6,3292,212230,Kathmandu University,11
+6,3292,212572,Dhangadhi,11
+6,3292,212617,Bhadgaon,8
+6,3292,212632,Birtamode Mid-Town,44
+6,3292,213114,Makawanpur,31
+6,3292,213526,Kapilvastu,14
+6,3292,213643,Tulsipur,23
+6,3292,213879,Pokhara GMC,76
+6,3292,213949,Central Butwal,21
+6,3292,213959,Tilottama-Rupandehi,22
+6,3292,213960,Parbat Pokhara,6
+6,3292,213976,Sainamaina,16
+6,3292,213986,Hetauda,59
+6,3292,213989,Kathmandu Metropolis,23
+6,3292,214109,Kakarvitta,11
+6,3292,214197,Tinau City,25
+6,3292,214692,Bhairahawa,29
+6,3292,214695,KIST Medical College,37
+6,3292,214771,Pokhara Lakeside,33
+6,3292,214772,Dang,27
+6,3292,214883,Birgunj Metropolis,16
+6,3292,214905,Central Lumbini,18
+6,3292,215079,Panauti,20
+6,3292,215188,Bajra Manasalu,20
+6,3292,215519,Butwal Synergy,12
+6,3292,215882,Damak,38
+6,3292,215937,Matribhumi Baluwatar IOM,19
+6,3292,216016,Tinau Butwal,22
+6,3292,216442,Gaidakot,18
+6,3292,216820,Birat Medical College Fusion,14
+6,3292,217203,Biratnagar Central,15
+6,3292,217204,Bharatpur Height,36
+6,3292,217232,Sukedhara,17
+6,3292,217336,Bhadrapur,14
+6,3292,217338,Central Rupandehi,18
+6,3292,217374,Rammani Multiple Campus,6
+6,3292,217625,United Birgunj,21
+6,3292,217626,Shikhalapur,14
+6,3292,217627,Butwal Chautari,16
+6,3292,217628,Kawasoti,26
+6,3292,217723,Sankhu,19
+6,3292,217873,Lumbini Stars,24
+6,3292,218204,Bardibas,20
+6,3292,218266,Nepal National Hospital,24
+6,3292,218433,Vedavyasa,16
+6,3292,218434,Tilottama Suddhodhan,12
+6,3292,218437,Surunga,28
+6,3292,218442,Pokhara University,90
+6,3292,218457,Itabhatta Municipal,15
+6,3292,218468,Purbi Chitwan,21
+6,3292,218489,Manigram,30
+6,3292,218490,Sindhuligadi,15
+6,3292,218541,Kathmandu Medical College- Duwakot,30
+6,3292,218566,Pashupati Nepal Law Campus,20
+6,3292,218574,Urlabari,24
+6,3292,218578,Baneshwor,28
+6,3292,8823368,Lumbini Buddha,25
+6,3292,8823369,Central Bouddha Land,15
+6,3292,8823370,Central Siyari,15
+6,3292,8823378,Waling,11
+6,3292,8823447,Nobel Medical College Teaching Hospital,9
+6,3292,8823532,Mechinagar,15
+6,3292,8823562,"Galkot, Baglung",17
+6,3292,8823813,Nawalpur City,21
+6,3292,8823900,Dakshinkali,17
+6,3292,8823901,Sundarharaicha,12
+6,3292,8823912,Kirtipur,15
+6,3292,8824051,Bhairahawa Chautari,13
+6,3292,8824081,Bhanu,10
+6,3292,8824366,Sunsari,17
+6,3292,8824537,"Gyaneswor, CiST",19
+6,3292,8824674,Marchwar,1
+6,3292,8825041,Peoples Dental College,19
+6,3292,8825044,Yeti Health,9
+6,3292,8825177,Devdaha Medical College,15
+6,3292,8825187,Central Rohini,15
+6,3292,8825215,Nepalgunj Medical College,11
+6,3292,8825231,Patan Heritage,32
+6,3292,8825466,Lalitpur Midtown,12
+6,3292,8825471,Chitwan Medical College,24
+6,3292,8825625,Tilottama,19
+6,3292,8825853,Kathmandu University School of Management,21
+6,3292,8825898,Tribhuvan University,25
+6,3292,8825986,Central Valley Kasthamandap,12
+6,3292,8826007,Balkumari,15
+6,3292,8826017,Himalayan Golfers,20
+6,3292,8826734,Dhading,24
+6,3292,8826740,Shankaracharya,18
+6,3292,8826811,Kamaladi,16
+6,3292,8826910,Naxal Shakti,25
+6,3292,8826972,Janakpurdham,16
+6,3292,8826979,Lamahi,24
+6,3292,8827049,Siddharthanagar,15
+6,3292,8827598,Tinkune Kathmandu,12
+6,3292,8827599,Gongabu North,15
+6,3292,8827606,Gokarneshwor,22
+6,3292,8827634,Kathmandu Kalanki,18
+6,3292,8827726,Matribhumi Baluwatar,17
+6,3292,8827866,Himalayan White House International College,15
+6,3292,8827867,National Medical College,28
+6,3292,8827913,Saptagandaki Multiple Campus,16
+6,3292,8827982,Changu,23
+6,3292,8827984,Kathmandu Height,23
+6,3292,8828026,Gandaki University,22
+6,3292,8828211,Dhangadhi Next Gen,18
+6,3292,8828334,Lumbini Medical College,60
+6,3292,8828338,Kathmandu Horizon,19
+6,3292,8828354,Vision Kathmandu,19
+6,3030,5453,Khamgaon,15
+6,3030,5471,Chandrapur,12
+6,3030,64317,Nagpur Ishanya,32
+6,3030,86045,Nagpur Jit,4
+6,3030,89706,Sadabai Raisoli Women's College,2
+6,3030,89949,RCOEM Nagpur,14
+6,3030,92361,ACT-YCCE,15
+6,3030,212291,TGPCA,1
+6,3030,212796,Jalgaon West,7
+6,3030,212929,Priyadarshini College of Engineering,7
+6,3030,213079,N.I.T. Polytechnic,1
+6,3030,213280,Akola Midtown,19
+6,3030,214311,Satana Baglan,4
+6,3030,214833,Santaji Mahavidyalaya,12
+6,3030,214845,Nagpur,11
+6,3030,215065,JDCOEM,8
+6,3030,215802,Umang,16
+6,3030,216127,Nasik Grape Valley,19
+6,3030,216137,Nagpur Vision,8
+6,3030,216214,VSPM Physio,10
+6,3030,216909,Dharampeth M.P. Deo Memorial Science College,5
+6,3030,217018,Nashik Nine Hills,19
+6,3030,217113,Smt. Manorambai Mundle College of Architecture,3
+6,3030,217117,Shri Lemdeo Patil Mahvidhyalaya,1
+6,3030,217297,"Rajkumar Kewalramani Kanya, Mahavidyalaya",1
+6,3030,217343,Gandhi City Wardha,25
+6,3030,217766,Satana Pride,8
+6,3030,218037,Dada Ramchand Bakhru Sindhu Mahavidyalaya,1
+6,3030,218039,National Fire Service College,19
+6,3030,218107,Nagpur Down Town,1
+6,3030,218211,Nashik Smart City,18
+6,3030,218605,Nasik Youth Force,10
+6,3030,8824017,Nagpur United,5
+6,3030,8824170,K.D.K. College of Engineering,6
+6,3030,8825315,Government College of Engineering Nagpur,10
+6,3030,8825328,Hinganghat,19
+6,3030,8825810,Symbiosis Law School Nagpur,14
+6,3030,8825864,Stepping Stones Nagpur,15
+6,3030,8825992,Nagpur Elite,12
+6,3030,8826006,Godavari Elite,12
+6,3030,8826140,MSGCOPER Nasik Grapecity,14
+6,3030,8826255,Nashik,13
+6,3030,8826258,KVN Naik Inst. of Pharmaceutical Education & Research (Nashik),12
+6,3030,8826297,MVP’s Dr Vasantrao Pawar Medical College Hospital & Research Center-Nashik,17
+6,3030,8826328,"Vrajlal Manilal Vasant College, Nagpur",10
+6,3030,8826359,KR Pandav Mahavidyalaya,14
+6,3030,8826367,"Datta Meghe Medical College, Nagpur",62
+6,3030,8826480,Nasik North,17
+6,3030,8826625,Raisoni Jalgaon,7
+6,3030,8826686,"G H Raisoni College of Arts, Commerce and Science",7
+6,3030,8826688,G H Raisoni University Amravati,1
+6,3030,8826732,Nagpur West Illuminate,9
+6,3030,8826838,City Premier College of Management,21
+6,3030,8826935,City Premier College,13
+6,3030,8827077,Shri Mathuradas Mohota College of Science,19
+6,3030,8827231,JESITMR Nashik,26
+6,3030,8827286,MVPS College of Physiotherapy,23
+6,3030,8827298,G H Raisoni Law College,13
+6,3030,8827305,Visvesvaraya National Institute of Technology (VNIT) Nagpur,9
+6,3030,8827335,Dhanwate National College Nagpur,12
+6,3030,8827338,Anjuman College Of Engineering & Technology,13
+6,3030,8827353,Panjabrao Deshmukh Institute of Management Technology & Research Nagpur,12
+6,3030,8827609,Warora,11
+6,3030,8827638,Ignite Nagpur,10
+6,3030,8827654,G.D. Sawant College Nashik,30
+6,3030,8827685,Balharshah Green City,15
+6,3030,8827687,Malegaon Vision,15
+6,3030,8827711,Asian Institute of Pharmacy Nashik,21
+6,3030,8827813,G H Raisoni Skill Tech University,22
+6,3030,8827820,MGV's Pharmacy College,22
+6,3030,8827836,Amaravati Midtown Shikhar,16
+6,3030,8827865,Amalner,19
+6,3030,8827884,Ashoka Center For Business And Computer Studies,22
+6,3030,8827888,St. Vincent Pallotti College of Engineering and Technology,21
+6,3030,8828050,Ramdeobaba University (RBU),3
+6,3030,8828100,Nashik Nexus,13
+6,3030,8828139,Namco College of Nursing and Research Institute (Nashik),14
+6,3030,8828443,E-Club of Phoenix Rising,12
+6,3030,8828446,G H Raisoni Skill Tech University (Science),12
+6,3030,8828506,Skill Tech Visionaries,15
+6,3030,8828517,Smt. Binzani Mahila Mahavidyalaya,11
+7,3020,47217,Visakha Sattelite City,10
+7,3020,76140,GITAM University,14
+7,3020,88253,Sabala of Sri Prakash,19
+7,3020,88274,Young Leaders of Sri Prakash,13
+7,3020,90679,Vijayawada Mid-Town,33
+7,3020,212314,Pragati Surampalem Central,3
+7,3020,212347,Dharmapuri,12
+7,3020,212449,Rajiv Gandhi Institute of Law,2
+7,3020,216101,Vizianagarram Central Ekta,63
+7,3020,217138,PVP Siddhartha Institute of Technology,22
+7,3020,218399,Aikya Kakinada,10
+7,3020,218510,Gayatri Vidya Parishad,28
+7,3020,223102,RK College,12
+7,3020,8823836,PSCMR College of Engineering & Technology,15
+7,3020,8823862,M. R. College,1
+7,3020,8823973,Rajahmundry River City,24
+7,3020,8823977,Coastal Andhra (Tuni),18
+7,3020,8824255,Vizag Elite,5
+7,3020,8824456,Aditya Degree College,1
+7,3020,8824460,Sanjeev Institute of Planning and Management,1
+7,3020,8825191,Vijayawada,13
+7,3020,8825286,RRC AEC Surampalem,14
+7,3020,8825696,Vizag Couples PRISM,11
+7,3020,8825812,Royal City Bezawada,30
+7,3020,8825824,Vizag Champions,15
+7,3020,8825917,Vizag Diamonds,15
+7,3020,8825926,Phalguna Kshetram Vijayawada,6
+7,3020,8826261,Vanitha Viveka Degree College Tuni,4
+7,3020,8826262,Naipunya Aditya Degree College Tuni,9
+7,3020,8826929,Vijayawada Elite League,21
+7,3020,8826944,Vinanda Degree College,18
+7,3020,8826952,KVSR Siddhartha College of Pharmaceutical Sciences,14
+7,3020,8826954,Atoma of Aditya Degree College,16
+7,3020,8826955,Aarunya of Aditya Degree College,19
+7,3020,8826956,Narthanasala Dance Academy,15
+7,3020,8826957,Yuvathi of VS Lakshmi Degree College,15
+7,3020,8827027,Vizag Royal Claws,13
+7,3020,8827051,Kakinada Yoda,34
+7,3020,8827164,Idaya of Madonna College,40
+7,3020,8827174,Padmavathi of Pithapur Raja Govt. College,24
+7,3020,8827177,Venkateswara of Pithapur Raja Govt. College,19
+7,3020,8827185,Vijayawada Sena,14
+7,3020,8827369,Kakinada Elite City,19
+7,3020,8827979,A. S. Raja Mahila Junior College,22
+7,3150,7575,Secunderabad,22
+7,3150,7613,Narasaraopet,7
+7,3150,7675,Guntur (Main),4
+7,3150,57139,In Bhadra Sarapaka,31
+7,3150,66518,St. Ann's Degree College for Women,170
+7,3150,77962,Hyderabad East,67
+7,3150,84497,Sunrise,12
+7,3150,84602,Bhagyanagar,18
+7,3150,90953,St. Peters Engineering College,42
+7,3150,91376,G. Narayanamma Institute of Technology & Science(Women),30
+7,3150,91856,New Age Engineers,8
+7,3150,212682,Hyderabad Himayat Nagar,19
+7,3150,214391,Institute of Hotel Management,12
+7,3150,217441,VILLA MARIE,51
+7,3150,218314,Secunderabad Medicos,95
+7,3150,218324,Osmania Medical College,210
+7,3150,218646,Apollo Medical College,57
+7,3150,8823475,Utkarsh,25
+7,3150,8823651,Keshav Memorial Institute of Technology,78
+7,3150,8823946,Hyderabad Utsav,8
+7,3150,8824050,Rising Thunders,5
+7,3150,8824520,Hyderabad Corporates,14
+7,3150,8824585,QIS Microbirds,6
+7,3150,8824587,QIS Thunders,3
+7,3150,8824640,Hyderabad Mega City,22
+7,3150,8824791,Hyderabad North,9
+7,3150,8825105,Hyderabad The Legends,38
+7,3150,8825123,Narasaraopet Phoenix,11
+7,3150,8825322,BVRIT Hyderabad College of Engineering for Women,97
+7,3150,8825385,BBCIT (Bankatlal Badruka College of Information Technology),54
+7,3150,8825453,SFC Hyderabad Pearls,177
+7,3150,8826412,Hyderabad Medicos,61
+7,3150,8826415,Mamata Academy of Medical Sciences,135
+7,3150,8826524,Hyderabad Visionaries,30
+7,3150,8826951,Mahindra University,30
+7,3150,8826963,Government Vocational Junior College,20
+7,3150,8827312,Woxsen University,26
+7,3150,8827528,VJ Degree College,26
+7,3150,8827537,Nirmala College of Pharmacy,25
+7,3150,8827769,Falcon,24
+7,3150,8827778,Martur,16
+7,3150,8827824,Martur Central,20
+7,3150,8827887,Guntur Aadarsh Abhyudaya,8
+7,3150,8827926,Sri Harshini Degree College,18
+7,3150,8827968,Malineni Lakshmaiah Women's Engineering College Guntur,18
+7,3150,8827969,KKR & KSR Institute of Technology and Sciences,16
+7,3150,8828015,Hyderabad Royals,12
+7,3150,8828153,Kanoon Bhagyanagar,15
+7,3150,8828166,Hyderabad Trailblazers,20
+7,3150,8828181,Government Polytechnic Mahabubnagar,26
+7,3150,8828323,Kokapet Aureum,14
+7,3150,8828378,Gokaraju Rangaraju Institute of Engineering and Technology Hyderabad,23
+7,3150,8828406,KGBV Pothavaram,20
+7,3160,90434,"College of Agricultural Engineering (CAE), Raichur",1
+7,3160,214621,MSR Degree College,1
+7,3160,216349,DRW College,1
+7,3160,217170,Navanandi,1
+7,3160,217688,Gulbarga Suncity,1
+7,3160,8823757,Bidar Heritage,1
+7,3160,8823758,Bidar Legacy,1
+7,3160,8823828,Vani Sakkare,1
+7,3160,8823829,VGFGC,1
+7,3160,8824225,Rajampet,1
+7,3160,8824226,Servo,1
+7,3160,8824227,Spoorthi,2
+7,3160,8824230,SRIT Ananthapuramu,21
+7,3160,8824231,Women's M. M. Degree College Raichur,1
+7,3160,8824235,Govt Polytechnic Raichur,1
+7,3160,8824237,JNTUA CE Ananthapuramu,2
+7,3160,8824238,M.M. Degree College Raichur,1
+7,3160,8824239,Nellore Sarvodaya,1
+7,3160,8824240,Nellore Shakthi,6
+7,3160,8824246,Amrutha Ayurveda Medical College & Hospital CTA.,1
+7,3160,8824247,Amrutha Ayurveda Medical Colege C.T.A.,1
+7,3160,8824290,"Sri Virat Degree College, Yapaladinni",1
+7,3160,8824291,"Virat Degree College, Yapaladinni",2
+7,3160,8826959,R G Institute of Commerce & Management,20
+7,3160,8827057,Guntakal Elites,8
+7,3160,8827249,Helpinghearts-Rayachoty Govt. Polytechnic College,14
+7,3160,8827396,A.R.M. First Grade College Davanagere,20
+7,3160,8828110,Anantapur Giving Hands,15
+7,3160,8828236,"B. V. Bhoomaraddi College of Arts, Science and Commerce Bidar",17
+7,3160,8828250,Tadipatri Impact Leaders,14
+7,3160,8828252,Chaitanya Bharathi Institute of Technology Proddaturu,7
+7,3160,8828313,"Karnataka Arts, Science and Commerce College Bidar",15
+7,3160,8828404,SJM Institute of Technology,14
+7,3160,8828527,D. K. Govt. College for Women Nellore,14
+7,3170,7813,Belgaum South,24
+7,3170,7827,Vasco Da Gama,27
+7,3170,7839,Sangli,5
+7,3170,7849,Panjim,40
+7,3170,7867,Mapusa,59
+7,3170,7883,Kolhapur,14
+7,3170,7939,Belgaum,5
+7,3170,43308,Chiplun,12
+7,3170,43396,Kolhapur Midtown-Phoenix,11
+7,3170,76816,Bicholim,10
+7,3170,90368,Venugram-Belgaum,24
+7,3170,91052,Jaysingpur,9
+7,3170,92030,KLE CBALC,7
+7,3170,92225,Bhatkal,4
+7,3170,212580,Lote,13
+7,3170,213062,Tasgaon Grape City,17
+7,3170,213732,Krishna Valley,20
+7,3170,214491,"Government Polytechnic College, Karwar",2
+7,3170,214497,"Shivaji College of Educatin, Baad, Karwar",2
+7,3170,215190,Trinity College,3
+7,3170,215206,"SDM Degree College, Honnavar",2
+7,3170,216092,St. Xaviers College,3
+7,3170,216141,KIT Sunshine,8
+7,3170,216241,"Sarohini College of Pharmacy ""Samarpan""",12
+7,3170,216714,IHM Catering Technology & Applied Nutrition,12
+7,3170,216971,Margao Midtown,14
+7,3170,217366,Shreeya College of Nursing,1
+7,3170,217393,Haveri,29
+7,3170,217724,"SJMVS BBA COLLEGE FOR WOMEN, HUBLI",1
+7,3170,217823,"Shri Santram PU College, Athani",1
+7,3170,217852,Hupari,4
+7,3170,217888,Ichalkaranji Nalanda,1
+7,3170,217893,A. R. Patil Kanya College Ichalkaranji,1
+7,3170,217897,Annasaheb Dange College Hatkanangale,1
+7,3170,217898,"Rajarshi Shahu College, Rukadi",2
+7,3170,217899,Atigare,1
+7,3170,218019,Presentation Girl's Composite P.U. College,10
+7,3170,218020,Vidya P Hanchinmani PU Science College,1
+7,3170,218023,Sawantwadi,19
+7,3170,218304,Sahyadri Pashan,12
+7,3170,218339,Ichalkaranji Central,1
+7,3170,218369,Belgaum Yuva Darpan,29
+7,3170,218715,Panhala,1
+7,3170,218716,Dakkhancha Raja Jotiba (Wadiratnagiri),1
+7,3170,225525,KLE's GH BCA Haveri,34
+7,3170,8823356,GIC,1
+7,3170,8823357,IEMS,1
+7,3170,8823546,Swarajya,2
+7,3170,8823882,Belgaum Lingraj College,2
+7,3170,8824524,Shantiniketan,1
+7,3170,8824526,Gokak,1
+7,3170,8824549,Sanjeevini Pharmacy College,1
+7,3170,8824632,Smt. C. B. Shah Mahila Mahavidyalay,4
+7,3170,8824633,Bharat College Dharwad,1
+7,3170,8824637,Government College Navalur,1
+7,3170,8824776,Bijapur,1
+7,3170,8824878,Dharwad Pristine,1
+7,3170,8824881,JSS College of Speech & Hearing Dharwad,1
+7,3170,8824914,Sunshine Sangli,11
+7,3170,8824924,Kolhapur Central,16
+7,3170,8824934,RPD College,1
+7,3170,8825323,Rising Youth Banda,15
+7,3170,8825361,KLECBA Hubli,28
+7,3170,8825555,KLE Society's College of BCA RLS Institute Belagavi,5
+7,3170,8825559,KLE BCA PCJSC Hubballi,27
+7,3170,8825628,MES College of Nursing,7
+7,3170,8825658,Ratnagiri Midtown,11
+7,3170,8825730,Sangli Midtown Synergy,9
+7,3170,8825839,JT College of BBA & BCA Gadag,14
+7,3170,8825974,KLE's College of BBA & BCA Dharwad,14
+7,3170,8826065,S.J.M.V.S. Womens BBA College,12
+7,3170,8826216,Vivekanand College Kolhapur,7
+7,3170,8826663,Government College Khandola,10
+7,3170,8827015,Ichalkaranji Executive,32
+7,3170,8827386,Curchorem Sanvordem,16
+7,3170,8827401,M.E.S Commerce College,1
+7,3170,8827402,Uttara Kannada United,7
+7,3170,8827412,"Shivaji Arts, Commerce and BCA College",14
+7,3170,8827416,Karwar Paschim,5
+7,3170,8827510,KLE's GI Bagewadi BCA BBA,4
+7,3170,8827531,Dharwad Deccan,16
+7,3170,8827532,KLE College of BCA Khanapur,16
+7,3170,8827538,JGND Bhartesh College,17
+7,3170,8827542,Khed City,16
+7,3170,8827550,Chhatrapati Shivaji College of Agriculture Oros,15
+7,3170,8827552,KLE's MP Commerce College Raibag,15
+7,3170,8827556,ASPM College Sangulwadi,15
+7,3170,8827557,Hubbali,11
+7,3170,8827698,Belgaum Elite,19
+7,3170,8827734,KLE Society's College of BCA Bailhongal,15
+7,3170,8827758,Kousali Institute of Management Studies Dharwad,25
+7,3170,8827840,K. E. Board First Grade Arts & Commerce PU College Dharwad,14
+7,3170,8827921,Ponda,15
+7,3170,8827934,Shree Pushpasen Sawant College of Pharmacy,38
+7,3170,8827935,KLE BCA College Mahalingpur,12
+7,3170,8827953,Pattan-Kodoli,25
+7,3170,8827963,Anuvartik Mirji Bharatesh Institute of Technology Belagavi,20
+7,3170,8828027,Hupari Pioneers,24
+7,3170,8828041,KLS Gogte Institute of Technology,15
+7,3170,8828045,Smt. Shakuntala Institute of Nursing Education,12
+7,3170,8828046,Dharwad Luminous,11
+7,3170,8828108,S. B. Khade Mahavidyalaya Koparde,7
+7,3170,8828113,KLE's College of BCA Sankeshwar,19
+7,3170,8828331,Narayan Zantye College of Commerce Champions,12
+7,3170,8828332,S. S. Dempo College Autonomous,38
+7,3170,8828357,Goa College of Home Science Achievers,12
+7,3170,8828387,D.Y.P. Sunshine,15
+7,3170,8828411,KLE Society's Institute of Management Studies and Research Hubballi,23
+7,3181,7949,Mangalore City,20
+7,3181,7987,Puttur,11
+7,3181,7999,Mysore,36
+7,3181,90722,Mysore East,14
+7,3181,213039,Coorg Institute of Technology,5
+7,3181,215162,Srinivas University College of Engineering & Technology,3
+7,3181,215555,Govt. First Grade College Siddakatte,1
+7,3181,215990,Spandan Somwarpet Hills,2
+7,3181,215994,St. Joseph Degree College Somwarpet,3
+7,3181,215995,B.T.C.G. Govt. First Grade College Yadoor,1
+7,3181,216348,Forestry College Ponnampet,1
+7,3181,216654,Besant P.G. Studies in Commerce,3
+7,3181,217329,Government 1st Grade Degree College Vamadapadavu,1
+7,3181,217331,GFGC Mudipu,2
+7,3181,217387,SNM Polytechnic,1
+7,3181,217599,Govt First Grade College Punjalakatte,1
+7,3181,217824,"Yenopaya Institute of Arts, Science, Commerce & Management",2
+7,3181,217825,Canara P.G. Centre For Commerce,2
+7,3181,217834,Sullia,2
+7,3181,8823284,JSS Law College Mysore North,21
+7,3181,8823387,NIE First Grade College,12
+7,3181,8824133,Pragathi Paramedical,7
+7,3181,8824497,De Paul College,12
+7,3181,8825680,St Aloysius College,4
+7,3181,8825967,Kodagu,20
+7,3181,8825968,MIT First Grade College,7
+7,3181,8825969,Mysore South East,18
+7,3181,8826032,Mysore Mid Town,12
+7,3181,8826341,Sullia United,10
+7,3181,8826347,Sri Vani Vilas Urs Women's First Grade College,21
+7,3181,8826474,Aramane Nagari,20
+7,3181,8826927,National Institute of Technology Karnataka,52
+7,3181,8827516,Krishnarajanagara,12
+7,3181,8827605,Nitte University,26
+7,3181,8827611,SDM MBA Mangalore,12
+7,3181,8827665,Thingalady,12
+7,3181,8827691,Seshadripuram Degree College Mysore,12
+7,3181,8827694,Trinity College Mysore,38
+7,3181,8827701,Hindustan First Grade College,15
+7,3181,8827703,Mysore School of Design,19
+7,3181,8827738,National Institute of Engineering Mysore,120
+7,3181,8827740,Mahajana FGC Mysore,22
+7,3181,8827745,Mysore School of Architecture,15
+7,3181,8827748,E-Club of Mysuru Performing Artists,12
+7,3181,8827807,Mysuru Trailblazers,12
+7,3181,8827885,Mangalore Swastika,29
+7,3181,8827889,Swastika National Business School,38
+7,3181,8828111,Govt. First Grade College Jidekal Puttur,15
+7,3181,8828112,Sri Pragathi Vistara College for Aviation and Management Puttur,15
+7,3181,8828115,Akshaya College,14
+7,3181,8828178,Teresian College,17
+7,3181,8828180,Government First Grade College for Women Madikeri,16
+7,3181,8828182,Keyyur,20
+7,3181,8828200,Manel Srinivas Nayak Institute of Management (MSNIM),12
+7,3181,8828201,BIMS University of Mysore,21
+7,3181,8828228,Vidyavardhaka College of Engineering,14
+7,3181,8828240,Cauvery College Gonikoppal,12
+7,3182,8003,Manipal,27
+7,3182,74684,"Dr. T.M.A. Pai Polytechnic, Manipal",3
+7,3182,89844,Karkala,11
+7,3182,212957,Udupi,25
+7,3182,214342,MPMG College,2
+7,3182,215303,"Muniyal Ayurveda College, Manipal",4
+7,3182,215339,Malnad College of Engineering,4
+7,3182,215361,"Netra Jyothi College of Optometry & Paramedical Science, Udupi",3
+7,3182,215507,Sagri,2
+7,3182,215518,Hassan Institute of Medical Sciences,4
+7,3182,215571,Udupi Dhnavantari College & School of Nursing,5
+7,3182,215923,NMAM Institute of Technology,6
+7,3182,216157,Rajeev Polytechnic,4
+7,3182,216443,Manipal Academy of Higher Education,4
+7,3182,216500,K.V.S.M. College Katapady,2
+7,3182,216502,Katpady,2
+7,3182,216781,SDM Royals,1
+7,3182,216799,Govt. Engineering College,1
+7,3182,216810,Govt. Science College,1
+7,3182,217464,Brahmavar,11
+7,3182,217485,Govt. Polytechnic College Manipal,2
+7,3182,217486,Government Junior College-Kemmannu,1
+7,3182,217487,Milagres College Kallianpur,1
+7,3182,217488,"JNNCE, Shimoga",1
+7,3182,217501,A S S I T I Billady,2
+7,3182,217520,Bahubali College of Engineering,4
+7,3182,217550,Dr. G. Shankar Gov. Women First Grade College,2
+7,3182,217569,Koteshwara,22
+7,3182,217601,ITI Pragathi Nagara,2
+7,3182,217733,Pragathi Dr. B.B. Hedge First Grade College Kundapura,1
+7,3182,217736,Govt. Polytechnic Karkala,1
+7,3182,217737,Sri Bhuvanedra College Karkala,2
+7,3182,217761,Sharavathi 1st Grade College,2
+7,3182,217813,Kamala Nehru Shimoga,1
+7,3182,217876,Seva,2
+7,3182,217924,Ashothara Seva Jayapura,1
+7,3182,218004,S D M C Ayurveda Kuthpadi,5
+7,3182,218444,Manipal Central,12
+7,3182,8823650,Shirdi Sai Degree College,2
+7,3182,8824548,Subasnagara,25
+7,3182,8824785,Kadur,1
+7,3182,8825039,Gangolli,1
+7,3182,8825729,Shimoga North Elite,26
+7,3182,8826217,Aaraike,15
+7,3182,8826805,Government First Grade College Byndoor,12
+7,3182,8827099,Chikkamagaluru Institute of Medical Sciences,9
+7,3182,8827160,Shimoga Stars,14
+7,3182,8827176,Udupi Dhanvanthari College of Nursing,12
+7,3182,8827774,Kota-Saligrama,13
+7,3182,8828004,Sanjeevini Govt. Degree College Menase,21
+7,3182,8828226,Vaidya Institute of Nursing and Paramedical Sciences,15
+7,3182,8828329,Kasturba Medical College Manipal,17
+7,3182,8828449,Good Citizen College,13
+7,3182,8828514,Rajeev Institute of Technology Hassan,49
+7,3191,8081,St. Joseph's College Of Commerce,11
+7,3191,8143,Jyoti Nivas College,28
+7,3191,8167,Bangalore Vijayanagar,17
+7,3191,8185,Bangalore Jayanagar,52
+7,3191,68941,R.V.C.E.,31
+7,3191,84598,S.S.M.R.V. College,52
+7,3191,89212,Koramangala,44
+7,3191,89320,Bishop Cotton Womens Christian College,17
+7,3191,91509,BMSCE,76
+7,3191,91519,Bangalore South Parade,2
+7,3191,91568,Shantiniketan,8
+7,3191,91584,PES University,29
+7,3191,212622,Banashankari,21
+7,3191,212627,Mount Carmel College,48
+7,3191,212680,T.S.M.T.,17
+7,3191,213076,Shishu Mandir,16
+7,3191,213238,KSSEM,8
+7,3191,213531,Sri Bhagawan Mahaveer Jain College KGF,2
+7,3191,213555,Marathahalli,17
+7,3191,213579,Jain Evening College,35
+7,3191,214015,Bangalore Orchards,16
+7,3191,215514,Bangalore Southwest,14
+7,3191,215974,K.G.F. Community,9
+7,3191,216417,Atria Institute of Technology,107
+7,3191,217186,Bangalore East,6
+7,3191,217243,Bengaluru South End,21
+7,3191,217504,"Govt. First Grade College, Ramanagara",6
+7,3191,218214,Bengaluru United,15
+7,3191,218245,Palmville,3
+7,3191,218259,Bangalore Aagneya,24
+7,3191,8823249,"Narsee Monjee Institute of Mangement Studies, Bangalore",47
+7,3191,8823262,Bengaluru HSR,21
+7,3191,8823827,Bengaluru Harmony,14
+7,3191,8823877,Bangalore JP Nagar,63
+7,3191,8824041,Ramanagara,4
+7,3191,8824187,Prestige Falcon City,18
+7,3191,8824329,A P S College of Engineering,6
+7,3191,8824377,NMIT-MBA,8
+7,3191,8824472,St. Francis de Sales College,2
+7,3191,8824518,Samarpane RC College,28
+7,3191,8824521,Krupanidhi Group of Institutions,18
+7,3191,8824817,Sacred Heart Degree College for Women,24
+7,3191,8824902,DA Pandu RV Dental College,2
+7,3191,8824988,Bangalore Revolution,19
+7,3191,8825064,MEDIKARDIA,20
+7,3191,8825219,Bangalore Advaitha,2
+7,3191,8825365,PES University Electronic City,5
+7,3191,8825481,Indian Institute of Fashion Technology,8
+7,3191,8825547,Seshadripuram Institute of Commerce & Management,6
+7,3191,8825562,Seshadripuram Academy of Business Studies,13
+7,3191,8825916,Bangalore Institute of Technology,10
+7,3191,8825970,Bangalore Prime,14
+7,3191,8826053,R. V. University,18
+7,3191,8826232,Bengaluru BTM,27
+7,3191,8826292,Maharani Lakshmi Ammanni College,16
+7,3191,8826295,Ghousia College of Engineering,13
+7,3191,8826343,BSVP First Grade College,7
+7,3191,8826417,KLE Law College,39
+7,3191,8826516,RNS Institute of Technology,17
+7,3191,8826526,V.E.T First Grade College JP Nagar,15
+7,3191,8826562,Bangalore Spandana,4
+7,3191,8826633,Bangalore High Grounds,32
+7,3191,8826661,Bengaluru Avyanna,18
+7,3191,8826819,SEI College Tejas,45
+7,3191,8826865,R V College of Architecture,17
+7,3191,8826924,New Horizon College,15
+7,3191,8826961,AMC Engineering College,3
+7,3191,8827267,Ramaiah College of Law,22
+7,3191,8827495,SRNGS Boys Hostel,33
+7,3191,8827702,Padmashree Institute of Management and Sciences,20
+7,3191,8827781,Sri Saraswathi Vidyanikethana,18
+7,3191,8827817,Krupanidhi College of Commerce & Management,12
+7,3191,8827855,Madanapalle Institute of Technology and Sciences,62
+7,3191,8827862,Bangalore Neo Minds,24
+7,3191,8827863,Shri Gnanambica Degree College Madanapalle,39
+7,3191,8827943,S-VYASA,17
+7,3191,8828097,Dayananda Sagar College of Dental Sciences,15
+7,3191,8828123,SVCE Tirupati,106
+7,3191,8828149,Govt. Engg. College Ramanagara,14
+7,3191,8828165,NSB Bangalore,27
+7,3191,8828194,Patel Group of Nursing,15
+7,3191,8828199,Sacred Heart College - UG,15
+7,3191,8828305,Bangalore South,25
+7,3192,8165,Bangalore West,32
+7,3192,8173,Bangalore R.T. Nagar,9
+7,3192,8187,Bangalore Indiranagar,13
+7,3192,8199,Bangalore,79
+7,3192,61077,Baldwin Women's Methodist College,11
+7,3192,68154,Presidency College,18
+7,3192,88694,Yelahanka,45
+7,3192,89917,Bangalore Golden Rock,7
+7,3192,90196,Bangalore North West,10
+7,3192,91484,Swarna Bengaluru,43
+7,3192,212458,Surana College,38
+7,3192,212785,C M R I T,17
+7,3192,212892,MES College,15
+7,3192,212992,Ramaiah Institute of Management (RIMS),42
+7,3192,214320,GEMs B School,15
+7,3192,214429,Seshadripuram Institute of Management Studies,25
+7,3192,215080,Bangalore Rajmahal Vilas,25
+7,3192,215353,Vidyaranyapura,52
+7,3192,215387,AIMIT College,15
+7,3192,215552,BMS Yelahanka,34
+7,3192,215774,Bangalore Junction,20
+7,3192,216045,AIMS Institute of Higher Education,16
+7,3192,216046,Bishop Cotton Yelahanka,3
+7,3192,217197,Bangalore Basaveshwaranagar,18
+7,3192,217238,Surana College Peenya,7
+7,3192,217365,Presidency University Bangalore,10
+7,3192,8823830,Bengaluru Nagasandra,32
+7,3192,8823923,Bengaluru Orion Gateway,19
+7,3192,8823940,VBR College,19
+7,3192,8824042,St Pauls College,1
+7,3192,8824314,St. Claret College,13
+7,3192,8824484,Agragami Degree College,1
+7,3192,8825021,RUAS,44
+7,3192,8825097,Bangalore Bhuvaneshwari Nagar,12
+7,3192,8825126,Sai Vidya Institute of Technology,119
+7,3192,8825140,Falcon Youth,19
+7,3192,8825298,RajaRajeswari College of Engineering,1
+7,3192,8825496,MES Institute of Management,2
+7,3192,8825501,Silicon City,15
+7,3192,8825840,Bangalore Udyog,32
+7,3192,8825975,Bangalore Warriors,10
+7,3192,8826152,Jyothy Institute of Technology,28
+7,3192,8826201,Sri Basaveshwara First Grade College,12
+7,3192,8826279,Sree Siddaganga First Grade College,12
+7,3192,8826418,GITAM Bengaluru,12
+7,3192,8826511,Yenepoya,65
+7,3192,8826605,Bangalore Oasis,10
+7,3192,8826606,Bengaluru Nava Chaitanya,9
+7,3192,8826631,Bengaluru Avinya,5
+7,3192,8826693,Christ University Central Campus,30
+7,3192,8826703,Ambedkar Institute of Technology,15
+7,3192,8826766,Bangalore Nandini,20
+7,3192,8826801,St. Annes Degree College for Women,14
+7,3192,8826806,RPA First Grade College Rajajinagar,18
+7,3192,8826849,St. Anne's First Grade College for Women,25
+7,3192,8826946,Aditya Institute of Management Studies,44
+7,3192,8827053,Siddaganga Institute of Technology Tumakuru,15
+7,3192,8827146,"M S Ramaiah College of Arts, Science and Commerce",19
+7,3192,8827200,Triveni College,31
+7,3192,8827247,M. S. Engineering College,13
+7,3192,8827415,HKBK Group of Institutions,15
+7,3192,8827481,Bengaluru Compassion Crew,14
+7,3192,8827555,Acharya Bangalore B School,4
+7,3192,8827567,MP Birla Institute of Management,17
+7,3192,8827575,United International Business School,30
+7,3192,8827584,Rajanukunte Royals,5
+7,3192,8827585,Sri Guru Sai First Grade College,45
+7,3192,8827601,Charan's Degree College,12
+7,3192,8827603,Sahakaranagar,12
+7,3192,8827608,Koshys Institute of Management Studies Autonomous,20
+7,3192,8827610,Soundarya Institute of Management and Science,21
+7,3192,8827620,HKES Sree Veerendra Patil Degree College,15
+7,3192,8827752,Dhanwantri Institutions,39
+7,3192,8827756,Vidya Para Medical College,12
+7,3192,8827782,NBC College,27
+7,3192,8827833,Christ University Bangalore Yeshwanthpur Campus,163
+7,3192,8827838,Gulmohar KIT MBA Department Tiptur,12
+7,3192,8828021,BNM Institute of Technology,18
+7,3192,8828029,Sri Sai College for Women,19
+7,3192,8828032,Seshadripuram College,19
+7,3192,8828051,Mandya,24
+7,3192,8828060,H K Veeranna Gowda College,12
+7,3192,8828351,Srirangapatna,14
+7,3192,8828358,Christ University Bannerghatta Road Campus,36
+7,3192,8828466,Christ University Kengeri Campus,61
+7,3192,8828495,Government First Grade College Chikkanayakanahalli Kalpataru Youths,15
+7,3131,7283,Poona South,13
+7,3131,7295,Pimpri,58
+7,3131,45125,Pune Shaniwarwada,10
+7,3131,49040,Pune Sinhagad Road,30
+7,3131,69048,Pune Kalyani Nagar,30
+7,3131,80991,Pune Katraj,13
+7,3131,85530,Pune Mideast,43
+7,3131,90983,Pune Pride,21
+7,3131,91148,Sai Balaji Education Society,120
+7,3131,91641,Pune Warje,35
+7,3131,91876,Aundh,18
+7,3131,212790,Pune Cantonment,15
+7,3131,212931,"Modern College of Arts, Science & Commerce",22
+7,3131,213166,Pune Heritage,21
+7,3131,213849,Panvel Industrial Town,21
+7,3131,214094,Vibrants,26
+7,3131,214181,ALUMNI,18
+7,3131,214399,Panvel Central,17
+7,3131,214473,Pune Royal,26
+7,3131,215158,Daund College,17
+7,3131,215167,Bibwewadi Pune,30
+7,3131,215185,Dr. D. Y. Patil B School,19
+7,3131,215402,Rajarshi Shahu College of Engineering- Tathawade,4
+7,3131,215650,Vishwakarma Institute of Technology Pune,54
+7,3131,215663,Koregaon Park,25
+7,3131,215996,Viman Nagar,10
+7,3131,216012,D. Y. Patil International University,42
+7,3131,216452,Modern College Ganeshkhind Pune,9
+7,3131,217226,Panvel Elite,15
+7,3131,217270,Pune Camp Next Gen,26
+7,3131,217271,Pune Zenith,20
+7,3131,217310,Patalganga,14
+7,3131,217388,Humanitas,5
+7,3131,217438,AIT,13
+7,3131,217454,Symboisis Law Viman Nagar,80
+7,3131,217518,Indira University,34
+7,3131,218199,Pune Renaissance,24
+7,3131,218200,GEM,14
+7,3131,218252,Pune Camp Pioneers,30
+7,3131,218320,Pune Pristine,3
+7,3131,218693,Khopoli,14
+7,3131,218738,Indreshwar,6
+7,3131,8823837,Alibag Seashore,12
+7,3131,8823957,Pune City Fortune,14
+7,3131,8824015,Pune City,14
+7,3131,8824104,Magarpatta TrendSetters,14
+7,3131,8824138,New Panvel-CKT College,3
+7,3131,8824186,Baramati,15
+7,3131,8824256,DIVYAZEP (S.P. College Pune),26
+7,3131,8824344,Pune Pristine Paradise,25
+7,3131,8824638,Pune Wisdom,5
+7,3131,8824661,Ramkrishna More College,9
+7,3131,8824993,MIT Academy of Engineering,31
+7,3131,8825176,MU College of Commerce Pimpri,19
+7,3131,8825207,Symbiosis Skills and Professional University,15
+7,3131,8825261,Konkan Gyanpeeth Rahul Dharkar College of Pharmacy Karjat,11
+7,3131,8825267,Pune Nexus,12
+7,3131,8825270,Pune Synergy Next Gen,15
+7,3131,8825271,Sancheti Healthcare Academy,17
+7,3131,8825319,Disha Alandi,11
+7,3131,8825382,Sinhgad Institute of Management and Computer Application,13
+7,3131,8825529,DY Patil College of Engineering,40
+7,3131,8825815,Nigdi-Pune,24
+7,3131,8825918,Pimpri Elite,22
+7,3131,8825923,Pune Baner,23
+7,3131,8825935,Pune Metro,28
+7,3131,8826014,MGM's Institute of Management Studies and Research,47
+7,3131,8826236,Aundh Smartcity,18
+7,3131,8826281,Sinhgad College of Pharmacy,29
+7,3131,8826293,Christ University Lavasa,11
+7,3131,8826363,C.K.T. ACS College New Panvel,13
+7,3131,8826390,Anekant Institute of Management Studies,16
+7,3131,8826471,Pen Heritage,15
+7,3131,8826479,Pune Gandhi Bhavan Adhyapak Mahavidyalaya,8
+7,3131,8826482,Pune Phoenix,19
+7,3131,8826497,Pune's Yuva,10
+7,3131,8826615,Pune City Legends,15
+7,3131,8826632,Brihan Maharashtra College of Commerce,34
+7,3131,8826658,Universal AI University,38
+7,3131,8826659,Balewadi High Street,15
+7,3131,8826674,Pune City Prabodhan,9
+7,3131,8826699,Government Industrial Training Institute (Male) Mulshi,16
+7,3131,8826700,Genba Sopanrao Moze College of Engineering,21
+7,3131,8826718,Pune Samrajya,32
+7,3131,8826725,Pune Vishwam,15
+7,3131,8826782,MIMA Institute of Management,31
+7,3131,8826783,International Institute of Management and Human Resource Development (W),4
+7,3131,8826851,Dr. Babasaheb Ambedkar College Aundh,50
+7,3131,8826885,Pune Westside,6
+7,3131,8826968,S. B. Patil College of Architecture and Design,15
+7,3131,8826992,Ajeenkya DY Patil Group,12
+7,3131,8827103,Bavdhan Pioneers,18
+7,3131,8827434,Roar NIBM,24
+7,3131,8827442,Anantrao Pawar College Pirangut,30
+7,3131,8827499,Pune University,18
+7,3131,8827500,Pune Aurora,8
+7,3131,8827547,Golden Talegaon Dabhade,24
+7,3131,8827789,Bharati Vidyapeeth New Law College Pune,22
+7,3131,8827860,Udyognagari Drishti,29
+7,3131,8828101,Symbiosis Artificial Intelligence Institute,45
+7,3132,7317,Latur Mid-Town,52
+7,3132,7335,Jalna,35
+7,3132,51381,Aurangabad Airport,16
+7,3132,91936,Jalna Central,19
+7,3132,217545,"Meenalben Mehta College, Panchgani",1
+7,3132,218270,Shrirampur,1
+7,3132,218307,Goverment Polytechnic Ahmednagar,1
+7,3132,218329,Ahmednagar Midtown Vadagao Savatal,1
+7,3132,218334,Shree Nageshwar Private Industrial Training Institute,1
+7,3132,218340,Satara 7 Hills,11
+7,3132,218591,Samarthya Solapur,15
+7,3132,8823204,"Chhatrapati Shivaji College, Omerga (Girls) Jijau",1
+7,3132,8823776,Jalna Rainbow,13
+7,3132,8823911,Karad City,27
+7,3132,8823947,Latur Central,15
+7,3132,8824364,Ambajogai City,7
+7,3132,8824630,Walchand College,1
+7,3132,8824738,Wai,10
+7,3132,8825104,Sinhgad College Pandharpur,15
+7,3132,8826044,Panchgani,23
+7,3132,8826648,Balasaheb Desai College,14
+7,3132,8826993,Barshi,15
+7,3132,8826998,Tembhurni,13
+7,3132,8827052,PES College of Engineering Chhatrapati Sambhajinagar,24
+7,3132,8827222,Beed Diamond,15
+7,3132,8827266,Swami Vivekanand College of Pharmacy Udgir,16
+7,3132,8827309,Sanjivani University,18
+7,3132,8827365,DHB Soni College,12
+7,3132,8827367,Swami Vivekanand College of Nursing Udgir,16
+7,3132,8827371,Swami Vivekanand Mahavidhyalaya Udgir,15
+7,3132,8827478,Malkapur,14
+7,3132,8827504,Umbraj Town,15
+7,3132,8827689,SMSMPITR Akluj,13
+7,3132,8827693,Smart Orchid College,18
+7,3132,8827832,CSN Next Gen Alliance,15
+7,3132,8827861,Shree Santkrupa College of Pharmacy Ghogaon,15

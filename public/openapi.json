@@ -351,14 +351,14 @@
           "Leaderboards"
         ],
         "summary": "Ranked Leaderboards & Top Charts",
-        "description": "Returns top rankings across South Asia for largest clubs (by membership), top TRF donors, highest arrears dues, and top districts. Supports optional filtering by district, zone, base, and category.",
+        "description": "Returns top rankings across South Asia for largest clubs, fastest membership growers vs July 1 (clubs_by_member_growth; South Asia only), top TRF donors, highest arrears, at-risk clubs, and top districts (including Rotaract member growth and Interact growth). Supports optional filtering by district, zone, base, country, and category.",
         "operationId": "getLeaderboards",
         "parameters": [
           {
             "name": "category",
             "in": "query",
             "required": false,
-            "description": "Leaderboard category ('all', 'largest_clubs', 'community_clubs', 'university_clubs', 'trf_giving', 'highest_arrears', 'districts_by_clubs', 'districts_by_members', 'districts_by_trf', 'districts_by_arrears', 'districts_by_no_officers', 'new_clubs')",
+            "description": "Leaderboard category ('all', 'largest_clubs', 'clubs_by_member_growth', 'community_clubs', 'university_clubs', 'trf_giving', 'highest_arrears', 'at_risk_clubs', 'districts_by_clubs', 'districts_by_members', 'districts_by_trf', 'districts_by_arrears', 'districts_by_no_officers', 'districts_by_member_growth', 'districts_by_growth', 'new_clubs')",
             "schema": {
               "type": "string",
               "default": "all"
@@ -446,17 +446,6 @@
                   "data": [
                     {
                       "rank": 1,
-                      "id": "8825786",
-                      "name": "MGR University",
-                      "district": "3233",
-                      "zone": "Zone 5",
-                      "country": "India",
-                      "base": "University",
-                      "members": 2988,
-                      "sponsorClubs": "Chennai Metropolis (Rotary)"
-                    },
-                    {
-                      "rank": 2,
                       "id": "8828540",
                       "name": "Jayaraj Annapackiam College for Women (Autonomous)",
                       "district": "3000",
@@ -464,18 +453,38 @@
                       "country": "India",
                       "base": "University",
                       "members": 2119,
+                      "previousMembers": 1389,
+                      "memberGrowthAbs": 730,
+                      "memberGrowthPct": 52.6,
                       "sponsorClubs": "Theni United Inspirers (Rotary)"
                     },
                     {
-                      "rank": 3,
+                      "rank": 2,
                       "id": "8828452",
                       "name": "Trichy SRM Medical College Hospital and Research Centre",
                       "district": "3000",
                       "zone": "Zone 5",
                       "country": "India",
                       "base": "University",
-                      "members": 1854,
+                      "members": 1836,
+                      "previousMembers": 1854,
+                      "memberGrowthAbs": -18,
+                      "memberGrowthPct": -1,
                       "sponsorClubs": "Trichy One Health (Rotary)"
+                    },
+                    {
+                      "rank": 3,
+                      "id": "8824334",
+                      "name": "SRIHER",
+                      "district": "3233",
+                      "zone": "Zone 5",
+                      "country": "India",
+                      "base": "University",
+                      "members": 598,
+                      "previousMembers": 598,
+                      "memberGrowthAbs": 0,
+                      "memberGrowthPct": 0,
+                      "sponsorClubs": "Madras Porur (Rotary)"
                     }
                   ]
                 }
@@ -975,12 +984,16 @@
             "name": "sortBy",
             "in": "query",
             "required": false,
-            "description": "Sort field ('members', 'outstanding', 'name', 'id', 'charterDate', 'district')",
+            "description": "Sort field ('members', 'member_growth_pct', 'member_growth_abs', 'outstanding', 'trf', 'interact', 'name', 'id', 'charterDate', 'district')",
             "schema": {
               "type": "string",
               "enum": [
                 "members",
+                "member_growth_pct",
+                "member_growth_abs",
                 "outstanding",
+                "trf",
+                "interact",
                 "name",
                 "id",
                 "charterDate",
@@ -2340,14 +2353,19 @@
             "name": "sortBy",
             "in": "query",
             "required": false,
-            "description": "Sort field",
+            "description": "Sort field including July membership growth",
             "schema": {
               "type": "string",
               "enum": [
                 "members",
+                "member_growth_pct",
+                "member_growth_abs",
                 "outstanding",
+                "trf",
+                "interact",
                 "name",
-                "charterDate"
+                "charterDate",
+                "district"
               ]
             }
           },
@@ -2442,7 +2460,7 @@
           "Compliance"
         ],
         "summary": "July Baseline Compliance Outcomes",
-        "description": "Returns July arrears and missing-officer baseline cohort clubs classified as terminated (left today's active roster), resolved (still active and cleared the issue), or still_open. Terminated is never counted as resolution. Use outcome=terminated with default dedupe for unique club rows (Cohort Both when in both July lists).",
+        "description": "Returns July baseline cohort outcomes. Terminated = left today's active roster for any reason (full July club roster minus today active), including Cohort Other (no July arrears/missing-officer issue). Resolved/still_open remain arrears or missing_officers compliance-cohort only. Termination is never counted as resolution. Use outcome=terminated with default dedupe for unique club rows (Cohort Arrears, Missing Officers, Both, or Other).",
         "operationId": "getBaselineComplianceOutcomes",
         "x-openai-isConsequential": false,
         "parameters": [
@@ -2464,12 +2482,14 @@
             "name": "cohort",
             "in": "query",
             "required": false,
-            "description": "Filter by July baseline cohort: arrears or missing_officers",
+            "description": "Filter by July baseline cohort: arrears, missing_officers, both (dual arrears+officers rows), or other",
             "schema": {
               "type": "string",
               "enum": [
                 "arrears",
-                "missing_officers"
+                "missing_officers",
+                "both",
+                "other"
               ]
             }
           },
@@ -2994,6 +3014,21 @@
             "type": "integer",
             "example": 1
           },
+          "previousMembers": {
+            "type": "integer",
+            "description": "Reported members as of the July 1 baseline (0 if not in July roster / new club)",
+            "example": 1
+          },
+          "memberGrowthAbs": {
+            "type": "integer",
+            "description": "Current members minus July 1 members",
+            "example": 0
+          },
+          "memberGrowthPct": {
+            "type": "number",
+            "description": "Percent change vs July 1 (100 when July members were 0 and current > 0)",
+            "example": 0
+          },
           "isArrears": {
             "type": "boolean",
             "example": true
@@ -3072,10 +3107,26 @@
           "members": {
             "type": "integer"
           },
+          "previousMembers": {
+            "type": "integer",
+            "description": "Reported members as of the July 1 baseline"
+          },
+          "memberGrowthAbs": {
+            "type": "integer"
+          },
+          "memberGrowthPct": {
+            "type": "number"
+          },
           "isArrears": {
             "type": "boolean"
           },
           "outstanding": {
+            "type": "number"
+          },
+          "outstandingINR": {
+            "type": "number"
+          },
+          "outstandingUSD": {
             "type": "number"
           },
           "isAtRisk": {
@@ -3451,12 +3502,20 @@
           },
           "data": {
             "type": "array",
+            "description": "Present for single-category requests; club growth rows include previousMembers, memberGrowthAbs, memberGrowthPct",
             "items": {
               "type": "object"
             }
           },
           "largestClubs": {
             "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "clubsByMemberGrowth": {
+            "type": "array",
+            "description": "Present when category=all; membership % vs July 1 (previousMembers > 0 only)",
             "items": {
               "type": "object"
             }
@@ -3473,6 +3532,12 @@
               "type": "object"
             }
           },
+          "atRiskClubs": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
           "topDistrictsByClubs": {
             "type": "array",
             "items": {
@@ -3481,6 +3546,19 @@
           },
           "topDistrictsByMembers": {
             "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "topDistrictsByMemberGrowth": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "topDistrictsByGrowth": {
+            "type": "array",
+            "description": "Interact club growth rankings",
             "items": {
               "type": "object"
             }

@@ -40,6 +40,46 @@ export default function ClubLeaderboardsSection({ allClubsData = [], trfData = [
         }));
     }, [allClubsData]);
 
+    // 1b. Fastest growing clubs by membership % vs July baseline (requires July members)
+    const clubsByMemberGrowth = useMemo(() => {
+        const list = [...(allClubsData || [])]
+            .filter(club => Number(club.previousMembers || 0) > 0)
+            .map(club => {
+                const base = club['Rotaract Club Base'] || '';
+                const isUniv = base.toLowerCase().includes('university');
+                const pct = Number(club.memberGrowthPct || 0);
+                const abs = Number(club.memberGrowthAbs || 0);
+                const members = Number(club['Total Reported Members'] || 0);
+                const prev = Number(club.previousMembers || 0);
+                return {
+                    label: club['Club Name'] || 'Unknown Club',
+                    val: pct,
+                    value: `${pct > 0 ? '+' : ''}${pct.toLocaleString(undefined, { maximumFractionDigits: 1 })}%`,
+                    unit: 'growth',
+                    subLabel: (
+                        <>
+                            <span>{abs > 0 ? `+${abs}` : abs} members</span>
+                            <span>•</span>
+                            <span>{prev.toLocaleString()} → {members.toLocaleString()}</span>
+                            {base && <span>•</span>}
+                            {base && (
+                                <span style={{ color: isUniv ? '#7c3aed' : '#059669', fontWeight: '600' }}>
+                                    {isUniv ? '🏛️ University' : '👥 Community'}
+                                </span>
+                            )}
+                        </>
+                    )
+                };
+            })
+            .sort((a, b) => b.val - a.val);
+
+        const maxVal = list.length > 0 ? Math.max(Math.abs(list[0].val || 1), 1) : 1;
+        return list.map(c => ({
+            ...c,
+            progressPct: maxVal > 0 ? Math.max(4, Math.min(100, Math.round((Math.abs(c.val) / maxVal) * 100))) : 0
+        }));
+    }, [allClubsData]);
+
     // 2. Highest TRF Contributors
     const clubsByTrf = useMemo(() => {
         const list = [...(trfData || [])]
@@ -98,7 +138,7 @@ export default function ClubLeaderboardsSection({ allClubsData = [], trfData = [
         }));
     }, [arrearsData]);
 
-    const hasAnyData = clubsByMembers.length > 0 || clubsByTrf.length > 0 || clubsByArrears.length > 0;
+    const hasAnyData = clubsByMembers.length > 0 || clubsByMemberGrowth.length > 0 || clubsByTrf.length > 0 || clubsByArrears.length > 0;
     if (!hasAnyData) return null;
 
     return (
@@ -160,6 +200,15 @@ export default function ClubLeaderboardsSection({ allClubsData = [], trfData = [
                         data={clubsByMembers} 
                         maxItems={limit}
                         badge={`Top ${Math.min(limit, clubsByMembers.length)}`}
+                    />
+                )}
+                {clubsByMemberGrowth.length > 0 && (
+                    <Leaderboard 
+                        title="Fastest Growing Clubs" 
+                        description="Membership growth % vs the July 1 baseline (clubs with July members only)."
+                        data={clubsByMemberGrowth} 
+                        maxItems={limit}
+                        badge={`Top ${Math.min(limit, clubsByMemberGrowth.length)}`}
                     />
                 )}
                 {clubsByTrf.length > 0 && (

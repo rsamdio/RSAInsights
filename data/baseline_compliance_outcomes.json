@@ -1,14 +1,16 @@
 {
   "baselineDate": "1 July 2026",
   "dataAsOf": "05 Dec 2026",
-  "note": "July arrears/missing-officer baseline clubs classified vs today active roster. Terminated means left active roster (not counted as resolution).",
+  "note": "Full-roster terminations = July club roster minus today active. Cohort Other = no July arrears/missing-officer issue. Arrears/officer resolved and still_open remain compliance-cohort only. Terminated means left active roster for any reason (not counted as resolution).",
   "totals": {
     "arrearsTerminated": 383,
     "arrearsResolved": 327,
     "arrearsStillOpen": 478,
     "noOfficersTerminated": 255,
     "noOfficersResolved": 262,
-    "noOfficersStillOpen": 724
+    "noOfficersStillOpen": 724,
+    "otherTerminated": 6,
+    "uniqueTerminatedClubs": 399
   },
   "clubs": [
     {
@@ -309,7 +311,8 @@
       "outcome": "terminated",
       "outstandingINR": 14443,
       "outstandingUSD": 152.03,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8825038",
@@ -441,7 +444,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 26
     },
     {
       "id": "8824780",
@@ -1209,7 +1213,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "215368",
@@ -1341,7 +1346,8 @@
       "outcome": "terminated",
       "outstandingINR": 7301,
       "outstandingUSD": 76.85,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826180",
@@ -1353,7 +1359,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826204",
@@ -1449,7 +1456,8 @@
       "outcome": "terminated",
       "outstandingINR": 7301,
       "outstandingUSD": 76.85,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826186",
@@ -1461,7 +1469,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827624",
@@ -1473,7 +1482,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827493",
@@ -1485,7 +1495,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826589",
@@ -1497,7 +1508,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826589",
@@ -1509,7 +1521,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827246",
@@ -1521,7 +1534,8 @@
       "outcome": "terminated",
       "outstandingINR": 11151,
       "outstandingUSD": 117.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "8825242",
@@ -1533,7 +1547,8 @@
       "outcome": "terminated",
       "outstandingINR": 20391,
       "outstandingUSD": 214.64,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8825242",
@@ -1545,7 +1560,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8827068",
@@ -1557,7 +1573,8 @@
       "outcome": "terminated",
       "outstandingINR": 17143,
       "outstandingUSD": 180.45,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8824120",
@@ -1677,7 +1694,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827241",
@@ -1689,7 +1707,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827570",
@@ -1713,7 +1732,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "89704",
@@ -1737,7 +1757,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8825576",
@@ -1749,7 +1770,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8825175",
@@ -1761,7 +1783,8 @@
       "outcome": "terminated",
       "outstandingINR": 62658,
       "outstandingUSD": 659.56,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "8825175",
@@ -1773,7 +1796,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "8826712",
@@ -1836,6 +1860,19 @@
       "sponsorClubs": ""
     },
     {
+      "id": "8824958",
+      "name": "Aranthangi",
+      "district": "3000",
+      "zone": "Zone 5",
+      "base": "Unknown",
+      "cohort": "other",
+      "outcome": "terminated",
+      "outstandingINR": 0,
+      "outstandingUSD": 0,
+      "previousMembers": 15,
+      "sponsorClubs": ""
+    },
+    {
       "id": "212960",
       "name": "Arasu College of Education for Women",
       "district": "3000",
@@ -1869,7 +1906,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "217904",
@@ -1905,7 +1943,8 @@
       "outcome": "terminated",
       "outstandingINR": 9126,
       "outstandingUSD": 96.06,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826794",
@@ -1917,7 +1956,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826798",
@@ -1929,7 +1969,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826798",
@@ -1941,7 +1982,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "91800",
@@ -2049,7 +2091,8 @@
       "outcome": "terminated",
       "outstandingINR": 17643,
       "outstandingUSD": 185.72,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 29
     },
     {
       "id": "8826231",
@@ -2061,7 +2104,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 29
     },
     {
       "id": "55980",
@@ -2109,7 +2153,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827674",
@@ -2121,7 +2166,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826756",
@@ -2133,7 +2179,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826926",
@@ -2169,7 +2216,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827050",
@@ -2181,7 +2229,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827924",
@@ -2193,7 +2242,8 @@
       "outcome": "terminated",
       "outstandingINR": 18054,
       "outstandingUSD": 190.04,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 33
     },
     {
       "id": "5063",
@@ -2301,7 +2351,8 @@
       "outcome": "terminated",
       "outstandingINR": 8071,
       "outstandingUSD": 84.96000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "212871",
@@ -2313,7 +2364,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "8827894",
@@ -2325,7 +2377,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827894",
@@ -2337,7 +2390,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827902",
@@ -2349,7 +2403,8 @@
       "outcome": "terminated",
       "outstandingINR": 15399,
       "outstandingUSD": 162.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 29
     },
     {
       "id": "8827902",
@@ -2361,7 +2416,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 29
     },
     {
       "id": "214597",
@@ -2409,7 +2465,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8825998",
@@ -2421,7 +2478,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "214644",
@@ -2493,7 +2551,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827563",
@@ -2505,7 +2564,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826744",
@@ -2613,7 +2673,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827092",
@@ -2661,7 +2722,8 @@
       "outcome": "terminated",
       "outstandingINR": 11151,
       "outstandingUSD": 117.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "8827929",
@@ -2673,7 +2735,8 @@
       "outcome": "terminated",
       "outstandingINR": 13275,
       "outstandingUSD": 139.74,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "8827572",
@@ -2721,7 +2784,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8826721",
@@ -2733,7 +2797,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8825890",
@@ -2757,7 +2822,8 @@
       "outcome": "terminated",
       "outstandingINR": 11965,
       "outstandingUSD": 125.95,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826902",
@@ -2769,7 +2835,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827090",
@@ -2781,7 +2848,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "214136",
@@ -2793,7 +2861,8 @@
       "outcome": "terminated",
       "outstandingINR": 8844,
       "outstandingUSD": 93.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "214136",
@@ -2805,7 +2874,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "90984",
@@ -2817,7 +2887,8 @@
       "outcome": "terminated",
       "outstandingINR": 8071,
       "outstandingUSD": 84.96000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "90984",
@@ -2829,7 +2900,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "217934",
@@ -2901,7 +2973,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8826257",
@@ -2913,7 +2986,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8826092",
@@ -2925,7 +2999,8 @@
       "outcome": "terminated",
       "outstandingINR": 15930,
       "outstandingUSD": 167.68,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "8826092",
@@ -2937,7 +3012,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "212873",
@@ -2997,7 +3073,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827398",
@@ -3009,7 +3086,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8825306",
@@ -3021,7 +3099,8 @@
       "outcome": "terminated",
       "outstandingINR": 10384,
       "outstandingUSD": 109.3,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8825306",
@@ -3033,7 +3112,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8826765",
@@ -3045,7 +3125,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827391",
@@ -3057,7 +3138,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8825432",
@@ -3069,7 +3151,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8825432",
@@ -3081,7 +3164,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827361",
@@ -3117,7 +3201,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826704",
@@ -3129,7 +3214,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826499",
@@ -3141,7 +3227,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826499",
@@ -3153,7 +3240,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "91605",
@@ -3204,6 +3292,19 @@
       "sponsorClubs": ""
     },
     {
+      "id": "8826764",
+      "name": "Trichy Diamonds",
+      "district": "3000",
+      "zone": "Zone 5",
+      "base": "Unknown",
+      "cohort": "other",
+      "outcome": "terminated",
+      "outstandingINR": 0,
+      "outstandingUSD": 0,
+      "previousMembers": 13,
+      "sponsorClubs": ""
+    },
+    {
       "id": "8824426",
       "name": "Velammal College Of Engineering & Technology, Madurai",
       "district": "3000",
@@ -3213,7 +3314,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8824426",
@@ -3225,7 +3327,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8825381",
@@ -3285,7 +3388,8 @@
       "outcome": "terminated",
       "outstandingINR": 14443,
       "outstandingUSD": 152.03,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "217587",
@@ -3321,7 +3425,8 @@
       "outcome": "terminated",
       "outstandingINR": 295236,
       "outstandingUSD": 3107.75,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 556
     },
     {
       "id": "8826543",
@@ -3381,7 +3486,8 @@
       "outcome": "terminated",
       "outstandingINR": 16909,
       "outstandingUSD": 177.99,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826452",
@@ -3393,7 +3499,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8825072",
@@ -3441,7 +3548,8 @@
       "outcome": "terminated",
       "outstandingINR": 10408,
       "outstandingUSD": 109.56,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8827666",
@@ -3453,7 +3561,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "217446",
@@ -3561,7 +3670,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8824348",
@@ -3573,7 +3683,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826360",
@@ -3597,7 +3708,8 @@
       "outcome": "terminated",
       "outstandingINR": 12461,
       "outstandingUSD": 131.17,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826826",
@@ -3609,7 +3721,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "89542",
@@ -3645,7 +3758,8 @@
       "outcome": "terminated",
       "outstandingINR": 33984,
       "outstandingUSD": 357.73,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 40
     },
     {
       "id": "218427",
@@ -3657,7 +3771,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 40
     },
     {
       "id": "8826750",
@@ -3681,7 +3796,8 @@
       "outcome": "terminated",
       "outstandingINR": 8071,
       "outstandingUSD": 84.96000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "8823740",
@@ -3693,7 +3809,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "8826684",
@@ -3765,7 +3882,8 @@
       "outcome": "terminated",
       "outstandingINR": 16985,
       "outstandingUSD": 178.79000000000002,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8826403",
@@ -3777,7 +3895,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "216303",
@@ -3825,7 +3944,8 @@
       "outcome": "terminated",
       "outstandingINR": 24566,
       "outstandingUSD": 258.59,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "217706",
@@ -3837,7 +3957,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "215722",
@@ -3861,7 +3982,8 @@
       "outcome": "terminated",
       "outstandingINR": 26121,
       "outstandingUSD": 274.96,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "8826151",
@@ -3873,7 +3995,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "91072",
@@ -3897,7 +4020,8 @@
       "outcome": "terminated",
       "outstandingINR": 9644,
       "outstandingUSD": 101.52000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826477",
@@ -3909,7 +4033,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "214806",
@@ -3945,7 +4070,8 @@
       "outcome": "terminated",
       "outstandingINR": 7921,
       "outstandingUSD": 83.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 2
     },
     {
       "id": "8825068",
@@ -3957,7 +4083,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 2
     },
     {
       "id": "215103",
@@ -4173,7 +4300,8 @@
       "outcome": "terminated",
       "outstandingINR": 14337,
       "outstandingUSD": 150.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8827082",
@@ -4185,7 +4313,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8827649",
@@ -4209,7 +4338,8 @@
       "outcome": "terminated",
       "outstandingINR": 17753,
       "outstandingUSD": 186.87,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8825114",
@@ -4221,7 +4351,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8823178",
@@ -4305,7 +4436,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8823373",
@@ -4485,7 +4617,8 @@
       "outcome": "terminated",
       "outstandingINR": 9331,
       "outstandingUSD": 98.22,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "217052",
@@ -4497,7 +4630,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8825931",
@@ -4521,7 +4655,8 @@
       "outcome": "terminated",
       "outstandingINR": 11950,
       "outstandingUSD": 125.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "8827379",
@@ -4533,7 +4668,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "8824852",
@@ -4857,7 +4993,8 @@
       "outcome": "terminated",
       "outstandingINR": 10593,
       "outstandingUSD": 111.5,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826954",
@@ -4869,7 +5006,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8823977",
@@ -4929,7 +5067,8 @@
       "outcome": "terminated",
       "outstandingINR": 21240,
       "outstandingUSD": 223.58,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 40
     },
     {
       "id": "8827164",
@@ -4941,7 +5080,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 40
     },
     {
       "id": "8827369",
@@ -4953,7 +5093,8 @@
       "outcome": "terminated",
       "outstandingINR": 16142,
       "outstandingUSD": 169.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8827051",
@@ -4965,7 +5106,8 @@
       "outcome": "terminated",
       "outstandingINR": 28887,
       "outstandingUSD": 304.07,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "8827051",
@@ -4977,7 +5119,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "8826952",
@@ -4989,7 +5132,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826952",
@@ -5001,7 +5145,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8823862",
@@ -5037,7 +5182,8 @@
       "outcome": "terminated",
       "outstandingINR": 10198,
       "outstandingUSD": 107.35000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826262",
@@ -5049,7 +5195,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826956",
@@ -5073,7 +5220,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8825926",
@@ -5253,7 +5401,8 @@
       "outcome": "terminated",
       "outstandingINR": 10089,
       "outstandingUSD": 106.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8826929",
@@ -5289,7 +5438,8 @@
       "outcome": "terminated",
       "outstandingINR": 14167,
       "outstandingUSD": 149.13,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827185",
@@ -5301,7 +5451,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826944",
@@ -5313,7 +5464,8 @@
       "outcome": "terminated",
       "outstandingINR": 9558,
       "outstandingUSD": 100.61,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "47217",
@@ -5361,7 +5513,8 @@
       "outcome": "terminated",
       "outstandingINR": 9392,
       "outstandingUSD": 98.86,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8824255",
@@ -5373,7 +5526,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8827027",
@@ -5385,7 +5539,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "88274",
@@ -5409,7 +5564,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826957",
@@ -5421,7 +5577,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "213280",
@@ -5433,7 +5590,8 @@
       "outcome": "terminated",
       "outstandingINR": 16142,
       "outstandingUSD": 169.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "213280",
@@ -5445,7 +5603,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8827836",
@@ -5457,7 +5616,8 @@
       "outcome": "terminated",
       "outstandingINR": 13594,
       "outstandingUSD": 143.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827338",
@@ -5493,7 +5653,8 @@
       "outcome": "terminated",
       "outstandingINR": 11151,
       "outstandingUSD": 117.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "5471",
@@ -5553,7 +5714,8 @@
       "outcome": "terminated",
       "outstandingINR": 11151,
       "outstandingUSD": 117.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "8826838",
@@ -5565,7 +5727,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "218037",
@@ -5589,7 +5752,8 @@
       "outcome": "terminated",
       "outstandingINR": 64635,
       "outstandingUSD": 680.37,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 62
     },
     {
       "id": "8826367",
@@ -5601,7 +5765,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 62
     },
     {
       "id": "8827335",
@@ -5709,7 +5874,8 @@
       "outcome": "terminated",
       "outstandingINR": 15930,
       "outstandingUSD": 167.68,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "217343",
@@ -5829,7 +5995,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826258",
@@ -5841,7 +6008,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827687",
@@ -5853,7 +6021,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827820",
@@ -5889,7 +6058,8 @@
       "outcome": "terminated",
       "outstandingINR": 12213,
       "outstandingUSD": 128.56,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 23
     },
     {
       "id": "8827286",
@@ -5901,7 +6071,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 23
     },
     {
       "id": "213079",
@@ -6009,7 +6180,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8826255",
@@ -6021,7 +6193,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "218540",
@@ -6105,7 +6278,8 @@
       "outcome": "terminated",
       "outstandingINR": 10892,
       "outstandingUSD": 114.65,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "218039",
@@ -6117,7 +6291,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8827353",
@@ -6189,7 +6364,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "89949",
@@ -6201,7 +6377,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "89706",
@@ -6333,7 +6510,8 @@
       "outcome": "terminated",
       "outstandingINR": 10089,
       "outstandingUSD": 106.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "217113",
@@ -6405,7 +6583,8 @@
       "outcome": "terminated",
       "outstandingINR": 14736,
       "outstandingUSD": 155.12,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826328",
@@ -6477,7 +6656,8 @@
       "outcome": "terminated",
       "outstandingINR": 9868,
       "outstandingUSD": 103.87,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 2
     },
     {
       "id": "8823998",
@@ -6489,7 +6669,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 2
     },
     {
       "id": "213762",
@@ -6537,7 +6718,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "218356",
@@ -6657,7 +6839,8 @@
       "outcome": "terminated",
       "outstandingINR": 11766,
       "outstandingUSD": 123.85,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "218416",
@@ -6669,7 +6852,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "8826333",
@@ -6705,7 +6889,8 @@
       "outcome": "terminated",
       "outstandingINR": 22706,
       "outstandingUSD": 239.01,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 31
     },
     {
       "id": "8825995",
@@ -6717,7 +6902,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 31
     },
     {
       "id": "217630",
@@ -6729,7 +6915,8 @@
       "outcome": "terminated",
       "outstandingINR": 8216,
       "outstandingUSD": 86.48,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "217630",
@@ -6741,7 +6928,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8824425",
@@ -6777,7 +6965,8 @@
       "outcome": "terminated",
       "outstandingINR": 9055,
       "outstandingUSD": 95.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8825285",
@@ -6789,7 +6978,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "88715",
@@ -6837,7 +7027,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "217296",
@@ -6969,7 +7160,8 @@
       "outcome": "terminated",
       "outstandingINR": 10841,
       "outstandingUSD": 114.12,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "218242",
@@ -6981,7 +7173,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "215918",
@@ -7101,7 +7294,8 @@
       "outcome": "terminated",
       "outstandingINR": 16992,
       "outstandingUSD": 178.86,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8825811",
@@ -7113,7 +7307,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8826545",
@@ -7257,7 +7452,8 @@
       "outcome": "terminated",
       "outstandingINR": 8902,
       "outstandingUSD": 93.71,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "218476",
@@ -7269,7 +7465,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "214130",
@@ -7281,7 +7478,8 @@
       "outcome": "terminated",
       "outstandingINR": 12183,
       "outstandingUSD": 128.24,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8827440",
@@ -7293,7 +7491,8 @@
       "outcome": "terminated",
       "outstandingINR": 21240,
       "outstandingUSD": 223.58,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "8824345",
@@ -7305,7 +7504,8 @@
       "outcome": "terminated",
       "outstandingINR": 7793,
       "outstandingUSD": 82.03,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8824345",
@@ -7317,7 +7517,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8827436",
@@ -7329,7 +7530,8 @@
       "outcome": "terminated",
       "outstandingINR": 16005,
       "outstandingUSD": 168.47,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "213987",
@@ -7341,7 +7543,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "213987",
@@ -7353,7 +7556,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "215511",
@@ -7389,7 +7593,8 @@
       "outcome": "terminated",
       "outstandingINR": 12321,
       "outstandingUSD": 129.7,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "218424",
@@ -7401,7 +7606,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827712",
@@ -7629,7 +7835,8 @@
       "outcome": "terminated",
       "outstandingINR": 8119,
       "outstandingUSD": 85.46000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "218344",
@@ -7641,7 +7848,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "91339",
@@ -7965,7 +8173,8 @@
       "outcome": "terminated",
       "outstandingINR": 9558,
       "outstandingUSD": 100.61,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8825907",
@@ -7977,7 +8186,8 @@
       "outcome": "terminated",
       "outstandingINR": 7303,
       "outstandingUSD": 76.87,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8825907",
@@ -7989,7 +8199,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8826747",
@@ -8025,7 +8236,8 @@
       "outcome": "terminated",
       "outstandingINR": 9779,
       "outstandingUSD": 102.94,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "92012",
@@ -8037,7 +8249,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "218548",
@@ -8145,7 +8358,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "215372",
@@ -8157,7 +8371,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827446",
@@ -8169,7 +8384,8 @@
       "outcome": "terminated",
       "outstandingINR": 13594,
       "outstandingUSD": 143.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827446",
@@ -8181,7 +8397,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827341",
@@ -8229,7 +8446,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827321",
@@ -8241,7 +8459,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827518",
@@ -8457,7 +8676,8 @@
       "outcome": "terminated",
       "outstandingINR": 16142,
       "outstandingUSD": 169.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8824195",
@@ -8469,7 +8689,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "216574",
@@ -8505,7 +8726,8 @@
       "outcome": "terminated",
       "outstandingINR": 8071,
       "outstandingUSD": 84.96000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "88469",
@@ -8517,7 +8739,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "222319",
@@ -8553,7 +8776,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826790",
@@ -8565,7 +8789,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8823995",
@@ -8853,7 +9078,8 @@
       "outcome": "terminated",
       "outstandingINR": 13107,
       "outstandingUSD": 137.97,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8824322",
@@ -8865,7 +9091,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8826889",
@@ -8877,7 +9104,8 @@
       "outcome": "terminated",
       "outstandingINR": 12461,
       "outstandingUSD": 131.17,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826889",
@@ -8889,7 +9117,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8824403",
@@ -9009,7 +9238,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8827662",
@@ -9033,7 +9263,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827250",
@@ -9045,7 +9276,8 @@
       "outcome": "terminated",
       "outstandingINR": 38763,
       "outstandingUSD": 408.03,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 73
     },
     {
       "id": "8827277",
@@ -9057,7 +9289,8 @@
       "outcome": "terminated",
       "outstandingINR": 48852,
       "outstandingUSD": 514.23,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 92
     },
     {
       "id": "8827310",
@@ -9069,7 +9302,8 @@
       "outcome": "terminated",
       "outstandingINR": 28143,
       "outstandingUSD": 296.24,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 2
     },
     {
       "id": "216403",
@@ -9093,7 +9327,8 @@
       "outcome": "terminated",
       "outstandingINR": 7724,
       "outstandingUSD": 81.30000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "90878",
@@ -9105,7 +9340,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8823358",
@@ -9129,7 +9365,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8824883",
@@ -9165,7 +9402,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826494",
@@ -9177,7 +9415,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826941",
@@ -9237,7 +9476,8 @@
       "outcome": "terminated",
       "outstandingINR": 9027,
       "outstandingUSD": 95.02,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "89525",
@@ -9249,7 +9489,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8827285",
@@ -9321,7 +9562,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826767",
@@ -9345,7 +9587,8 @@
       "outcome": "terminated",
       "outstandingINR": 15293,
       "outstandingUSD": 160.98,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8826691",
@@ -9357,7 +9600,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8827619",
@@ -9369,7 +9613,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "218740",
@@ -9381,7 +9626,8 @@
       "outcome": "terminated",
       "outstandingINR": 7272,
       "outstandingUSD": 76.55,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8827314",
@@ -9393,7 +9639,8 @@
       "outcome": "terminated",
       "outstandingINR": 13806,
       "outstandingUSD": 145.33,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 26
     },
     {
       "id": "8827646",
@@ -9405,7 +9652,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8825136",
@@ -9417,7 +9665,8 @@
       "outcome": "terminated",
       "outstandingINR": 7683,
       "outstandingUSD": 80.87,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8825136",
@@ -9429,7 +9678,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8826498",
@@ -9441,7 +9691,8 @@
       "outcome": "terminated",
       "outstandingINR": 71886,
       "outstandingUSD": 756.69,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826498",
@@ -9453,7 +9704,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826254",
@@ -9465,7 +9717,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826254",
@@ -9477,7 +9730,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826489",
@@ -9489,7 +9743,8 @@
       "outcome": "terminated",
       "outstandingINR": 13499,
       "outstandingUSD": 142.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8826489",
@@ -9501,7 +9756,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8827465",
@@ -9513,7 +9769,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8823778",
@@ -9573,7 +9830,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827681",
@@ -9585,7 +9843,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827661",
@@ -9597,7 +9856,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827466",
@@ -9621,7 +9881,8 @@
       "outcome": "terminated",
       "outstandingINR": 32550,
       "outstandingUSD": 342.63,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "213191",
@@ -9633,7 +9894,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8824396",
@@ -9657,7 +9919,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8827463",
@@ -9669,7 +9932,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "212375",
@@ -9777,7 +10041,8 @@
       "outcome": "terminated",
       "outstandingINR": 17017,
       "outstandingUSD": 179.13,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8825914",
@@ -9789,7 +10054,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827633",
@@ -9801,7 +10067,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826709",
@@ -9885,7 +10152,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827473",
@@ -9897,7 +10165,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "218370",
@@ -9957,7 +10226,8 @@
       "outcome": "terminated",
       "outstandingINR": 7446,
       "outstandingUSD": 78.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8826118",
@@ -9969,7 +10239,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "213301",
@@ -10017,7 +10288,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827534",
@@ -10029,7 +10301,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826809",
@@ -10053,7 +10326,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827469",
@@ -10065,7 +10339,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827753",
@@ -10077,7 +10352,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8824039",
@@ -10113,7 +10389,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826949",
@@ -10125,7 +10402,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826731",
@@ -10137,7 +10415,8 @@
       "outcome": "terminated",
       "outstandingINR": 8028,
       "outstandingUSD": 84.5,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8827505",
@@ -10149,7 +10428,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "216392",
@@ -10209,7 +10489,8 @@
       "outcome": "terminated",
       "outstandingINR": 9968,
       "outstandingUSD": 104.93,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8824555",
@@ -10221,7 +10502,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8826779",
@@ -10329,7 +10611,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8827760",
@@ -10341,7 +10624,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8823403",
@@ -10401,7 +10685,8 @@
       "outcome": "terminated",
       "outstandingINR": 9893,
       "outstandingUSD": 104.14,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8824906",
@@ -10413,7 +10698,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8824154",
@@ -10497,7 +10783,8 @@
       "outcome": "terminated",
       "outstandingINR": 14602,
       "outstandingUSD": 153.70000000000002,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826651",
@@ -10509,7 +10796,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "214980",
@@ -10521,7 +10809,8 @@
       "outcome": "terminated",
       "outstandingINR": 20572,
       "outstandingUSD": 216.54999999999998,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "214980",
@@ -10533,7 +10822,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "89206",
@@ -10545,7 +10835,8 @@
       "outcome": "terminated",
       "outstandingINR": 13292,
       "outstandingUSD": 139.92000000000002,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "89206",
@@ -10557,7 +10848,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8826657",
@@ -10569,7 +10861,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826657",
@@ -10581,7 +10874,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827158",
@@ -10593,7 +10887,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "217689",
@@ -10677,7 +10972,8 @@
       "outcome": "terminated",
       "outstandingINR": 15293,
       "outstandingUSD": 160.98,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8824020",
@@ -10713,7 +11009,8 @@
       "outcome": "terminated",
       "outstandingINR": 14612,
       "outstandingUSD": 153.81,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826645",
@@ -10725,7 +11022,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8823449",
@@ -10785,7 +11083,8 @@
       "outcome": "terminated",
       "outstandingINR": 7335,
       "outstandingUSD": 77.21,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "218052",
@@ -10797,7 +11096,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "8826758",
@@ -10821,7 +11121,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "88091",
@@ -10845,7 +11146,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826619",
@@ -10857,7 +11159,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8825621",
@@ -10953,7 +11256,8 @@
       "outcome": "terminated",
       "outstandingINR": 88569,
       "outstandingUSD": 932.3,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8825990",
@@ -10965,7 +11269,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8825844",
@@ -10977,7 +11282,8 @@
       "outcome": "terminated",
       "outstandingINR": 16373,
       "outstandingUSD": 172.35,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8825844",
@@ -10989,7 +11295,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8823925",
@@ -11025,7 +11332,8 @@
       "outcome": "terminated",
       "outstandingINR": 84165,
       "outstandingUSD": 885.95,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 86
     },
     {
       "id": "8827508",
@@ -11037,7 +11345,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 86
     },
     {
       "id": "8824033",
@@ -11061,7 +11370,8 @@
       "outcome": "terminated",
       "outstandingINR": 83596,
       "outstandingUSD": 879.96,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826396",
@@ -11073,7 +11383,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826396",
@@ -11085,7 +11396,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "218109",
@@ -11157,7 +11469,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8823837",
@@ -11169,7 +11482,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827442",
@@ -11181,7 +11495,8 @@
       "outcome": "terminated",
       "outstandingINR": 15930,
       "outstandingUSD": 167.68,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "8826390",
@@ -11193,7 +11508,8 @@
       "outcome": "terminated",
       "outstandingINR": 13389,
       "outstandingUSD": 140.94,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826390",
@@ -11205,7 +11521,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "91876",
@@ -11349,7 +11666,8 @@
       "outcome": "terminated",
       "outstandingINR": 30420,
       "outstandingUSD": 320.21000000000004,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 50
     },
     {
       "id": "8826851",
@@ -11361,7 +11679,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 50
     },
     {
       "id": "8825529",
@@ -11385,7 +11704,8 @@
       "outcome": "terminated",
       "outstandingINR": 12464,
       "outstandingUSD": 131.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "218200",
@@ -11397,7 +11717,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827547",
@@ -11409,7 +11730,8 @@
       "outcome": "terminated",
       "outstandingINR": 20391,
       "outstandingUSD": 214.64,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "217388",
@@ -11445,7 +11767,8 @@
       "outcome": "terminated",
       "outstandingINR": 10377,
       "outstandingUSD": 109.22999999999999,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "218738",
@@ -11457,7 +11780,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8826014",
@@ -11481,7 +11805,8 @@
       "outcome": "terminated",
       "outstandingINR": 23330,
       "outstandingUSD": 245.58,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 31
     },
     {
       "id": "8826782",
@@ -11493,7 +11818,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 31
     },
     {
       "id": "8824993",
@@ -11529,7 +11855,8 @@
       "outcome": "terminated",
       "outstandingINR": 10028,
       "outstandingUSD": 105.56,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "216452",
@@ -11541,7 +11868,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "212931",
@@ -11553,7 +11881,8 @@
       "outcome": "terminated",
       "outstandingINR": 22476,
       "outstandingUSD": 236.59,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "212931",
@@ -11565,7 +11894,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "8825176",
@@ -11757,7 +12087,8 @@
       "outcome": "terminated",
       "outstandingINR": 7657,
       "outstandingUSD": 80.6,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8824015",
@@ -11769,7 +12100,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826615",
@@ -11805,7 +12137,8 @@
       "outcome": "terminated",
       "outstandingINR": 4248,
       "outstandingUSD": 44.72,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8826479",
@@ -11817,7 +12150,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "80991",
@@ -11841,7 +12175,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8825267",
@@ -11853,7 +12188,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826482",
@@ -11889,7 +12225,8 @@
       "outcome": "terminated",
       "outstandingINR": 21884,
       "outstandingUSD": 230.36,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "218199",
@@ -11901,7 +12238,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8826718",
@@ -11925,7 +12263,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8825270",
@@ -11937,7 +12276,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8824638",
@@ -12153,7 +12493,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827222",
@@ -12225,7 +12566,8 @@
       "outcome": "terminated",
       "outstandingINR": 18066,
       "outstandingUSD": 190.17,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "91936",
@@ -12237,7 +12579,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8823776",
@@ -12249,7 +12592,8 @@
       "outcome": "terminated",
       "outstandingINR": 14891,
       "outstandingUSD": 156.75,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8823776",
@@ -12261,7 +12605,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8823947",
@@ -12429,7 +12774,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8824738",
@@ -12441,7 +12787,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8824630",
@@ -12597,7 +12944,8 @@
       "outcome": "terminated",
       "outstandingINR": 10377,
       "outstandingUSD": 109.22999999999999,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "7513",
@@ -12609,7 +12957,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "212623",
@@ -12753,7 +13102,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826354",
@@ -12765,7 +13115,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "88864",
@@ -12777,7 +13128,8 @@
       "outcome": "terminated",
       "outstandingINR": 8563,
       "outstandingUSD": 90.13999999999999,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "88864",
@@ -12789,7 +13141,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "91260",
@@ -12921,7 +13274,8 @@
       "outcome": "terminated",
       "outstandingINR": 18054,
       "outstandingUSD": 190.04,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "8823586",
@@ -12933,7 +13287,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "8824179",
@@ -13101,7 +13456,8 @@
       "outcome": "terminated",
       "outstandingINR": 44570,
       "outstandingUSD": 469.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 65
     },
     {
       "id": "90444",
@@ -13113,7 +13469,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 65
     },
     {
       "id": "8823750",
@@ -13185,7 +13542,8 @@
       "outcome": "terminated",
       "outstandingINR": 11035,
       "outstandingUSD": 116.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "218512",
@@ -13197,7 +13555,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826490",
@@ -13221,7 +13580,8 @@
       "outcome": "terminated",
       "outstandingINR": 16992,
       "outstandingUSD": 178.86,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8825353",
@@ -13365,7 +13725,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "217247",
@@ -13377,7 +13738,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8825854",
@@ -13413,7 +13775,8 @@
       "outcome": "terminated",
       "outstandingINR": 9558,
       "outstandingUSD": 100.61,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "90067",
@@ -13593,7 +13956,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8825948",
@@ -13605,7 +13969,8 @@
       "outcome": "terminated",
       "outstandingINR": 9558,
       "outstandingUSD": 100.61,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "217638",
@@ -13617,7 +13982,8 @@
       "outcome": "terminated",
       "outstandingINR": 27314,
       "outstandingUSD": 287.52,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 38
     },
     {
       "id": "217638",
@@ -13629,7 +13995,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 38
     },
     {
       "id": "8825090",
@@ -13653,7 +14020,8 @@
       "outcome": "terminated",
       "outstandingINR": 8308,
       "outstandingUSD": 87.44999999999999,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "213901",
@@ -13665,7 +14033,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8823214",
@@ -13785,7 +14154,8 @@
       "outcome": "terminated",
       "outstandingINR": 16076,
       "outstandingUSD": 169.22,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8826836",
@@ -13797,7 +14167,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "77079",
@@ -13953,7 +14324,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827597",
@@ -13965,7 +14337,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "215455",
@@ -13977,7 +14350,8 @@
       "outcome": "terminated",
       "outstandingINR": 12347,
       "outstandingUSD": 129.97,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 23
     },
     {
       "id": "215455",
@@ -13989,7 +14363,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 23
     },
     {
       "id": "8827841",
@@ -14001,7 +14376,8 @@
       "outcome": "terminated",
       "outstandingINR": 16992,
       "outstandingUSD": 178.86,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827803",
@@ -14049,7 +14425,8 @@
       "outcome": "terminated",
       "outstandingINR": 9716,
       "outstandingUSD": 102.27000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "91727",
@@ -14061,7 +14438,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "8826812",
@@ -14073,7 +14451,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826812",
@@ -14085,7 +14464,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8825851",
@@ -14169,7 +14549,8 @@
       "outcome": "terminated",
       "outstandingINR": 9169,
       "outstandingUSD": 96.52,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "214443",
@@ -14181,7 +14562,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "213296",
@@ -14265,7 +14647,8 @@
       "outcome": "terminated",
       "outstandingINR": 25927,
       "outstandingUSD": 272.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "89852",
@@ -14277,7 +14660,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8826653",
@@ -14301,7 +14685,8 @@
       "outcome": "terminated",
       "outstandingINR": 15293,
       "outstandingUSD": 160.98,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "84602",
@@ -14313,7 +14698,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "91376",
@@ -14337,7 +14723,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "7675",
@@ -14409,7 +14796,8 @@
       "outcome": "terminated",
       "outstandingINR": 11630,
       "outstandingUSD": 122.42,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8826524",
@@ -14457,7 +14845,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827824",
@@ -14469,7 +14858,8 @@
       "outcome": "terminated",
       "outstandingINR": 16992,
       "outstandingUSD": 178.86,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "7613",
@@ -14517,7 +14907,8 @@
       "outcome": "terminated",
       "outstandingINR": 13292,
       "outstandingUSD": 139.92000000000002,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "91856",
@@ -14529,7 +14920,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8824585",
@@ -14565,7 +14957,8 @@
       "outcome": "terminated",
       "outstandingINR": 7735,
       "outstandingUSD": 81.42,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "8824587",
@@ -14577,7 +14970,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 3
     },
     {
       "id": "8824050",
@@ -14589,7 +14983,8 @@
       "outcome": "terminated",
       "outstandingINR": 10744,
       "outstandingUSD": 113.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8824050",
@@ -14601,7 +14996,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "7575",
@@ -14637,7 +15033,8 @@
       "outcome": "terminated",
       "outstandingINR": 9558,
       "outstandingUSD": 100.61,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "90953",
@@ -14673,7 +15070,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827396",
@@ -14685,7 +15083,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8824247",
@@ -15057,7 +15456,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8824225",
@@ -15465,7 +15865,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "43308",
@@ -15849,7 +16250,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827840",
@@ -15861,7 +16263,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827416",
@@ -16041,7 +16444,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827552",
@@ -16053,7 +16457,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8824924",
@@ -16197,7 +16602,8 @@
       "outcome": "terminated",
       "outstandingINR": 10384,
       "outstandingUSD": 109.3,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "218019",
@@ -16209,7 +16615,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "217898",
@@ -16293,7 +16700,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826065",
@@ -16305,7 +16713,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "218304",
@@ -16485,7 +16894,8 @@
       "outcome": "terminated",
       "outstandingINR": 21240,
       "outstandingUSD": 223.58,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 38
     },
     {
       "id": "217366",
@@ -16569,7 +16979,8 @@
       "outcome": "terminated",
       "outstandingINR": 7517,
       "outstandingUSD": 79.13,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "8824632",
@@ -16581,7 +16992,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "216092",
@@ -16665,7 +17077,8 @@
       "outcome": "terminated",
       "outstandingINR": 9492,
       "outstandingUSD": 99.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "7827",
@@ -16821,7 +17234,8 @@
       "outcome": "terminated",
       "outstandingINR": 17016,
       "outstandingUSD": 179.12000000000003,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8824497",
@@ -16833,7 +17247,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827748",
@@ -17001,7 +17416,8 @@
       "outcome": "terminated",
       "outstandingINR": 22640,
       "outstandingUSD": 238.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8825967",
@@ -17013,7 +17429,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827516",
@@ -17025,7 +17442,8 @@
       "outcome": "terminated",
       "outstandingINR": 10408,
       "outstandingUSD": 109.56,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827740",
@@ -17133,7 +17551,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827703",
@@ -17145,7 +17564,8 @@
       "outcome": "terminated",
       "outstandingINR": 10089,
       "outstandingUSD": 106.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8827738",
@@ -17397,7 +17817,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8826341",
@@ -17409,7 +17830,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "8827889",
@@ -17985,7 +18407,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "217569",
@@ -18225,7 +18648,8 @@
       "outcome": "terminated",
       "outstandingINR": 8071,
       "outstandingUSD": 84.96000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "216157",
@@ -18237,7 +18661,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "215507",
@@ -18537,7 +18962,8 @@
       "outcome": "terminated",
       "outstandingINR": 16217,
       "outstandingUSD": 170.71,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8826661",
@@ -18549,7 +18975,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8823827",
@@ -18561,7 +18988,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8823827",
@@ -18573,7 +19001,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "218214",
@@ -18597,7 +19026,8 @@
       "outcome": "terminated",
       "outstandingINR": 7269,
       "outstandingUSD": 76.52000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "8826343",
@@ -18609,7 +19039,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "8826295",
@@ -18621,7 +19052,8 @@
       "outcome": "terminated",
       "outstandingINR": 13499,
       "outstandingUSD": 142.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8826295",
@@ -18633,7 +19065,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "217504",
@@ -18693,7 +19126,8 @@
       "outcome": "terminated",
       "outstandingINR": 32922,
       "outstandingUSD": 346.55,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 62
     },
     {
       "id": "8826292",
@@ -18801,7 +19235,8 @@
       "outcome": "terminated",
       "outstandingINR": 15399,
       "outstandingUSD": 162.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 29
     },
     {
       "id": "91584",
@@ -18813,7 +19248,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 29
     },
     {
       "id": "8825365",
@@ -18849,7 +19285,8 @@
       "outcome": "terminated",
       "outstandingINR": 9558,
       "outstandingUSD": 100.61,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8826053",
@@ -18861,7 +19298,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8827267",
@@ -18885,7 +19323,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8824817",
@@ -18945,7 +19384,8 @@
       "outcome": "terminated",
       "outstandingINR": 20709,
       "outstandingUSD": 217.99,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 39
     },
     {
       "id": "8827781",
@@ -19041,7 +19481,8 @@
       "outcome": "terminated",
       "outstandingINR": 23364,
       "outstandingUSD": 245.94,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 44
     },
     {
       "id": "8824484",
@@ -19089,7 +19530,8 @@
       "outcome": "terminated",
       "outstandingINR": 8630,
       "outstandingUSD": 90.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826703",
@@ -19101,7 +19543,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "61077",
@@ -19257,7 +19700,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827481",
@@ -19269,7 +19713,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826606",
@@ -19329,7 +19774,8 @@
       "outcome": "terminated",
       "outstandingINR": 16376,
       "outstandingUSD": 172.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "8827752",
@@ -19389,7 +19835,8 @@
       "outcome": "terminated",
       "outstandingINR": 12930,
       "outstandingUSD": 136.1,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826418",
@@ -19401,7 +19848,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827415",
@@ -19425,7 +19873,8 @@
       "outcome": "terminated",
       "outstandingINR": 8143,
       "outstandingUSD": 85.72,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827608",
@@ -19437,7 +19886,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827247",
@@ -19473,7 +19923,8 @@
       "outcome": "terminated",
       "outstandingINR": 14337,
       "outstandingUSD": 150.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8827782",
@@ -19485,7 +19936,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8826806",
@@ -19521,7 +19973,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "214429",
@@ -19557,7 +20010,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826279",
@@ -19569,7 +20023,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826201",
@@ -19581,7 +20036,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826201",
@@ -19593,7 +20049,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827585",
@@ -19605,7 +20062,8 @@
       "outcome": "terminated",
       "outstandingINR": 23895,
       "outstandingUSD": 251.53,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 45
     },
     {
       "id": "8827585",
@@ -19617,7 +20075,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 45
     },
     {
       "id": "8824042",
@@ -19665,7 +20124,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826801",
@@ -19677,7 +20137,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8824314",
@@ -19725,7 +20186,8 @@
       "outcome": "terminated",
       "outstandingINR": 15930,
       "outstandingUSD": 167.68,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "8827575",
@@ -19737,7 +20199,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "8823940",
@@ -19749,7 +20212,8 @@
       "outcome": "terminated",
       "outstandingINR": 18318,
       "outstandingUSD": 192.82,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8823940",
@@ -19761,7 +20225,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8826511",
@@ -19857,7 +20322,8 @@
       "outcome": "terminated",
       "outstandingINR": 9027,
       "outstandingUSD": 95.02,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8827747",
@@ -19869,7 +20335,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8827581",
@@ -19893,7 +20360,8 @@
       "outcome": "terminated",
       "outstandingINR": 14337,
       "outstandingUSD": 150.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8827631",
@@ -19905,7 +20373,8 @@
       "outcome": "terminated",
       "outstandingINR": 18054,
       "outstandingUSD": 190.04,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "77961",
@@ -19941,7 +20410,8 @@
       "outcome": "terminated",
       "outstandingINR": 16461,
       "outstandingUSD": 173.27,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 31
     },
     {
       "id": "218162",
@@ -20025,7 +20495,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827583",
@@ -20037,7 +20508,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827583",
@@ -20049,7 +20521,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "53811",
@@ -20145,7 +20618,8 @@
       "outcome": "terminated",
       "outstandingINR": 40887,
       "outstandingUSD": 430.39,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 77
     },
     {
       "id": "89722",
@@ -20229,7 +20703,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "8827322",
@@ -20241,7 +20716,8 @@
       "outcome": "terminated",
       "outstandingINR": 21240,
       "outstandingUSD": 223.58,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 40
     },
     {
       "id": "8823253",
@@ -20409,7 +20885,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "217975",
@@ -20421,7 +20898,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "217975",
@@ -20433,7 +20911,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "217978",
@@ -20541,7 +21020,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826818",
@@ -20553,7 +21033,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826512",
@@ -20565,7 +21046,8 @@
       "outcome": "terminated",
       "outstandingINR": 12461,
       "outstandingUSD": 131.17,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826512",
@@ -20577,7 +21059,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826508",
@@ -20589,7 +21072,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826508",
@@ -20601,7 +21085,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826841",
@@ -20625,7 +21110,8 @@
       "outcome": "terminated",
       "outstandingINR": 13275,
       "outstandingUSD": 139.74,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "8826796",
@@ -20637,7 +21123,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "216747",
@@ -20685,7 +21172,8 @@
       "outcome": "terminated",
       "outstandingINR": 8104,
       "outstandingUSD": 85.3,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "216695",
@@ -20697,7 +21185,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826920",
@@ -20709,7 +21198,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "217856",
@@ -20769,7 +21259,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "215554",
@@ -20829,7 +21320,8 @@
       "outcome": "terminated",
       "outstandingINR": 13385,
       "outstandingUSD": 140.89,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "8824826",
@@ -20901,7 +21393,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827511",
@@ -21021,6 +21514,20 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
+      "sponsorClubs": "",
+      "previousMembers": 20
+    },
+    {
+      "id": "8827318",
+      "name": "Synergy",
+      "district": "3205",
+      "zone": "Zone 5",
+      "base": "Unknown",
+      "cohort": "other",
+      "outcome": "terminated",
+      "outstandingINR": 0,
+      "outstandingUSD": 0,
+      "previousMembers": 20,
       "sponsorClubs": ""
     },
     {
@@ -21129,7 +21636,8 @@
       "outcome": "terminated",
       "outstandingINR": 9027,
       "outstandingUSD": 95.02,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "92358",
@@ -21141,7 +21649,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8826821",
@@ -21153,7 +21662,8 @@
       "outcome": "terminated",
       "outstandingINR": 12168,
       "outstandingUSD": 128.08,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8826821",
@@ -21165,7 +21675,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "218263",
@@ -21213,7 +21724,8 @@
       "outcome": "terminated",
       "outstandingINR": 15795,
       "outstandingUSD": 166.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8827345",
@@ -21225,7 +21737,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "212477",
@@ -21261,7 +21774,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827316",
@@ -21273,7 +21787,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826134",
@@ -21297,7 +21812,8 @@
       "outcome": "terminated",
       "outstandingINR": 13594,
       "outstandingUSD": 143.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "214318",
@@ -21309,7 +21825,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827225",
@@ -21321,7 +21838,8 @@
       "outcome": "terminated",
       "outstandingINR": 27081,
       "outstandingUSD": 285.06,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 51
     },
     {
       "id": "8825316",
@@ -21393,7 +21911,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8826991",
@@ -21405,7 +21924,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826997",
@@ -21417,7 +21937,8 @@
       "outcome": "terminated",
       "outstandingINR": 9558,
       "outstandingUSD": 100.61,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "215399",
@@ -21441,7 +21962,8 @@
       "outcome": "terminated",
       "outstandingINR": 9879,
       "outstandingUSD": 103.99,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 1
     },
     {
       "id": "8824429",
@@ -21453,7 +21975,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 1
     },
     {
       "id": "8824668",
@@ -21465,7 +21988,8 @@
       "outcome": "terminated",
       "outstandingINR": 13823,
       "outstandingUSD": 145.51,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "8824668",
@@ -21477,7 +22001,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "42291",
@@ -21501,7 +22026,8 @@
       "outcome": "terminated",
       "outstandingINR": 13920,
       "outstandingUSD": 146.53,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "92157",
@@ -21633,7 +22159,8 @@
       "outcome": "terminated",
       "outstandingINR": 9473,
       "outstandingUSD": 99.72,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "216420",
@@ -21645,7 +22172,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "217622",
@@ -21729,7 +22257,8 @@
       "outcome": "terminated",
       "outstandingINR": 14322,
       "outstandingUSD": 150.76,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8824398",
@@ -21741,7 +22270,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "214548",
@@ -21897,7 +22427,8 @@
       "outcome": "terminated",
       "outstandingINR": 7929,
       "outstandingUSD": 83.46,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8824445",
@@ -21909,7 +22440,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8824212",
@@ -21969,7 +22501,8 @@
       "outcome": "terminated",
       "outstandingINR": 22881,
       "outstandingUSD": 240.85,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "215901",
@@ -22005,7 +22538,8 @@
       "outcome": "terminated",
       "outstandingINR": 15293,
       "outstandingUSD": 160.98,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8827704",
@@ -22053,7 +22587,8 @@
       "outcome": "terminated",
       "outstandingINR": 14337,
       "outstandingUSD": 150.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8827540",
@@ -22065,7 +22600,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8827743",
@@ -22077,7 +22613,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827816",
@@ -22089,7 +22626,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8823874",
@@ -22161,7 +22699,8 @@
       "outcome": "terminated",
       "outstandingINR": 16992,
       "outstandingUSD": 178.86,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827205",
@@ -22197,7 +22736,8 @@
       "outcome": "terminated",
       "outstandingINR": 13594,
       "outstandingUSD": 143.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826923",
@@ -22233,7 +22773,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "90463",
@@ -22257,7 +22798,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8825693",
@@ -22281,7 +22823,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827695",
@@ -22293,7 +22836,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827539",
@@ -22305,7 +22849,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827539",
@@ -22317,7 +22862,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826503",
@@ -22329,7 +22875,8 @@
       "outcome": "terminated",
       "outstandingINR": 14443,
       "outstandingUSD": 152.03,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8826503",
@@ -22341,7 +22888,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 17
     },
     {
       "id": "8823859",
@@ -22401,7 +22949,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826995",
@@ -22761,7 +23310,8 @@
       "outcome": "terminated",
       "outstandingINR": 7269,
       "outstandingUSD": 76.52000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "212479",
@@ -22833,7 +23383,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826357",
@@ -22845,7 +23396,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827368",
@@ -23385,7 +23937,8 @@
       "outcome": "terminated",
       "outstandingINR": 12461,
       "outstandingUSD": 131.17,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826695",
@@ -23397,7 +23950,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827612",
@@ -23409,7 +23963,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "217320",
@@ -23493,7 +24048,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "213221",
@@ -23961,7 +24517,8 @@
       "outcome": "terminated",
       "outstandingINR": 15293,
       "outstandingUSD": 160.98,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "212834",
@@ -24033,7 +24590,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "212329",
@@ -24117,7 +24675,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "8826877",
@@ -24153,6 +24712,19 @@
       "outcome": "resolved",
       "outstandingINR": 0,
       "outstandingUSD": 0,
+      "sponsorClubs": ""
+    },
+    {
+      "id": "8827060",
+      "name": "Ratmalana",
+      "district": "3220",
+      "zone": "Zone 5",
+      "base": "Unknown",
+      "cohort": "other",
+      "outcome": "terminated",
+      "outstandingINR": 0,
+      "outstandingUSD": 0,
+      "previousMembers": 27,
       "sponsorClubs": ""
     },
     {
@@ -24249,7 +24821,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827356",
@@ -24261,7 +24834,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826922",
@@ -24309,7 +24883,8 @@
       "outcome": "terminated",
       "outstandingINR": 11151,
       "outstandingUSD": 117.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "8827420",
@@ -24321,7 +24896,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "8827104",
@@ -24417,7 +24993,8 @@
       "outcome": "terminated",
       "outstandingINR": 9126,
       "outstandingUSD": 96.06,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826675",
@@ -24429,7 +25006,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826430",
@@ -24609,7 +25187,8 @@
       "outcome": "terminated",
       "outstandingINR": 16992,
       "outstandingUSD": 178.86,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 32
     },
     {
       "id": "8827352",
@@ -24621,7 +25200,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 32
     },
     {
       "id": "214165",
@@ -24657,7 +25237,8 @@
       "outcome": "terminated",
       "outstandingINR": 7538,
       "outstandingUSD": 79.35,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 70
     },
     {
       "id": "8826603",
@@ -24669,7 +25250,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 70
     },
     {
       "id": "8827447",
@@ -24681,7 +25263,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827447",
@@ -24693,7 +25276,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "92113",
@@ -24753,7 +25337,8 @@
       "outcome": "terminated",
       "outstandingINR": 8071,
       "outstandingUSD": 84.96000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "92257",
@@ -24765,7 +25350,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "216114",
@@ -24801,7 +25387,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827366",
@@ -24813,7 +25400,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "217740",
@@ -24921,7 +25509,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8826738",
@@ -24933,7 +25522,8 @@
       "outcome": "terminated",
       "outstandingINR": 26019,
       "outstandingUSD": 273.88,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 49
     },
     {
       "id": "8826738",
@@ -24945,7 +25535,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 49
     },
     {
       "id": "8827175",
@@ -24981,7 +25572,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826203",
@@ -24993,7 +25585,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826218",
@@ -25101,7 +25694,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8827226",
@@ -25113,7 +25707,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "215608",
@@ -25125,7 +25720,8 @@
       "outcome": "terminated",
       "outstandingINR": 11682,
       "outstandingUSD": 122.97,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 22
     },
     {
       "id": "218365",
@@ -25209,7 +25805,8 @@
       "outcome": "terminated",
       "outstandingINR": 31642,
       "outstandingUSD": 333.07,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 61
     },
     {
       "id": "8827201",
@@ -25221,7 +25818,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 61
     },
     {
       "id": "8637",
@@ -25281,7 +25879,8 @@
       "outcome": "terminated",
       "outstandingINR": 11151,
       "outstandingUSD": 117.38,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "8827357",
@@ -25293,7 +25892,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 21
     },
     {
       "id": "8825786",
@@ -25305,7 +25905,8 @@
       "outcome": "terminated",
       "outstandingINR": 1589264,
       "outstandingUSD": 16729.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 2988
     },
     {
       "id": "217321",
@@ -25377,7 +25978,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8827016",
@@ -25389,7 +25991,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826855",
@@ -25449,7 +26052,8 @@
       "outcome": "terminated",
       "outstandingINR": 9212,
       "outstandingUSD": 96.97,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "83600",
@@ -25461,7 +26065,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8827143",
@@ -25581,7 +26186,8 @@
       "outcome": "terminated",
       "outstandingINR": 7182,
       "outstandingUSD": 75.6,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "47967",
@@ -25593,7 +26199,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "47967",
@@ -25605,7 +26212,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "42575",
@@ -25797,7 +26405,8 @@
       "outcome": "terminated",
       "outstandingINR": 14337,
       "outstandingUSD": 150.92,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8826872",
@@ -25809,7 +26418,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 27
     },
     {
       "id": "8823322",
@@ -25869,7 +26479,8 @@
       "outcome": "terminated",
       "outstandingINR": 15930,
       "outstandingUSD": 167.68,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 30
     },
     {
       "id": "8826472",
@@ -25953,7 +26564,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 6
     },
     {
       "id": "215698",
@@ -25977,7 +26589,8 @@
       "outcome": "terminated",
       "outstandingINR": 12744,
       "outstandingUSD": 134.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 24
     },
     {
       "id": "218729",
@@ -26001,7 +26614,8 @@
       "outcome": "terminated",
       "outstandingINR": 8073,
       "outstandingUSD": 84.98,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8823905",
@@ -26013,7 +26627,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826074",
@@ -26061,7 +26676,8 @@
       "outcome": "terminated",
       "outstandingINR": 8308,
       "outstandingUSD": 87.44999999999999,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "213179",
@@ -26073,7 +26689,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "8845",
@@ -26097,7 +26714,8 @@
       "outcome": "terminated",
       "outstandingINR": 10497,
       "outstandingUSD": 110.49000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "215807",
@@ -26109,7 +26727,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8827785",
@@ -26133,7 +26752,8 @@
       "outcome": "terminated",
       "outstandingINR": 17428,
       "outstandingUSD": 183.45,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 18
     },
     {
       "id": "8827955",
@@ -26145,7 +26765,8 @@
       "outcome": "terminated",
       "outstandingINR": 13594,
       "outstandingUSD": 143.09,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "89870",
@@ -26157,7 +26778,8 @@
       "outcome": "terminated",
       "outstandingINR": 16783,
       "outstandingUSD": 176.66,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "89870",
@@ -26169,7 +26791,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "8824340",
@@ -26205,7 +26828,8 @@
       "outcome": "terminated",
       "outstandingINR": 7939,
       "outstandingUSD": 83.57,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "8827209",
@@ -26217,7 +26841,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "8826773",
@@ -26241,7 +26866,8 @@
       "outcome": "terminated",
       "outstandingINR": 11970,
       "outstandingUSD": 126,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "218341",
@@ -26253,7 +26879,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 7
     },
     {
       "id": "8827319",
@@ -26349,7 +26976,8 @@
       "outcome": "terminated",
       "outstandingINR": 10528,
       "outstandingUSD": 110.82,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "218656",
@@ -26361,7 +26989,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 5
     },
     {
       "id": "217260",
@@ -26385,7 +27014,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "218331",
@@ -26397,7 +27027,8 @@
       "outcome": "terminated",
       "outstandingINR": 8496,
       "outstandingUSD": 89.43,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "218331",
@@ -26409,7 +27040,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "216693",
@@ -26457,7 +27089,8 @@
       "outcome": "terminated",
       "outstandingINR": 8071,
       "outstandingUSD": 84.96000000000001,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "216748",
@@ -26469,7 +27102,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "8827502",
@@ -26481,7 +27115,8 @@
       "outcome": "terminated",
       "outstandingINR": 11894,
       "outstandingUSD": 125.2,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827302",
@@ -26541,7 +27176,8 @@
       "outcome": "terminated",
       "outstandingINR": 55793,
       "outstandingUSD": 587.3,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 66
     },
     {
       "id": "218419",
@@ -26613,7 +27249,8 @@
       "outcome": "terminated",
       "outstandingINR": 13275,
       "outstandingUSD": 139.74,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "214782",
@@ -26661,7 +27298,8 @@
       "outcome": "terminated",
       "outstandingINR": 19647,
       "outstandingUSD": 206.81,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 37
     },
     {
       "id": "8826001",
@@ -26673,7 +27311,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 37
     },
     {
       "id": "214802",
@@ -26733,7 +27372,8 @@
       "outcome": "terminated",
       "outstandingINR": 11045,
       "outstandingUSD": 116.26,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8826967",
@@ -26745,7 +27385,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "216638",
@@ -26769,7 +27410,8 @@
       "outcome": "terminated",
       "outstandingINR": 7647,
       "outstandingUSD": 80.49,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "90326",
@@ -26781,7 +27423,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 9
     },
     {
       "id": "8826666",
@@ -26793,7 +27436,8 @@
       "outcome": "terminated",
       "outstandingINR": 12610,
       "outstandingUSD": 132.74,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8826666",
@@ -26805,7 +27449,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "8826460",
@@ -26817,7 +27462,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8826460",
@@ -26829,7 +27475,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827351",
@@ -26841,7 +27488,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "215178",
@@ -26853,7 +27501,8 @@
       "outcome": "terminated",
       "outstandingINR": 10261,
       "outstandingUSD": 108.01,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "215178",
@@ -26865,7 +27514,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 13
     },
     {
       "id": "214603",
@@ -27237,7 +27887,8 @@
       "outcome": "terminated",
       "outstandingINR": 7965,
       "outstandingUSD": 83.84,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8826271",
@@ -27249,7 +27900,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "218142",
@@ -27345,7 +27997,8 @@
       "outcome": "terminated",
       "outstandingINR": 12461,
       "outstandingUSD": 131.17,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826428",
@@ -27357,7 +28010,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "80138",
@@ -27417,7 +28071,8 @@
       "outcome": "terminated",
       "outstandingINR": 9735,
       "outstandingUSD": 102.47,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "8826308",
@@ -27429,7 +28084,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 16
     },
     {
       "id": "218400",
@@ -27453,7 +28109,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827075",
@@ -27465,7 +28122,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "90548",
@@ -27489,7 +28147,8 @@
       "outcome": "terminated",
       "outstandingINR": 18054,
       "outstandingUSD": 190.04,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "91597",
@@ -27501,7 +28160,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 34
     },
     {
       "id": "8823872",
@@ -27513,7 +28173,8 @@
       "outcome": "terminated",
       "outstandingINR": 13314,
       "outstandingUSD": 140.15,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8823872",
@@ -27525,7 +28186,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 8
     },
     {
       "id": "8823268",
@@ -27573,7 +28235,8 @@
       "outcome": "terminated",
       "outstandingINR": 14310,
       "outstandingUSD": 150.63,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "91476",
@@ -27585,7 +28248,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8824466",
@@ -27789,7 +28453,8 @@
       "outcome": "terminated",
       "outstandingINR": 21240,
       "outstandingUSD": 223.58,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "218218",
@@ -27801,7 +28466,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 25
     },
     {
       "id": "8823279",
@@ -27885,7 +28551,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8824489",
@@ -27993,7 +28660,8 @@
       "outcome": "terminated",
       "outstandingINR": 9779,
       "outstandingUSD": 102.94,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "218677",
@@ -28005,7 +28673,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 4
     },
     {
       "id": "88635",
@@ -28065,7 +28734,8 @@
       "outcome": "terminated",
       "outstandingINR": 10195,
       "outstandingUSD": 107.32,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8827975",
@@ -28077,7 +28747,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "217883",
@@ -28113,7 +28784,8 @@
       "outcome": "terminated",
       "outstandingINR": 14868,
       "outstandingUSD": 156.51,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 28
     },
     {
       "id": "8827013",
@@ -28125,7 +28797,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 28
     },
     {
       "id": "218593",
@@ -28161,7 +28834,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826436",
@@ -28173,7 +28847,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8824528",
@@ -28233,7 +28908,8 @@
       "outcome": "terminated",
       "outstandingINR": 10620,
       "outstandingUSD": 111.79,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8826676",
@@ -28245,7 +28921,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "8824241",
@@ -28329,7 +29006,8 @@
       "outcome": "terminated",
       "outstandingINR": 12460,
       "outstandingUSD": 131.16,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "8826579",
@@ -28341,7 +29019,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 12
     },
     {
       "id": "217508",
@@ -28377,7 +29056,8 @@
       "outcome": "terminated",
       "outstandingINR": 7434,
       "outstandingUSD": 78.25,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8827526",
@@ -28389,7 +29069,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8825033",
@@ -28545,7 +29226,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "89716",
@@ -28569,7 +29251,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 20
     },
     {
       "id": "218204",
@@ -28629,7 +29312,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 10
     },
     {
       "id": "44951",
@@ -28653,7 +29337,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 15
     },
     {
       "id": "8823900",
@@ -28857,7 +29542,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 11
     },
     {
       "id": "90042",
@@ -29004,6 +29690,19 @@
       "sponsorClubs": ""
     },
     {
+      "id": "213879",
+      "name": "Pokhara GMC",
+      "district": "3292",
+      "zone": "Zone 6",
+      "base": "Unknown",
+      "cohort": "other",
+      "outcome": "terminated",
+      "outstandingINR": 0,
+      "outstandingUSD": 0,
+      "previousMembers": 76,
+      "sponsorClubs": ""
+    },
+    {
       "id": "62117",
       "name": "Pokhara Midtown",
       "district": "3292",
@@ -29028,6 +29727,19 @@
       "sponsorClubs": ""
     },
     {
+      "id": "213976",
+      "name": "Sainamaina",
+      "district": "3292",
+      "zone": "Zone 6",
+      "base": "Unknown",
+      "cohort": "other",
+      "outcome": "terminated",
+      "outstandingINR": 0,
+      "outstandingUSD": 0,
+      "previousMembers": 16,
+      "sponsorClubs": ""
+    },
+    {
       "id": "217626",
       "name": "Shikhalapur",
       "district": "3292",
@@ -29037,7 +29749,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 14
     },
     {
       "id": "8823901",
@@ -29061,7 +29774,8 @@
       "outcome": "terminated",
       "outstandingINR": 0,
       "outstandingUSD": 0,
-      "sponsorClubs": ""
+      "sponsorClubs": "",
+      "previousMembers": 19
     },
     {
       "id": "216016",

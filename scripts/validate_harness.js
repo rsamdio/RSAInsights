@@ -139,6 +139,52 @@ expectedJsonFiles.forEach(jsonFile => {
     }
 });
 
+// Club growth + full-roster termination schema invariants
+try {
+    const allClubs = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', 'all_clubs.json'), 'utf8'));
+    const sample = allClubs[0] || {};
+    const hasGrowthKeys = ['previousMembers', 'memberGrowthAbs', 'memberGrowthPct']
+        .every(k => Object.prototype.hasOwnProperty.call(sample, k));
+    if (hasGrowthKeys) {
+        logPass('all_clubs.json includes previousMembers / memberGrowthAbs / memberGrowthPct');
+    } else {
+        logFail('all_clubs.json missing July membership growth fields on club records');
+    }
+
+    let growthMathErrors = 0;
+    for (const c of allClubs) {
+        const curr = Number(c['Total Reported Members'] || 0);
+        const prev = Number(c.previousMembers || 0);
+        const abs = Number(c.memberGrowthAbs || 0);
+        const pct = Number(c.memberGrowthPct || 0);
+        const expAbs = curr - prev;
+        const expPct = prev > 0 ? Number(((expAbs / prev) * 100).toFixed(1)) : (curr > 0 ? 100 : 0);
+        if (abs !== expAbs || pct !== expPct) growthMathErrors += 1;
+    }
+    if (growthMathErrors === 0) {
+        logPass('all_clubs.json membership growth math matches July baseline convention');
+    } else {
+        logFail(`all_clubs.json growth math mismatches: ${growthMathErrors} clubs`);
+    }
+
+    const baseline = JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'data', 'baseline_compliance_outcomes.json'), 'utf8'));
+    const totals = baseline.totals || {};
+    if (typeof totals.otherTerminated === 'number' && typeof totals.uniqueTerminatedClubs === 'number') {
+        logPass(`baseline_compliance_outcomes.json totals include otherTerminated=${totals.otherTerminated}, uniqueTerminatedClubs=${totals.uniqueTerminatedClubs}`);
+    } else {
+        logFail('baseline_compliance_outcomes.json missing otherTerminated / uniqueTerminatedClubs totals');
+    }
+
+    const julyClubsPath = path.join(ROOT_DIR, 'basedata', '1julyClubs.csv');
+    if (fs.existsSync(julyClubsPath)) {
+        logPass('basedata/1julyClubs.csv present for full-roster terminations and club growth');
+    } else {
+        logFail('basedata/1julyClubs.csv missing');
+    }
+} catch (err) {
+    logFail(`Club growth / termination invariant checks failed: ${err.message}`);
+}
+
 // ----------------------------------------------------------------------------
 // 3. Strict Typography Check: No Long Em Dashes (\u2014)
 // ----------------------------------------------------------------------------

@@ -2,7 +2,7 @@
   "connector": {
     "displayName": "Rotaract Insights",
     "shortDescription": "Executive analytics, district KPIs, and compliance tracking for Rotaract across South Asia.",
-    "longDescription": "Rotaract Insights provides institutional analytics, district performance metrics, membership demographics, and compliance tracking for Rotaract clubs and Rotary districts across South Asia (Rotary International Zones 4, 5, 6, and 7), covering India, Nepal, and Sri Lanka. Query macro KPIs, financial dues in arrears (INR and USD), missing officer reports, The Rotary Foundation (TRF) giving, Interact club sponsorships, and worldwide benchmarks directly within Claude conversations.",
+    "longDescription": "Rotaract Insights provides institutional analytics, district performance metrics, membership demographics, live compliance tracking, and July baseline terminated/resolved outcomes for Rotaract clubs and Rotary districts across South Asia (Rotary International Zones 4, 5, 6, and 7), covering India, Nepal, and Sri Lanka. Query macro KPIs, financial dues in arrears (INR and USD), missing officer reports, clubs that left the active roster since July for any reason, The Rotary Foundation (TRF) giving, Interact club sponsorships, and worldwide benchmarks directly within Claude conversations. Terminated means left the active roster (not only dues or missing-officer causes) and is never counted as resolution.",
     "category": "Data & Analytics",
     "keywords": [
       "rotary",

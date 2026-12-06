@@ -170,6 +170,75 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
         }));
     }, [allClubsData]);
 
+    // 2c. Club membership growth vs July 1 (clubs with July members only)
+    const topClubMemberGrowthPct = useMemo(() => {
+        const list = [...(allClubsData || [])]
+            .filter(c => Number(c.previousMembers || 0) > 0)
+            .map(c => {
+                const clubName = c['Club Name'] || 'Unknown Club';
+                const district = c['District'] ? `D-${c['District'].toString().replace(/\.0$/, '')}` : '';
+                const pct = Number(c.memberGrowthPct || 0);
+                const abs = Number(c.memberGrowthAbs || 0);
+                const prev = Number(c.previousMembers || 0);
+                const members = parseInt(c['Total Reported Members']) || 0;
+                return {
+                    label: clubName,
+                    subLabel: (
+                        <>
+                            {district && <span>{district}</span>}
+                            {district && <span>•</span>}
+                            <span>{abs > 0 ? `+${abs}` : abs} ({prev.toLocaleString()} → {members.toLocaleString()})</span>
+                        </>
+                    ),
+                    val: pct,
+                    value: `${pct > 0 ? '+' : ''}${pct.toLocaleString(undefined, { maximumFractionDigits: 1 })}%`,
+                    color: pct < 0 ? 'var(--danger)' : undefined
+                };
+            })
+            .sort((a, b) => b.val - a.val);
+
+        const maxAbs = list.reduce((max, c) => Math.max(max, Math.abs(c.val)), 0) || 1;
+        return list.map(c => ({
+            ...c,
+            progressPct: c.val === 0
+                ? 0
+                : Math.max(4, Math.min(100, Math.round((Math.abs(c.val) / maxAbs) * 100)))
+        }));
+    }, [allClubsData]);
+
+    const topClubMemberGrowthAbs = useMemo(() => {
+        const list = [...(allClubsData || [])]
+            .filter(c => Number(c.previousMembers || 0) > 0)
+            .map(c => {
+                const clubName = c['Club Name'] || 'Unknown Club';
+                const district = c['District'] ? `D-${c['District'].toString().replace(/\.0$/, '')}` : '';
+                const abs = Number(c.memberGrowthAbs || 0);
+                const pct = Number(c.memberGrowthPct || 0);
+                return {
+                    label: clubName,
+                    subLabel: (
+                        <>
+                            {district && <span>{district}</span>}
+                            {district && <span>•</span>}
+                            <span>{pct > 0 ? `+${pct}%` : `${pct}%`}</span>
+                        </>
+                    ),
+                    val: abs,
+                    value: `${abs > 0 ? '+' : ''}${abs.toLocaleString()}`,
+                    color: abs < 0 ? 'var(--danger)' : undefined
+                };
+            })
+            .sort((a, b) => b.val - a.val);
+
+        const maxAbs = list.reduce((max, c) => Math.max(max, Math.abs(c.val)), 0) || 1;
+        return list.map(c => ({
+            ...c,
+            progressPct: c.val === 0
+                ? 0
+                : Math.max(4, Math.min(100, Math.round((Math.abs(c.val) / maxAbs) * 100)))
+        }));
+    }, [allClubsData]);
+
     // Combine District stats into a single array for easier mapping
     const distStats = useMemo(() => {
         const list = [];
@@ -834,6 +903,20 @@ export default function TopChartsSection({ summary, arrearsData, allClubsData, t
                     data={topMemberClubs}
                     maxItems={limit}
                     badge={`Top ${Math.min(limit, topMemberClubs.length)}`}
+                />
+                <Leaderboard
+                    title="Club Member Growth (%)"
+                    description="Clubs ranked by membership % change vs July 1 (requires July members)."
+                    data={topClubMemberGrowthPct}
+                    maxItems={limit}
+                    badge={`Top ${Math.min(limit, topClubMemberGrowthPct.length)}`}
+                />
+                <Leaderboard
+                    title="Club Member Growth"
+                    description="Clubs ranked by net member change vs July 1 (gains and declines)."
+                    data={topClubMemberGrowthAbs}
+                    maxItems={limit}
+                    badge={`Top ${Math.min(limit, topClubMemberGrowthAbs.length)}`}
                 />
                 <Leaderboard
                     title="Largest Community Clubs"

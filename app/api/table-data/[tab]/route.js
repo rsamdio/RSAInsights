@@ -13,6 +13,8 @@ import { withApiTelemetry } from '@/lib/telemetry/axiom';
 
 export const dynamic = 'force-dynamic';
 
+// Browser + CDN caching: client schemaVersion cache covers field additions;
+// longer max-age reduces repeat bandwidth and origin hits in production.
 const CACHE_HEADERS = {
     'Cache-Control': 'public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800',
     'Netlify-Vary': 'query',
@@ -192,7 +194,10 @@ export const GET = withApiTelemetry(async function GET(request, { params }) {
                     'Club Name': c['Club Name'] || c.name,
                     'Rotaract Club Base': c['Rotaract Club Base'] || c.base,
                     'Sponsor Clubs': c['Sponsor Clubs'] || c.sponsorClubs || 'None Reported',
-                    'Total Reported Members': c['Total Reported Members'] ?? c.members ?? 0
+                    'Total Reported Members': c['Total Reported Members'] ?? c.members ?? 0,
+                    previousMembers: Number(c.previousMembers ?? 0),
+                    memberGrowthAbs: Number(c.memberGrowthAbs ?? 0),
+                    memberGrowthPct: Number(c.memberGrowthPct ?? 0)
                 }));
                 return NextResponse.json(trimmed, { headers: CACHE_HEADERS });
             }

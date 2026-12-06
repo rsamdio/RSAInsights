@@ -40,7 +40,14 @@ Extract:
 Call `find_compliance_risks` with `district` and `riskType: "arrears"` to identify clubs with dues obligations only.
 Separately call `find_compliance_risks` with `district` and `riskType: "missing_officers"` to identify administrative reporting delays on Rotary Club Central.
 
-### Step 4: Top Anchor Club Strength
+### Step 4: July Baseline Outcomes (Terminated vs Resolved)
+Call `list_baseline_outcomes` with `outcome: "terminated"` and the target `district` to list full-roster July leavers (Cohort Arrears / Missing Officers / Both / Other).
+Call `list_baseline_outcomes` with `outcome: "resolved"` for clubs that cleared the issue while remaining active.
+Alternatively use `find_compliance_risks` with `riskType: "terminated"` / `"resolved"` / `"still_open"`.
+**Critical:** Termination is never resolution. Do not present terminated clubs as compliance improvement.
+Also read `baselineCompliance` / `baselineOutcomes` fields when already returned by district or live-risk tools.
+
+### Step 5: Top Anchor Club Strength
 Call `get_leaderboards` with `district` and `category: "largest_clubs"` to identify thriving anchor clubs whose leadership practices can support struggling clubs.
 
 ---
@@ -71,7 +78,12 @@ If no dual-risk clubs exist, note that the district has zero clubs with simultan
 - Clubs that have not reported club officers on Rotary Club Central.
 - Guidance on logging into My Rotary to submit executive officer records.
 
-### 5. Action Checklist for District Leaders
+### 5. July Baseline Outcomes
+- Terminated count and sample club names (left active roster for any reason).
+- Resolved count (still active and cleared).
+- Explicit note that termination is not resolution.
+
+### 6. Action Checklist for District Leaders
 Provide 3 to 4 specific, actionable recommendations tailored for the DRR and DRC:
 1. Direct outreach to club presidents and sponsoring Rotary clubs.
 2. Financial reconciliation drive before the next Rotary International billing deadline.

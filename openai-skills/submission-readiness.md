@@ -26,25 +26,27 @@ This document certifies the submission readiness of the **Rotaract South Asia An
 ---
 
 ## 2. Capability Summary
-- **Tools (14):**
-  1. `get_summary`: Executive macro KPIs for South Asia or scoped to a zone.
+- **Tools (15):**
+  1. `get_summary`: Executive macro KPIs plus July `baselineCompliance` / `previousOverall`.
   2. `get_leaderboards`: Multi-category rankings (largest clubs, TRF giving, arrears, new clubs, growth).
-  3. `get_districts`: Complete roster of Rotary districts with performance metrics and leadership contacts.
-  4. `get_district_insights`: Detailed district dossier with club rosters, averages, and leadership.
-  5. `get_zone_summary`: Zone-level summary and district breakdown across Zones 4, 5, 6, and 7.
+  3. `get_districts`: District roster with leadership and July terminated/resolved counts.
+  4. `get_district_insights`: District dossier with `baselineCompliance` samples.
+  5. `get_zone_summary`: Zone summary with previousStats and baselineCompliance.
   6. `search_clubs`: Full-text search and multi-facet filtering across Rotaract clubs.
   7. `get_club_profile`: Complete dossier for an individual Rotaract club.
   8. `get_new_clubs`: Newly chartered clubs in the current period.
-  9. `find_compliance_risks`: Single-risk compliance queries (arrears, at-risk, missing officers).
-  10. `find_dual_risk_clubs`: Highest-priority clubs with both arrears and missing officers.
-  11. `get_interact_analytics`: Interact statistics and Rotaract sponsorship connections.
-  12. `find_rotary_opportunities`: Rotary clubs lacking Rotaract or Interact sponsorship.
-  13. `get_foundation_giving`: The Rotary Foundation contributions from Rotaract clubs.
-  14. `get_worldwide_rankings`: Global district and country benchmarks across worldwide districts.
-- **Resources (8):**
-  `rotaract://summary`, `rotaract://leaderboards`, `rotaract://new-clubs`, `rotaract://interact`, `rotaract://worldwide`, `rotaract://zones`, `rotaract://districts`, `rotaract://dual-risk`.
+  9. `find_compliance_risks`: Live risks plus July `terminated` / `resolved` / `still_open`.
+  10. `find_dual_risk_clubs`: Live dual-risk clubs plus `baselineOutcomes` sibling.
+  11. `list_baseline_outcomes`: Dedicated July cohort lists (terminated/resolved/still_open).
+  12. `get_interact_analytics`: Interact statistics and Rotaract sponsorship connections.
+  13. `find_rotary_opportunities`: Rotary clubs lacking Rotaract or Interact sponsorship.
+  14. `get_foundation_giving`: The Rotary Foundation contributions from Rotaract clubs.
+  15. `get_worldwide_rankings`: Global district and country benchmarks across worldwide districts.
+- **Resources (9):**
+  `rotaract://summary`, `rotaract://baseline-outcomes`, `rotaract://leaderboards`, `rotaract://new-clubs`, `rotaract://interact`, `rotaract://worldwide`, `rotaract://zones`, `rotaract://districts`, `rotaract://dual-risk`.
 - **Prompts (4):**
   `club_rankings_dossier`, `audit_district_compliance`, `sponsorship_opportunity_report`, `zone_performance_comparison`.
+- **Package version:** `openai-plugin-package/plugin.json` → `1.1.0` (ZIP: `rotaract-insights.zip`).
 
 ---
 
@@ -85,6 +87,14 @@ Data is synchronized and refreshed regularly with active timestamp indicators di
 - **Key Validation Points:**
   - Returns clubs in Zone 5 having both overdue financial dues AND missing officer reports.
   - Each item includes `outstandingINR`, `outstandingUSD`, `missingOfficers: true`, and `isAtRisk: true`.
+
+#### Test Case 3b: July Baseline Terminated Clubs
+- **Invocation:** `list_baseline_outcomes({ outcome: "terminated", zone: "5", limit: 5 })`
+- **Expected Status:** Success (`isError: false`)
+- **Key Validation Points:**
+  - Returns named clubs with `outcome: "terminated"`.
+  - Totals reflect July leavers; termination is not treated as resolution.
+  - Distinct from live `at_risk_only` ($75+) results.
 
 #### Test Case 4: Global Benchmark Dual Rankings
 - **Invocation:** `get_worldwide_rankings({ type: "district", region: "south_asia", limit: 5 })`

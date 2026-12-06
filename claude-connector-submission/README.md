@@ -20,7 +20,7 @@ The 10 steps below mirror the Claude submission wizard shown in the portal.
 
 ## Step 2: Tools
 
-The server registers **14 tools**. All 14 tools now feature explicit human-readable execution titles (`title`) and directory annotations (`annotations.title`, `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`).
+The server registers **15 tools**. All tools feature explicit human-readable execution titles (`title`) and directory annotations (`annotations.title`, `readOnlyHint: true`, `destructiveHint: false`, `idempotentHint: true`, `openWorldHint: false`).
 
 | Tool Identifier | Execution Title (`title` & `annotations.title`) | Mode |
 |---|---|---|
@@ -159,6 +159,10 @@ Reviewers can verify functionality in Claude with these three standard verificat
    `"Get the club profile for Rotary Club ID 8824847."`
    *Expected result:* Returns exact club metrics, outstanding dues, TRF breakdown, and sponsor Rotary club.
 
+4. **Test Prompt 4 (July Terminations):**
+   `"List Rotaract clubs in Zone 5 that terminated since the July baseline. Do not treat termination as resolution."`
+   *Expected result:* Calls `list_baseline_outcomes` (or `find_compliance_risks` with `riskType=terminated`) and returns named leavers with totals.
+
 - **Demo Video Walkthrough:** `https://kommodo.ai/recordings/9MjZFB2CtgkObgU2u7WW`
 - **Interactive Documentation URL:** `https://insights.rsamdio.org/docs`
 - **OpenAPI 3.1.0 JSON:** `https://insights.rsamdio.org/openapi.json`
@@ -182,7 +186,7 @@ Reviewers can verify functionality in Claude with these three standard verificat
 
 ### Pre-Submission Checklist
 - [x] Step 1: Re-connected MCP server at `https://insights.rsamdio.org/api/mcp`
-- [x] Step 2: Verified all 14 tools display green checkmarks and no warning banners
+- [x] Step 2: Verified all 15 tools display green checkmarks and no warning banners
 - [x] Step 3: Filled in listing metadata, descriptions, category, and uploaded icon/logo assets
 - [x] Step 4: Provided 5 use cases with user story prompts
 - [x] Step 5: Filled company and developer profile (Rotaract South Asia MDIO, `https://rsamdio.org`)
