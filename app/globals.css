@@ -1278,8 +1278,9 @@ body:has(.section-jump-bar) .charts-category-tabs--sticky {
 
 /* ---- MCP documentation page ---- */
 .mcp-docs {
-    max-width: 880px;
-    margin: 0 auto 56px auto;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 56px 0;
     display: flex;
     flex-direction: column;
     gap: 20px;
@@ -1329,7 +1330,7 @@ body:has(.section-jump-bar) .charts-category-tabs--sticky {
 
 .mcp-docs-lead {
     margin: 0;
-    max-width: 640px;
+    max-width: none;
     color: var(--text-muted);
     font-size: 15.5px;
     line-height: 1.65;
