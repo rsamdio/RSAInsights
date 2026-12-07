@@ -1,3 +1,6 @@
+# Legacy Scalar static page shadowed App Router /docs via Pretty URLs
+/docs.html /docs 301!
+
 # Netlify Domain Redirects
 # Redirect default Netlify subdomain to canonical production domain
 https://zone45678analysis.netlify.app/* https://insights.rsamdio.org/:splat 301!

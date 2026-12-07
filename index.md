@@ -35,7 +35,7 @@ This index is the primary navigation layer for AI coding agents. It provides a d
 | `app/api/mcp/route.js` | Dual-era HTTP MCP endpoint (default `2025-11-25`, full `2026-07-28` when requested) with SSE probe; answers `resources/templates/list` with an empty list; legacy ping only (modern ping returns `-32601`) | Remote MCP tasks |
 | `app/sse/route.js`, `app/api/sse/route.js`, `app/mcp/route.js`, `app/messages/route.js` | Dedicated MCP transports (SSE stream, Streamable HTTP, message ingress) for OpenAI/ChatGPT probes | MCP transport endpoints |
 | `lib/mcp/sse.js` | MCP version policy hub (default `2025-11-25`, modern `2026-07-28`), dual-era result shaping, CORS, SSE stream/session memory | MCP protocol / SSE tasks |
-| `app/docs/page.js` & `components/docs/DocsClient.js` | MCP-first public documentation (setup, tools, FAQ); Scalar `public/docs.html` is legacy/unlinked | MCP Docs tasks |
+| `app/docs/page.js` & `components/docs/DocsClient.js` | MCP-first public documentation (setup, tools, FAQ). Do not add `public/docs.html` (Netlify Pretty URLs would shadow `/docs`) | MCP Docs tasks |
 | `app/privacy/page.js` | Privacy policy: data handling, telemetry, MCP AI processing, zero-account architecture | Legal / Privacy tasks |
 | `app/terms/page.js` | Terms of service: ODbL open data license, permitted use, currency rounding, disclaimer | Legal / Terms tasks |
 | `app/contact/page.js` | Official contact desk: directory emails, response SLAs, and developer resources | Contact & Inquiries tasks |

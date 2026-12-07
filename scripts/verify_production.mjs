@@ -69,8 +69,12 @@ async function run() {
         const res = await fetchWithRetry(`${prodBase}/docs`);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const text = await res.text();
-        if (!text.includes('Rotaract South Asia') && !text.includes('Rotaract Insights')) {
-            throw new Error('Missing Rotaract branding on /docs');
+        // Netlify Pretty URLs used to serve public/docs.html (Scalar) at /docs and shadow the App Router page.
+        if (text.includes('api-reference') || text.includes('@scalar/api-reference') || text.includes('Rotaract South Asia Analytics API Reference')) {
+            throw new Error('Legacy Scalar public/docs.html is shadowing App Router /docs; remove public/docs.html');
+        }
+        if (!text.includes('Ask your AI about Rotaract')) {
+            throw new Error('MCP docs hero missing on /docs');
         }
         if (!text.includes('MCP') && !text.includes('mcp')) {
             throw new Error('MCP documentation portal missing MCP references');
